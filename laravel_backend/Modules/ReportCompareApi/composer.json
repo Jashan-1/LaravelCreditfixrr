@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/reportcompareapi",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\ReportCompareApi\\": "app/",
+            "Modules\\ReportCompareApi\\Database\\Factories\\": "database/factories/",
+            "Modules\\ReportCompareApi\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\ReportCompareApi\\Tests\\": "tests/"
+        }
+    }
+}

@@ -1,0 +1,1002 @@
+{
+  "doc_name": "Experian Credit History",
+  "structure": [
+    {
+      "title": "At a Glance",
+      "node_id": "0000",
+      "text": "# At a Glance",
+      "line_num": 1,
+      "nodes": [
+        {
+          "title": "15 Accounts",
+          "node_id": "0001",
+          "text": "## 15 Accounts",
+          "line_num": 3,
+          "summary": "## 15 Accounts"
+        },
+        {
+          "title": "0 Public Records",
+          "node_id": "0002",
+          "text": "## 0 Public Records",
+          "line_num": 5,
+          "summary": "## 0 Public Records"
+        },
+        {
+          "title": "4 Hard Inquiries",
+          "node_id": "0003",
+          "text": "## 4 Hard Inquiries",
+          "line_num": 7,
+          "summary": "## 4 Hard Inquiries"
+        },
+        {
+          "title": "Personal Information",
+          "node_id": "0004",
+          "text": "## Personal Information\n\n9 Names\n3 Addresses\n4 Employers\n5 Other Records\n\nBecause your personal information is reported by you, your creditors, and other sources, it's typical to see small variations in reported personal information, like names and addresses. For security reasons, many of these items can't be disputed online, but don't worrythey don't affect your credit score.",
+          "line_num": 9,
+          "summary": "## Personal Information\n\n9 Names\n3 Addresses\n4 Employers\n5 Other Records\n\nBecause your personal information is reported by you, your creditors, and other sources, it's typical to see small variations in reported personal information, like names and addresses. For security reasons, many of these items can't be disputed online, but don't worrythey don't affect your credit score."
+        }
+      ],
+      "prefix_summary": "# At a Glance"
+    },
+    {
+      "title": "Names",
+      "node_id": "0005",
+      "text": "# Names\n\n|  BETH GONZALES\nName ID #7520 | BETH A GONZALES\nName ID #3122 | BETH ANNE GONZALES\nName ID #30021 | BETH A GONZALEZ\nName ID #28512  |\n| --- | --- | --- | --- |\n|  GONZALES BETH\nName ID #3331 | BETH ANNA GONZALES\nName ID #31490 | BETH ANN GONZALES\nName ID #8853 | BETH GONAZALES\nName ID #29853  |\n|  BETH GONZAELS\nName ID #10738 |  |  |   |",
+      "line_num": 18,
+      "summary": "# Names\n\n|  BETH GONZALES\nName ID #7520 | BETH A GONZALES\nName ID #3122 | BETH ANNE GONZALES\nName ID #30021 | BETH A GONZALEZ\nName ID #28512  |\n| --- | --- | --- | --- |\n|  GONZALES BETH\nName ID #3331 | BETH ANNA GONZALES\nName ID #31490 | BETH ANN GONZALES\nName ID #8853 | BETH GONAZALES\nName ID #29853  |\n|  BETH GONZAELS\nName ID #10738 |  |  |   |"
+    },
+    {
+      "title": "Addresses",
+      "node_id": "0006",
+      "text": "# Addresses\n\n|  2308 EVERGREEN ST | 3560 COUNTRY SQUARE DR | CARROLLTON TEXAS  |\n| --- | --- | --- |\n|  CARROLLTON TX, 75006-1629 | CARROLLTON TX, 75006-6797 | CARROLLTON TX, 75006  |\n|  Address ID #0145336593 | Address ID #0145328904 | Address ID #0284554693  |\n|  Single family | Multifamily |   |",
+      "line_num": 34,
+      "nodes": [
+        {
+          "title": "Year of Birth",
+          "node_id": "0007",
+          "text": "## Year of Birth\n\n1968",
+          "line_num": 42,
+          "summary": "## Year of Birth\n\n1968"
+        }
+      ],
+      "prefix_summary": "# Addresses\n\n|  2308 EVERGREEN ST | 3560 COUNTRY SQUARE DR | CARROLLTON TEXAS  |\n| --- | --- | --- |\n|  CARROLLTON TX, 75006-1629 | CARROLLTON TX, 75006-6797 | CARROLLTON TX, 75006  |\n|  Address ID #0145336593 | Address ID #0145328904 | Address ID #0284554693  |\n|  Single family | Multifamily |   |"
+    },
+    {
+      "title": "Phone Numbers",
+      "node_id": "0008",
+      "text": "# Phone Numbers \n\n(972) 467-2798\nCellular\n(972) 242-9399\nResidential\n(972) 466-3600",
+      "line_num": 46,
+      "nodes": [
+        {
+          "title": "Spouse or Co-Applicant",
+          "node_id": "0009",
+          "text": "## Spouse or Co-Applicant\n\nANGEL",
+          "line_num": 54,
+          "summary": "## Spouse or Co-Applicant\n\nANGEL"
+        }
+      ],
+      "prefix_summary": "# Phone Numbers \n\n(972) 467-2798\nCellular\n(972) 242-9399\nResidential\n(972) 466-3600"
+    },
+    {
+      "title": "Employers",
+      "node_id": "0010",
+      "text": "# Employers \n\nPMF\n\nAPARTMENTS SERV CO\n\nASC\n\nPMG",
+      "line_num": 58,
+      "nodes": [
+        {
+          "title": "Accounts",
+          "node_id": "0011",
+          "text": "## Accounts\n\nIncludes credit cards, real estate loans and installment loans. This information is reported to the credit bureaus from your creditors.",
+          "line_num": 68,
+          "summary": "## Accounts\n\nIncludes credit cards, real estate loans and installment loans. This information is reported to the credit bureaus from your creditors."
+        },
+        {
+          "title": "CAPITAL ONE",
+          "node_id": "0012",
+          "text": "## CAPITAL ONE\n\nAccount Info\nAccount Name\nAccount Number\nAccount Type\nResponsibility\nDate Opened\nStatus\nStatus Updated",
+          "line_num": 72,
+          "summary": "## CAPITAL ONE\n\nAccount Info\nAccount Name\nAccount Number\nAccount Type\nResponsibility\nDate Opened\nStatus\nStatus Updated"
+        },
+        {
+          "title": "Account Info",
+          "node_id": "0013",
+          "text": "## Account Info\n\n517805XXXXXXXXXX\nCredit card\nIndividual\n12/29/2024\nOpen/Never late.\nFeb 2025\n\nBalance\nBalance Updated\nRecent Payment\nMonthly Payment\nCredit Limit\nHighest Balance\nTerms",
+          "line_num": 83,
+          "summary": "## Account Info\n\n517805XXXXXXXXXX\nCredit card\nIndividual\n12/29/2024\nOpen/Never late.\nFeb 2025\n\nBalance\nBalance Updated\nRecent Payment\nMonthly Payment\nCredit Limit\nHighest Balance\nTerms"
+        },
+        {
+          "title": "Payment History",
+          "node_id": "0014",
+          "text": "## Payment History",
+          "line_num": 100,
+          "summary": "## Payment History"
+        },
+        {
+          "title": "5 Payment History",
+          "node_id": "0015",
+          "text": "## 5 Payment History\n\n2/27/25, 6:19 PM\n\nAnnual Credit Report - Experian\n\n2025 ✓ ✓ — — — — — — — — — —\n\n✓ Current / Terms met\n\nContact Info\n\nAddress PO BOX 31293, SALT LAKE CITY UT 84131\n\nPhone Number (800) 955-7070\n\nCB INDIGO/CCI\n\nAccount Info\n\nAccount Name CB INDIGO/CCI Balance $679\n\nAccount Number 534348XXXXXXXXXX Balance Updated 02/10/2025\n\nAccount Type Credit card Recent Payment $40 as of 2/9/2025\n\nResponsibility Individual Monthly Payment $40\n\nDate Opened 12/17/2024 Credit Limit $700\n\nStatus Open/Never late. Highest Balance $700\n\nStatus Updated Feb 2025 Terms -\n\nPayment History\n\n|   | J | F | M | A | M | J | J | A | S | O | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2025 ✓ ✓ |  |  |  |  |  |  |  |  |  |  |  |   |\n\n✓ Current / Terms met\n\nhttps://usa.experian.com/acr/printReport?type=CDI 6/53\n\n|  Balance Histories |  |  |   |\n| --- | --- | --- | --- |\n|  Date | Balance | Scheduled Payment | Paid  |\n|  Jan 2025 | \\$644 | \\$40 | \\$0  |\n|  Additional info |  |  |   |\n|  As of Jan 2025 your credit limit/high balance was \\$700 |  |  |   |\n|  Contact Info |  |  |   |\n|  Address | PO BOX 4499,\nBEAVERTON OR 97076 |  |   |\n|  Phone Number | (800) 353-5920 |  |   |",
+          "line_num": 102,
+          "summary": "The partial document provides details about a credit card account from CB INDIGO/CCI, including payment history, account information, and contact details. Key points covered are:\n\n1. **Account Information**: \n   - Account balance: $679 (updated as of 02/10/2025).\n   - Recent payment: $40 (as of 2/9/2025).\n   - Monthly payment: $40.\n   - Credit limit: $700.\n   - Account status: Open/Never late.\n   - Date opened: 12/17/2024.\n\n2. **Payment History**: \n   - Payments for January and February 2025 are marked as current/terms met.\n   - Balance history for January 2025 shows a balance of $644 with no payment made.\n\n3. **Contact Information**: \n   - Address: PO BOX 31293, Salt Lake City, UT 84131.\n   - Phone number: (800) 955-7070.\n   - Additional contact address: PO BOX 4499, Beaverton, OR 97076.\n   - Additional phone number: (800) 353-5920."
+        }
+      ],
+      "prefix_summary": "# Employers \n\nPMF\n\nAPARTMENTS SERV CO\n\nASC\n\nPMG"
+    },
+    {
+      "title": "CREDIT ONE BANK",
+      "node_id": "0016",
+      "text": "# CREDIT ONE BANK\n\nAccount Info\n\n|  Account Name | CREDIT ONE BANK | Balance | \\$335  |\n| --- | --- | --- | --- |\n|  Account Number | 444796XXXXXXXXXXX | Balance Updated | 02/07/2025  |\n|  Account Type | Credit card | Recent Payment | -  |\n|  Responsibility | Individual | Monthly Payment | \\$30  |\n|  Date Opened | 05/26/2024 | Credit Limit | \\$300  |\n|  Status | Closed/Never late. | Highest Balance | \\$408  |\n|  Status Updated | Feb 2025 | Terms | -  |\n|   |  | On Record Until | Feb 2035  |",
+      "line_num": 157,
+      "nodes": [
+        {
+          "title": "Payment History",
+          "node_id": "0017",
+          "text": "## Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2025 | $\\checkmark$ | CLS | - | - | - | - | - | - | - | - | - | -  |\n|  2024 | - | - | - | - | - | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n|  $\\checkmark$ | Current / Terms met | CLS | Closed |  |  |  |  |  |  |  |  |   |\n\nThis account is scheduled to continue on record until Feb 2035.",
+          "line_num": 171,
+          "summary": "## Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2025 | $\\checkmark$ | CLS | - | - | - | - | - | - | - | - | - | -  |\n|  2024 | - | - | - | - | - | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n|  $\\checkmark$ | Current / Terms met | CLS | Closed |  |  |  |  |  |  |  |  |   |\n\nThis account is scheduled to continue on record until Feb 2035."
+        }
+      ],
+      "prefix_summary": "# CREDIT ONE BANK\n\nAccount Info\n\n|  Account Name | CREDIT ONE BANK | Balance | \\$335  |\n| --- | --- | --- | --- |\n|  Account Number | 444796XXXXXXXXXXX | Balance Updated | 02/07/2025  |\n|  Account Type | Credit card | Recent Payment | -  |\n|  Responsibility | Individual | Monthly Payment | \\$30  |\n|  Date Opened | 05/26/2024 | Credit Limit | \\$300  |\n|  Status | Closed/Never late. | Highest Balance | \\$408  |\n|  Status Updated | Feb 2025 | Terms | -  |\n|   |  | On Record Until | Feb 2035  |"
+    },
+    {
+      "title": "Balance Histories",
+      "node_id": "0018",
+      "text": "# Balance Histories\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Jan 2025 | \\$298 | \\$30 | \\$50 on 1/3/2025  |\n|  Jan 2025 | \\$270 | \\$30 | \\$50 on 12/3/2024  |\n|  Nov 2024 | \\$313 | \\$30 | \\$30 on 11/8/2024  |\n|  Oct 2024 | \\$335 | \\$30 | \\$30 on 10/4/2024  |\n|  Sep 2024 | \\$357 | \\$30 | \\$30 on 9/5/2024  |\n|  Aug 2024 | \\$304 | \\$30 | \\$60 on 8/6/2024  |\n|  Jul 2024 | \\$261 | \\$30 | \\$40 on 7/5/2024  |",
+      "line_num": 181,
+      "nodes": [
+        {
+          "title": "Additional info",
+          "node_id": "0019",
+          "text": "## Additional info\n\nBetween Jul 2024 and Jan 2025, your credit limit/high balance was $\\$ 300$",
+          "line_num": 193,
+          "summary": "## Additional info\n\nBetween Jul 2024 and Jan 2025, your credit limit/high balance was $\\$ 300$"
+        },
+        {
+          "title": "Contact Info",
+          "node_id": "0020",
+          "text": "## Contact Info\n\nAddress PO BOX 98875, LAS VEGAS NV 89193 Phone Number (877) 825-3242",
+          "line_num": 197,
+          "summary": "## Contact Info\n\nAddress PO BOX 98875, LAS VEGAS NV 89193 Phone Number (877) 825-3242"
+        }
+      ],
+      "prefix_summary": "The partial document provides a table summarizing balance histories, including details on dates, balances, scheduled payments, and actual payments made. It tracks monthly balances from July 2024 to January 2025, showing consistent scheduled payments of $30 and varying actual payment amounts and dates."
+    },
+    {
+      "title": "2/27/25, 6:19 PM",
+      "node_id": "0021",
+      "text": "# 2/27/25, 6:19 PM",
+      "line_num": 201,
+      "nodes": [
+        {
+          "title": "Annual Credit Report - Experian",
+          "node_id": "0022",
+          "text": "## Annual Credit Report - Experian",
+          "line_num": 203,
+          "nodes": [
+            {
+              "title": "Comment",
+              "node_id": "0023",
+              "text": "### Comment\n\n**Current:**\n\n- Account previously in dispute - investigation complete, reported by data furnisher\n- Account closed at credit grantor's request.\n\n**Previous:**\n\n- Account previously in dispute - investigation complete, reported by data furnisher\n- Jan 2025",
+              "line_num": 205,
+              "summary": "### Comment\n\n**Current:**\n\n- Account previously in dispute - investigation complete, reported by data furnisher\n- Account closed at credit grantor's request.\n\n**Previous:**\n\n- Account previously in dispute - investigation complete, reported by data furnisher\n- Jan 2025"
+            },
+            {
+              "title": "Reinvestigation Info",
+              "node_id": "0024",
+              "text": "### Reinvestigation Info\n\nThis item was updated from our processing of your dispute in Jan 2025.",
+              "line_num": 217,
+              "summary": "### Reinvestigation Info\n\nThis item was updated from our processing of your dispute in Jan 2025."
+            },
+            {
+              "title": "DRIVETIME/BRIDGECREST",
+              "node_id": "0025",
+              "text": "### DRIVETIME/BRIDGECREST",
+              "line_num": 221,
+              "summary": "### DRIVETIME/BRIDGECREST"
+            },
+            {
+              "title": "Account Info",
+              "node_id": "0026",
+              "text": "### Account Info\n\n|  Account Name | DRIVETIME/BRIDGECREST | Balance | $30,194  |\n| --- | --- | --- | --- |\n|  Account Number | 104026XXXXXX | Balance Updated | 01/31/2025  |\n|  Account Type | Auto Loan | Recent Payment | $1,136 as of 1/31/2025  |\n|  Responsibility | Joint with ANGEL SANTOS GONZALES | Monthly Payment | $818  |\n|  Date Opened | 06/21/2023 | Original Balance | $36,732  |\n|  Status | Open/Never late. | Highest Balance | -  |\n|  Status Updated | Jan 2025 | Terms | 71 Months  |",
+              "line_num": 223,
+              "summary": "### Account Info\n\n|  Account Name | DRIVETIME/BRIDGECREST | Balance | $30,194  |\n| --- | --- | --- | --- |\n|  Account Number | 104026XXXXXX | Balance Updated | 01/31/2025  |\n|  Account Type | Auto Loan | Recent Payment | $1,136 as of 1/31/2025  |\n|  Responsibility | Joint with ANGEL SANTOS GONZALES | Monthly Payment | $818  |\n|  Date Opened | 06/21/2023 | Original Balance | $36,732  |\n|  Status | Open/Never late. | Highest Balance | -  |\n|  Status Updated | Jan 2025 | Terms | 71 Months  |"
+            }
+          ],
+          "prefix_summary": "## Annual Credit Report - Experian"
+        }
+      ],
+      "prefix_summary": "# 2/27/25, 6:19 PM"
+    },
+    {
+      "title": "5 Payment History",
+      "node_id": "0027",
+      "text": "# 5 Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2025 | $\\checkmark$ | - | - | - | - | - | - | - | - | - | - | -  |\n|  2024 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n|  2023 | - | - | - | - | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n\n$\\checkmark$ Current / Terms met",
+      "line_num": 234,
+      "nodes": [
+        {
+          "title": "Balance Histories",
+          "node_id": "0028",
+          "text": "## Balance Histories\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Dec 2024 | \\$30,905 | \\$818 | \\$757 on 12/20/2024  |\n|  Dec 2024 | \\$31,233 | \\$818 | \\$757 on 11/22/2024  |\n|  Oct 2024 | \\$31,570 | \\$818 | \\$757 on 10/25/2024  |\n|  Sep 2024 | \\$31,887 | \\$818 | \\$757 on 9/27/2024  |\n|  Aug 2024 | \\$32,213 | \\$818 | \\$1,136 on 8/30/2024  |\n|  Jul 2024 | \\$32,898 | \\$818 | \\$757 on 7/19/2024  |\n|  Jun 2024 | \\$33,199 | \\$818 | \\$757 on 6/21/2024  |\n|  May 2024 | \\$33,509 | \\$818 | \\$757 on 5/24/2024  |\n|  Apr 2024 | \\$33,800 | \\$818 | \\$757 on 4/26/2024  |\n|  Mar 2024 | \\$34,100 | \\$818 | \\$1,136 on 3/29/2024  |\n|  Feb 2024 | \\$34,760 | \\$818 | \\$757 on 2/16/2024  |\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Jan 2024 | \\$35,067 | \\$818 | \\$757 on 1/19/2024  |\n|  Dec 2023 | \\$35,338 | \\$818 | \\$757 on 12/22/2023  |\n|  Nov 2023 | \\$35,602 | \\$818 | \\$757 on 11/24/2023  |\n|  Oct 2023 | \\$35,878 | \\$818 | \\$757 on 10/27/2023  |\n|  Sep 2023 | \\$36,134 | \\$818 | \\$1,142 on 9/29/2023  |\n|  Aug 2023 | \\$36,785 | \\$818 | \\$757 on 8/18/2023  |\n|  Jul 2023 | \\$37,032 | \\$818 | \\$378 on 7/21/2023  |\n|  Jun 2023 | \\$36,898 | \\$818 | \\$1,200 on 6/21/2023  |",
+          "line_num": 244,
+          "summary": "The partial document provides a detailed table of balance histories, including the date, balance amount, scheduled payment, and actual payment made. It tracks monthly balances from June 2023 to December 2024, showing consistent scheduled payments of $818 and varying actual payments. Some months include higher payments than scheduled, indicating additional payments, while others show payments slightly below the scheduled amount. The data highlights trends in balance reduction over time and payment patterns."
+        }
+      ],
+      "prefix_summary": "The partial document outlines a payment history table spanning the years 2023 to 2025. It tracks monthly payment compliance, with a checkmark ($\\checkmark$) indicating that terms were met for a given month. The table shows consistent payments throughout 2024 and partial compliance in 2023 and 2025."
+    },
+    {
+      "title": "Additional info",
+      "node_id": "0029",
+      "text": "# Additional info\n\nThe original amount of this account was $\\$ 36,732$",
+      "line_num": 271,
+      "nodes": [
+        {
+          "title": "Contact Info",
+          "node_id": "0030",
+          "text": "## Contact Info\n\nAddress 7300 E HAMPTON AVE STE 101, MESA AZ 85209 Phone Number (480) 413-5353",
+          "line_num": 275,
+          "summary": "## Contact Info\n\nAddress 7300 E HAMPTON AVE STE 101, MESA AZ 85209 Phone Number (480) 413-5353"
+        },
+        {
+          "title": "DRIVETIME/BRIDGECREST",
+          "node_id": "0031",
+          "text": "## DRIVETIME/BRIDGECREST\n\nUNDER DISPUTE\n\nAccount Info\n\n|  Account Number | 104018XXXXXX | Balance Updated | -  |\n| --- | --- | --- | --- |\n|  Account Type | Auto Loan | Recent Payment | -  |\n|  Responsibility | Joint with ANGEL SANTOS GONZALES | Monthly Payment | -  |\n|  Date Opened | 11/08/2016 | Original Balance | \\$22,012  |\n|  Status | Paid, Closed. | Highest Balance | -  |\n|  Status Updated | Oct 2022 | Terms | 71 Months  |",
+          "line_num": 279,
+          "summary": "## DRIVETIME/BRIDGECREST\n\nUNDER DISPUTE\n\nAccount Info\n\n|  Account Number | 104018XXXXXX | Balance Updated | -  |\n| --- | --- | --- | --- |\n|  Account Type | Auto Loan | Recent Payment | -  |\n|  Responsibility | Joint with ANGEL SANTOS GONZALES | Monthly Payment | -  |\n|  Date Opened | 11/08/2016 | Original Balance | \\$22,012  |\n|  Status | Paid, Closed. | Highest Balance | -  |\n|  Status Updated | Oct 2022 | Terms | 71 Months  |"
+        }
+      ],
+      "prefix_summary": "# Additional info\n\nThe original amount of this account was $\\$ 36,732$"
+    },
+    {
+      "title": "Payment History",
+      "node_id": "0032",
+      "text": "# Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2022 | 60 | 30 | 60 | 60 | 60 | 30 | 60 | 60 | 60 | CLS | - | -  |\n|  2021 | $\\checkmark$ | 30 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | 30 | 30 | 60 | 60 | 60 | 60 | 30  |\n|  2020 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n|  2019 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n|  2018 | - | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n|  $\\checkmark$ | Current / Terms met | 30 | Past due 30 days |  |  |  |  |  |  |  |  |   |\n|  60 | Past due 60 days | CLS | Closed |  |  |  |  |  |  |  |  |   |",
+      "line_num": 293,
+      "nodes": [
+        {
+          "title": "Payment history guide",
+          "node_id": "0033",
+          "text": "## Payment history guide\n\n60 days past due as of Sep 2022, Aug 2022, Jul 2022, May 2022, Apr 2022, Mar 2022, Jan 2022, Nov 2021, Oct 2021, Sep 2021, Aug 2021 30 days past due as of Jun 2022, Feb 2022, Dec 2021, Jul 2021, Jun 2021, Feb 2021",
+          "line_num": 305,
+          "summary": "## Payment history guide\n\n60 days past due as of Sep 2022, Aug 2022, Jul 2022, May 2022, Apr 2022, Mar 2022, Jan 2022, Nov 2021, Oct 2021, Sep 2021, Aug 2021 30 days past due as of Jun 2022, Feb 2022, Dec 2021, Jul 2021, Jun 2021, Feb 2021"
+        },
+        {
+          "title": "Contact Info",
+          "node_id": "0034",
+          "text": "## Contact Info\n\nAddress 7300 E HAMPTON AVE STE 101, MESA AZ 85209 Phone Number (480) 413-5353",
+          "line_num": 309,
+          "summary": "## Contact Info\n\nAddress 7300 E HAMPTON AVE STE 101, MESA AZ 85209 Phone Number (480) 413-5353"
+        }
+      ],
+      "prefix_summary": "The partial document provides a tabular representation of payment history over several years (2018-2022), detailing the payment status for each month. The statuses include \"Current/Terms met\" (denoted by a checkmark), \"Past due 30 days\" (30), \"Past due 60 days\" (60), and \"Closed\" (CLS). It highlights consistent payments in earlier years (2019 and 2020) and increasing instances of late payments (30 and 60 days past due) in more recent years (2021 and 2022). The table also includes a legend explaining the symbols used."
+    },
+    {
+      "title": "Reinvestigation Info",
+      "node_id": "0035",
+      "text": "# Reinvestigation Info\n\nThis item was updated from our processing of your dispute in Feb 2025.",
+      "line_num": 313,
+      "nodes": [
+        {
+          "title": "MERRICK BANK CORP",
+          "node_id": "0036",
+          "text": "## MERRICK BANK CORP\n\nUNDER DISPUTE",
+          "line_num": 317,
+          "summary": "## MERRICK BANK CORP\n\nUNDER DISPUTE"
+        },
+        {
+          "title": "Account Info",
+          "node_id": "0037",
+          "text": "## Account Info\n\n|  Account Name | MERRICK BANK CORP | Balance | \\$764  |\n| --- | --- | --- | --- |\n|  Account Number | 412061XXXXXXXXXX | Balance Updated | 02/06/2025  |\n|  Account Type | Credit card | Recent Payment | -  |\n|  Responsibility | Individual | Monthly Payment | -  |\n|  Date Opened | 09/29/2017 | Credit Limit | \\$600  |\n|  Status | Account charged off. \\$764 written off. | Highest Balance | \\$764  |\n|   | \\$764 past due as of Feb 2025. | Terms | -  |\n|  Status Updated | Feb 2019 | On Record Until | Apr 2025  |",
+          "line_num": 321,
+          "summary": "## Account Info\n\n|  Account Name | MERRICK BANK CORP | Balance | \\$764  |\n| --- | --- | --- | --- |\n|  Account Number | 412061XXXXXXXXXX | Balance Updated | 02/06/2025  |\n|  Account Type | Credit card | Recent Payment | -  |\n|  Responsibility | Individual | Monthly Payment | -  |\n|  Date Opened | 09/29/2017 | Credit Limit | \\$600  |\n|  Status | Account charged off. \\$764 written off. | Highest Balance | \\$764  |\n|   | \\$764 past due as of Feb 2025. | Terms | -  |\n|  Status Updated | Feb 2019 | On Record Until | Apr 2025  |"
+        },
+        {
+          "title": "Payment History",
+          "node_id": "0038",
+          "text": "## Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2025 | CO | CO | - | - | - | - | - | - | - | - | - | -  |\n|  2024 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2023 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2022 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2021 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2020 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2019 |  |  |  |  |  |  |  |  |  |  |  |   |\n\n|  2018 | 150 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|   | - | - | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | 30 | 60 | 90 | 120  |\n|  $\\checkmark$ | Current / Terms met | 30 | Past due 30 days |  |  |  |  |  |  |  |  |   |\n|  60 | Past due 60 days | 90 | Past due 90 days |  |  |  |  |  |  |  |  |   |\n|  120 | Past due 120 days | 150 | Past due 150 days |  |  |  |  |  |  |  |  |   |\n|  CO | Charge off |  |  |  |  |  |  |  |  |  |  |   |",
+          "line_num": 333,
+          "summary": "The partial document provides a detailed payment history table, showing the payment status for each month from 2018 to 2025. It uses codes such as \"CO\" (Charge Off) and symbols like \"$\\checkmark$\" to indicate payment statuses, including \"Current/Terms met\" and various levels of past due payments (30, 60, 90, 120, 150 days). The table highlights consistent \"CO\" statuses from 2020 to 2024, partial \"CO\" statuses in 2018 and 2019, and no data for 2019. Additionally, it includes a legend explaining the codes and symbols used in the table."
+        }
+      ],
+      "prefix_summary": "# Reinvestigation Info\n\nThis item was updated from our processing of your dispute in Feb 2025."
+    },
+    {
+      "title": "Payment history guide",
+      "node_id": "0039",
+      "text": "# Payment history guide\n\nCharge Off as of Feb 2025, Jan 2025, Dec 2024, Nov 2024, Oct 2024, Sep 2024, Aug 2024, Jul 2024, Jun 2024, May 2024, Apr 2024, Mar 2024, Feb 2024, Jan 2024, Dec 2023, Nov 2023, Oct 2023, Sep 2023, Aug 2023, Jul 2023, Jun 2023, May 2023, Apr 2023, Mar 2023, Feb 2023, Jan 2023, Dec 2022, Nov 2022, Oct 2022, Sep 2022, Aug 2022, Jul 2022, Jun 2022, May 2022, Apr 2022, Mar 2022, Feb 2022, Jan 2022, Dec 2021, Nov 2021, Oct 2021, Sep 2021, Aug 2021, Jul 2021, Jun 2021, May 2021, Apr 2021, Mar 2021, Feb 2021, Jan 2021, Dec 2020, Nov 2020, Oct 2020, Sep 2020, Aug 2020, Jul 2020, Jun 2020, May 2020, Apr 2020, Mar 2020, Feb 2020, Jan 2020, Dec 2019, Nov 2019, Oct 2019, Sep 2019, Aug 2019, Jul 2019, Jun 2019, May 2019, Apr 2019, Mar 2019, Feb 2019, Jan 2019 150 days past due as of Dec 2018 120 days past due as of Nov 2018 90 days past due as of Oct 2018 60 days past due as of Sep 2018 30 days past due as of Aug 2018 This account is scheduled to continue on record until Apr 2025.",
+      "line_num": 353,
+      "nodes": [
+        {
+          "title": "Balance Histories",
+          "node_id": "0040",
+          "text": "## Balance Histories\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Jan 2025 | $\\$ 764$ | $\\$ 0$ | $\\$ 0$ on $6 / 10 / 2018$  |\n|  Dec 2024 | $\\$ 764$ | $\\$ 0$ | $\\$ 0$ on $6 / 10 / 2018$  |\n|  Nov 2024 | $\\$ 764$ | $\\$ 0$ | $\\$ 0$ on $6 / 10 / 2018$  |\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Oct 2024 | $764 | $0 | $0 on 6/10/2018  |\n|  Sep 2024 | $764 | $0 | $0 on 6/10/2018  |\n|  Aug 2024 | $764 | $0 | $0 on 6/10/2018  |\n|  Jul 2024 | $764 | $0 | $0 on 6/10/2018  |\n|  Jun 2024 | $764 | $0 | $0 on 6/10/2018  |\n|  May 2024 | $764 | $0 | $0 on 6/10/2018  |\n|  Apr 2024 | $764 | $0 | $0 on 6/10/2018  |\n|  Mar 2024 | $764 | $0 | $0 on 6/10/2018  |\n|  Feb 2024 | $764 | $0 | $0 on 6/10/2018  |\n|  Jan 2024 | $764 | $0 | $0 on 6/10/2018  |\n|  Dec 2023 | $764 | $0 | $0 on 6/10/2018  |\n|  Nov 2023 | $764 | $0 | $0 on 6/10/2018  |\n|  Oct 2023 | $764 | $0 | $0 on 6/10/2018  |\n|  Sep 2023 | $764 | $0 | $0 on 6/10/2018  |\n|  Aug 2023 | $764 | $0 | $0 on 6/10/2018  |\n|  Jul 2023 | $764 | $0 | $0 on 6/10/2018  |\n|  Jun 2023 | $764 | $0 | $0 on 6/10/2018  |\n|  May 2023 | $764 | $0 | $0 on 6/10/2018  |\n|  Apr 2023 | $764 | $0 | $0 on 6/10/2018  |\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Mar 2023 | $\\$ 764$ | $\\$ 0$ | $\\$ 0$ on 6/10/2018  |\n|  Feb 2023 | $\\$ 764$ | $\\$ 0$ | $\\$ 0$ on 6/10/2018  |",
+          "line_num": 357,
+          "summary": "The partial document provides a detailed balance history table spanning from January 2025 to February 2023. It includes columns for the date, balance, scheduled payment, and payment details. The balance remains consistent at $764 throughout the period, with no scheduled payments and no payments made since June 10, 2018. The data highlights a static financial status with no changes in payments or balances over the recorded timeframe."
+        }
+      ],
+      "prefix_summary": "The partial document provides a detailed payment history guide, listing a series of \"Charge Off\" statuses from January 2019 to February 2025. It also includes records of payments being 30, 60, 90, 120, and 150 days past due from August 2018 to December 2018. Additionally, it notes that the account is scheduled to remain on record until April 2025."
+    },
+    {
+      "title": "Additional info",
+      "node_id": "0041",
+      "text": "# Additional info\n\nBetween Feb 2023 and Jan 2025, your credit limit/high balance was $\\$ 600$",
+      "line_num": 392,
+      "nodes": [
+        {
+          "title": "Contact Info",
+          "node_id": "0042",
+          "text": "## Contact Info\n\nAddress PO BOX 9201, OLD BETHPAGE NY 11804 Phone Number (801) 545-6600",
+          "line_num": 396,
+          "summary": "## Contact Info\n\nAddress PO BOX 9201, OLD BETHPAGE NY 11804 Phone Number (801) 545-6600"
+        },
+        {
+          "title": "Reinvestigation Info",
+          "node_id": "0043",
+          "text": "## Reinvestigation Info\n\nThis item was updated from our processing of your dispute in Jan 2025.",
+          "line_num": 400,
+          "summary": "## Reinvestigation Info\n\nThis item was updated from our processing of your dispute in Jan 2025."
+        },
+        {
+          "title": "MISSION LANE TAB BANK",
+          "node_id": "0044",
+          "text": "## MISSION LANE TAB BANK",
+          "line_num": 404,
+          "summary": "## MISSION LANE TAB BANK"
+        },
+        {
+          "title": "Account Info",
+          "node_id": "0045",
+          "text": "## Account Info\n\n|  Account Name | MISSION LANE TAB BANK | Balance | $\\$ 991$  |\n| --- | --- | --- | --- |\n|  Account Number | 431503XXXXXXXXXX | Balance Updated | $02 / 07 / 2025$  |\n|  Account Type | Credit card | Recent Payment | $\\$ 34$ as of 2/4/2025  |\n|  Responsibility | Individual | Monthly Payment | $\\$ 34$  |\n|  Date Opened | $04 / 08 / 2024$ | Credit Limit | $\\$ 1,000$  |\n|  Status | Open/Never late. | Highest Balance | $\\$ 1,053$  |\n|  Status Updated | Feb 2025 | Terms | -  |",
+          "line_num": 406,
+          "summary": "## Account Info\n\n|  Account Name | MISSION LANE TAB BANK | Balance | $\\$ 991$  |\n| --- | --- | --- | --- |\n|  Account Number | 431503XXXXXXXXXX | Balance Updated | $02 / 07 / 2025$  |\n|  Account Type | Credit card | Recent Payment | $\\$ 34$ as of 2/4/2025  |\n|  Responsibility | Individual | Monthly Payment | $\\$ 34$  |\n|  Date Opened | $04 / 08 / 2024$ | Credit Limit | $\\$ 1,000$  |\n|  Status | Open/Never late. | Highest Balance | $\\$ 1,053$  |\n|  Status Updated | Feb 2025 | Terms | -  |"
+        }
+      ],
+      "prefix_summary": "# Additional info\n\nBetween Feb 2023 and Jan 2025, your credit limit/high balance was $\\$ 600$"
+    },
+    {
+      "title": "Payment History",
+      "node_id": "0046",
+      "text": "# Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2025 | $\\checkmark$ | $\\checkmark$ | - | - | - | - | - | - | - | - | - | -  |\n|  2024 | - | - | - | - | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n\n$\\checkmark$ Current / Terms met",
+      "line_num": 417,
+      "nodes": [
+        {
+          "title": "Balance Histories",
+          "node_id": "0047",
+          "text": "## Balance Histories\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Jan 2025 | \\$888 | \\$36 | \\$45 on 1/3/2025  |\n|  Dec 2024 | \\$907 | \\$73 | \\$112 on 12/3/2024  |\n|  Nov 2024 | \\$1,020 | \\$37 | \\$0 on 10/4/2024  |\n|  Oct 2024 | \\$958 | \\$39 | \\$60 on 10/4/2024  |\n|  Sep 2024 | \\$954 | \\$65 | \\$103 on 9/4/2024  |\n|  Aug 2024 | \\$1,053 | \\$37 | \\$0 on 7/6/2024  |\n|  Jul 2024 | \\$985 | \\$34 | \\$40 on 7/6/2024  |\n|  Jun 2024 | \\$911 | \\$25 | \\$217 on 5/9/2024  |\n|  May 2024 | \\$878 | \\$0 | \\$0  |",
+          "line_num": 426,
+          "summary": "The partial document provides a table summarizing balance histories over several months, including details on the date, balance amounts, scheduled payments, and actual payments made. It highlights fluctuations in balances, scheduled payment amounts, and payment dates, with some months showing no payments made."
+        },
+        {
+          "title": "Additional info",
+          "node_id": "0048",
+          "text": "## Additional info\n\nBetween May 2024 and Jan 2025, your credit limit/high balance was \\$1,000",
+          "line_num": 440,
+          "summary": "## Additional info\n\nBetween May 2024 and Jan 2025, your credit limit/high balance was \\$1,000"
+        }
+      ],
+      "prefix_summary": "# Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2025 | $\\checkmark$ | $\\checkmark$ | - | - | - | - | - | - | - | - | - | -  |\n|  2024 | - | - | - | - | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n\n$\\checkmark$ Current / Terms met"
+    },
+    {
+      "title": "Contact Info",
+      "node_id": "0049",
+      "text": "# Contact Info\n\nAddress\n\nPhone Number\n\nPO BOX 105286, ATLANTA GA 30348 (855) 790-8860",
+      "line_num": 444,
+      "nodes": [
+        {
+          "title": "MY CREDIT UNION",
+          "node_id": "0050",
+          "text": "## MY CREDIT UNION",
+          "line_num": 452,
+          "summary": "## MY CREDIT UNION"
+        },
+        {
+          "title": "Account Info",
+          "node_id": "0051",
+          "text": "## Account Info\n\n|  Account Name | MY CREDIT UNION | Balance | -  |\n| --- | --- | --- | --- |\n|  Account Number | 200011XXXXX | Balance Updated | -  |\n|  Account Type | Auto Loan | Recent Payment | -  |\n|  Responsibility | Joint with ANGEL S GONZALES | Monthly Payment | -  |\n|  Date Opened | 11/04/2015 | Original Balance | \\$6,500  |\n|  Status | Paid, Closed/Never late. | Highest Balance | -  |\n|  Status Updated | Aug 2016 | Terms | 48 Months  |\n|   |  | On Record Until | Aug 2026  |",
+          "line_num": 454,
+          "summary": "## Account Info\n\n|  Account Name | MY CREDIT UNION | Balance | -  |\n| --- | --- | --- | --- |\n|  Account Number | 200011XXXXX | Balance Updated | -  |\n|  Account Type | Auto Loan | Recent Payment | -  |\n|  Responsibility | Joint with ANGEL S GONZALES | Monthly Payment | -  |\n|  Date Opened | 11/04/2015 | Original Balance | \\$6,500  |\n|  Status | Paid, Closed/Never late. | Highest Balance | -  |\n|  Status Updated | Aug 2016 | Terms | 48 Months  |\n|   |  | On Record Until | Aug 2026  |"
+        },
+        {
+          "title": "Payment History",
+          "node_id": "0052",
+          "text": "## Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2016 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | CLS | - | - | - | -  |\n|  2015 | - | - | - | - | - | - | - | - | - | - | $\\checkmark$ | $\\checkmark$  |\n|  $\\checkmark$ Current / Terms met | CLS | Closed |  |  |  |  |  |  |  |  |  |   |\n\nThis account is scheduled to continue on record until Aug 2026.",
+          "line_num": 466,
+          "summary": "## Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2016 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | CLS | - | - | - | -  |\n|  2015 | - | - | - | - | - | - | - | - | - | - | $\\checkmark$ | $\\checkmark$  |\n|  $\\checkmark$ Current / Terms met | CLS | Closed |  |  |  |  |  |  |  |  |  |   |\n\nThis account is scheduled to continue on record until Aug 2026."
+        }
+      ],
+      "prefix_summary": "# Contact Info\n\nAddress\n\nPhone Number\n\nPO BOX 105286, ATLANTA GA 30348 (855) 790-8860"
+    },
+    {
+      "title": "2/27/25, 6:19 PM",
+      "node_id": "0053",
+      "text": "# 2/27/25, 6:19 PM",
+      "line_num": 476,
+      "nodes": [
+        {
+          "title": "Contact Info",
+          "node_id": "0054",
+          "text": "## Contact Info\n\nAddress 4101 AIRPORT FWY STE 141, BEDFORD TX 76021 Phone Number (817) 283-8023",
+          "line_num": 478,
+          "summary": "## Contact Info\n\nAddress 4101 AIRPORT FWY STE 141, BEDFORD TX 76021 Phone Number (817) 283-8023"
+        },
+        {
+          "title": "PORTFOLIO RECOVERY ASSOCIATES",
+          "node_id": "0055",
+          "text": "## PORTFOLIO RECOVERY ASSOCIATES\n\nPOTENTIALLY NEGATIVE",
+          "line_num": 482,
+          "summary": "## PORTFOLIO RECOVERY ASSOCIATES\n\nPOTENTIALLY NEGATIVE"
+        },
+        {
+          "title": "Account Info",
+          "node_id": "0056",
+          "text": "## Account Info\n\n|  Account Name | PORTFOLIO RECOVERY ASSOCIATES | Balance | \\$433  |\n| --- | --- | --- | --- |\n|  Account Number | 517805XXXXXXXXXX | Balance Updated | 02/13/2025  |\n|  Account Type | Debt Buyer | Recent Payment | -  |\n|  Responsibility | Individual | Monthly Payment | -  |\n|  Date Opened | 03/20/2020 | Original Balance | \\$433  |\n|  Status | Collection account. \\$433 past due as of Feb 2025. | Highest Balance | -  |\n|  Status Updated | Mar 2020 | Terms | 1 Months  |\n|   |  | On Record Until | Apr 2025  |",
+          "line_num": 486,
+          "summary": "## Account Info\n\n|  Account Name | PORTFOLIO RECOVERY ASSOCIATES | Balance | \\$433  |\n| --- | --- | --- | --- |\n|  Account Number | 517805XXXXXXXXXX | Balance Updated | 02/13/2025  |\n|  Account Type | Debt Buyer | Recent Payment | -  |\n|  Responsibility | Individual | Monthly Payment | -  |\n|  Date Opened | 03/20/2020 | Original Balance | \\$433  |\n|  Status | Collection account. \\$433 past due as of Feb 2025. | Highest Balance | -  |\n|  Status Updated | Mar 2020 | Terms | 1 Months  |\n|   |  | On Record Until | Apr 2025  |"
+        },
+        {
+          "title": "Payment History",
+          "node_id": "0057",
+          "text": "## Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2025 | C | C | - | - | - | - | - | - | - | - | - | -  |\n|  2024 | C | C | C | C | C | C | C | C | C | C | C | C  |\n|  2023 | C | C | C | C | C | C | C | C | C | C | C | C  |\n|  2022 | C | C | C | C | C | C | C | C | C | C | C | C  |\n|  2021 | C | C | C | C | C | C | C | C | C | C | C | C  |\n\n2/27/25, 6:19 PM 2020\n\n|  2020 | - | - | - | - | - | C | C | C | C | C | C  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  |   |   |   |   |   |   |   |   |   |   |   |",
+          "line_num": 498,
+          "summary": "The partial document provides a tabular representation of payment history from 2020 to 2025. Each year is broken down into months (January to December), with the letter \"C\" indicating completed payments and \"-\" indicating no payment activity. The data shows consistent payment completion from 2021 to 2024, partial payments in 2020 starting from June, and no recorded payments for most of 2025."
+        }
+      ],
+      "prefix_summary": "# 2/27/25, 6:19 PM"
+    },
+    {
+      "title": "C Collection",
+      "node_id": "0058",
+      "text": "# C Collection",
+      "line_num": 514,
+      "nodes": [
+        {
+          "title": "Payment history guide",
+          "node_id": "0059",
+          "text": "## Payment history guide\n\nCollection as of Feb 2025, Jan 2025, Dec 2024, Dec 2024, Nov 2024, Oct 2024, Sep 2024, Sep 2024, Aug 2024, Jul 2024, Jun 2024, Jun 2024, May 2024, Apr 2024, Mar 2024, Mar 2024, Feb 2024, Jan 2024, Dec 2023, Dec 2023, Nov 2023, Oct 2023, Sep 2023, Sep 2023, Aug 2023, Jul 2023, Jun 2023, Jun 2023, May 2023, Apr 2023, Mar 2023, Mar 2023, Feb 2023, Jan 2023, Dec 2022, Dec 2022, Nov 2022, Oct 2022, Sep 2022, Sep 2022, Aug 2022, Jul 2022, Jun 2022, Jun 2022, May 2022, Apr 2022, Mar 2022, Mar 2022, Dec 2021 to Feb 2022, Nov 2021, Nov 2021, Oct 2021, Sep 2021, Aug 2021, Aug 2021, Jul 2021, Jun 2021, May 2021, May 2021, Apr 2021, Mar 2021, Feb 2021, Feb 2021, Jan 2021, Dec 2020, Nov 2020, Nov 2020, Oct 2020, Sep 2020, Aug 2020, Aug 2020, Jul 2020, Jul 2020\n\nThis account is scheduled to continue on record until Apr 2025.",
+          "line_num": 516,
+          "summary": "The partial document provides a detailed payment history guide, listing collection records from December 2020 to February 2025, with multiple entries for certain months. It highlights the account's scheduled continuation on record until April 2025."
+        },
+        {
+          "title": "Balance Histories",
+          "node_id": "0060",
+          "text": "## Balance Histories\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Jan 2025 | \\$433 | \\$0 | \\$0  |\n|  Dec 2024 | \\$433 | \\$0 | \\$0  |\n|  Nov 2024 | \\$433 | \\$0 | \\$0  |\n|  Oct 2024 | \\$433 | \\$0 | \\$0  |\n|  Sep 2024 | \\$433 | \\$0 | \\$0  |\n|  Aug 2024 | \\$433 | \\$0 | \\$0  |\n|  Jul 2024 | \\$433 | \\$0 | \\$0  |\n|  Jun 2024 | \\$433 | \\$0 | \\$0  |\n|  May 2024 | \\$433 | \\$0 | \\$0  |\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Apr 2024 | \\$433 | \\$0 | \\$0  |\n|  Mar 2024 | \\$433 | \\$0 | \\$0  |\n|  Feb 2024 | \\$433 | \\$0 | \\$0  |\n|  Jan 2024 | \\$433 | \\$0 | \\$0  |\n|  Dec 2023 | \\$433 | \\$0 | \\$0  |\n|  Nov 2023 | \\$433 | \\$0 | \\$0  |\n|  Oct 2023 | \\$433 | \\$0 | \\$0  |\n|  Sep 2023 | \\$433 | \\$0 | \\$0  |\n|  Aug 2023 | \\$433 | \\$0 | \\$0  |\n|  Jul 2023 | \\$433 | \\$0 | \\$0  |\n|  Jun 2023 | \\$433 | \\$0 | \\$0  |\n|  May 2023 | \\$433 | \\$0 | \\$0  |\n|  Apr 2023 | \\$433 | \\$0 | \\$0  |\n|  Additional info |  |  |   |\n|  The original amount of this account was $\\$ 433$ |  |  |   |\n|  Historical Info |  |  |   |\n|  Original Creditor |  |  |   |",
+          "line_num": 522,
+          "summary": "The partial document provides a detailed balance history for an account, listing monthly balances from April 2023 to January 2025. Each month shows a consistent balance of $433 with no scheduled payments or payments made. Additional information indicates that the original amount of the account was $433, but no further details about payments or changes are provided. The document also includes placeholders for historical information and the original creditor, but these sections are not filled in."
+        }
+      ],
+      "prefix_summary": "# C Collection"
+    },
+    {
+      "title": "2/27/25, 6:19 PM",
+      "node_id": "0061",
+      "text": "# 2/27/25, 6:19 PM",
+      "line_num": 556,
+      "nodes": [
+        {
+          "title": "Annual Credit Report - Experian",
+          "node_id": "0062",
+          "text": "## Annual Credit Report - Experian",
+          "line_num": 558,
+          "nodes": [
+            {
+              "title": "Contact Info",
+              "node_id": "0063",
+              "text": "### Contact Info\n\n**Address:** 120 CORPORATE BLVD STE 100, NORFOLK VA 23502\n\n**Phone Number:** (844) 675-3408",
+              "line_num": 560,
+              "summary": "### Contact Info\n\n**Address:** 120 CORPORATE BLVD STE 100, NORFOLK VA 23502\n\n**Phone Number:** (844) 675-3408"
+            }
+          ],
+          "prefix_summary": "## Annual Credit Report - Experian"
+        },
+        {
+          "title": "PREMIER BKCRD/FIRST PREMIER",
+          "node_id": "0064",
+          "text": "## PREMIER BKCRD/FIRST PREMIER",
+          "line_num": 566,
+          "nodes": [
+            {
+              "title": "UNDER DISPUTE",
+              "node_id": "0065",
+              "text": "### UNDER DISPUTE\n\n|  Account Info |  |  |   |\n| --- | --- | --- | --- |\n|  Account Name | PREMIER BKCRD/FIRST PREMIER | Balance | $1,401  |\n|  Account Number | 517800XXXXXXXXXX | Balance Updated | 02/02/2025  |\n|  Account Type | Credit card | Recent Payment | -  |\n|  Responsibility | Individual | Monthly Payment | -  |\n|  Date Opened | 07/02/2017 | Credit Limit | $1,000  |\n|  Status | Account charged off. $1,416 written off. $1,401 past due as of Feb 2025. | Highest Balance | $1,416  |\n|  Status Updated | Feb 2019 | Terms | -  |\n|   |  | On Record Until | May 2025  |",
+              "line_num": 568,
+              "summary": "### UNDER DISPUTE\n\n|  Account Info |  |  |   |\n| --- | --- | --- | --- |\n|  Account Name | PREMIER BKCRD/FIRST PREMIER | Balance | $1,401  |\n|  Account Number | 517800XXXXXXXXXX | Balance Updated | 02/02/2025  |\n|  Account Type | Credit card | Recent Payment | -  |\n|  Responsibility | Individual | Monthly Payment | -  |\n|  Date Opened | 07/02/2017 | Credit Limit | $1,000  |\n|  Status | Account charged off. $1,416 written off. $1,401 past due as of Feb 2025. | Highest Balance | $1,416  |\n|  Status Updated | Feb 2019 | Terms | -  |\n|   |  | On Record Until | May 2025  |"
+            },
+            {
+              "title": "Payment History",
+              "node_id": "0066",
+              "text": "### Payment History\n\n|   | J | F | M | A | M | J | J | A | S | O | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2025 | CO | CO | - | - | - | - | - | - | - | - | - | -  |\n|  2024 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2023 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2022 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2021 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n\n|  2020 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2019 | 120 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2018 | - | - | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | 30 | 60 | 90 |   |\n|  $\\checkmark$ | Current / Terms met | 30 | Past due 30 days |  |  |  |  |  |  |  |  |   |\n|  60 | Past due 60 days | 90 | Past due 90 days |  |  |  |  |  |  |  |  |   |\n|  120 | Past due 120 days | CO | Charge off |  |  |  |  |  |  |  |  |   |",
+              "line_num": 581,
+              "summary": "The partial document provides a detailed payment history table, tracking payment statuses from 2018 to 2025. It uses codes such as \"CO\" (Charge Off), numerical values (e.g., 30, 60, 90, 120) to indicate days past due, and checkmarks ($\\checkmark$) to denote current or terms met. The table highlights consistent charge-offs (CO) from 2019 to 2025, with earlier years (2018) showing a mix of on-time payments, past due statuses, and eventual charge-offs. A legend at the bottom explains the codes used in the table."
+            }
+          ],
+          "prefix_summary": "## PREMIER BKCRD/FIRST PREMIER"
+        }
+      ],
+      "prefix_summary": "# 2/27/25, 6:19 PM"
+    },
+    {
+      "title": "Payment history guide",
+      "node_id": "0067",
+      "text": "# Payment history guide\n\nCharge Off as of Feb 2025, Jan 2025, Dec 2024, Nov 2024, Oct 2024, Sep 2024, Aug 2024, Jul 2024, Jun 2024, May 2024, Apr 2024, Mar 2024, Feb 2024, Jan 2024, Dec 2023, Nov 2023, Oct 2023, Sep 2023, Aug 2023, Jul 2023, Jun 2023, May 2023, Apr 2023, Mar 2023, Feb 2023, Jan 2023, Dec 2022, Nov 2022, Oct 2022, Sep 2022, Aug 2022, Jul 2022, Jun 2022, May 2022, Apr 2022, Mar 2022, Feb 2022, Jan 2022, Dec 2021, Nov 2021, Oct 2021, Sep 2021, Aug 2021, Jul 2021, Jun 2021, May 2021, Apr 2021, Mar 2021, Feb 2021, Jan 2021, Dec 2020, Nov 2020, Oct 2020, Sep 2020, Aug 2020, Jul 2020, Jun 2020, May 2020, Apr 2020, Mar 2020, Feb 2020, Jan 2020, Dec 2019, Nov 2019, Oct 2019, Sep 2019, Aug 2019, Jul 2019, Jun 2019, May 2019, Apr 2019, Mar 2019, Feb 2019, Jan 2019 120 days past due as of Dec 2018 90 days past due as of Nov 2018 60 days past due as of Oct 2018 30 days past due as of Sep 2018 This account is scheduled to continue on record until May 2025.",
+      "line_num": 599,
+      "nodes": [
+        {
+          "title": "Balance Histories",
+          "node_id": "0068",
+          "text": "## Balance Histories\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Jan 2025 | $\\$ 1,401$ | $\\$ 0$ | $\\$ 0$ on $1 / 23 / 2019$  |\n|  Dec 2024 | $\\$ 1,401$ | $\\$ 0$ | $\\$ 0$ on $1 / 23 / 2019$  |\n|  Nov 2024 | $\\$ 1,401$ | $\\$ 0$ | $\\$ 0$ on $1 / 23 / 2019$  |\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Oct 2024 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Sep 2024 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Aug 2024 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Jul 2024 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Jun 2024 | $1,401 | $0 | $0 on 1/23/2019  |\n|  May 2024 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Apr 2024 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Mar 2024 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Feb 2024 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Jan 2024 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Dec 2023 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Nov 2023 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Oct 2023 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Sep 2023 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Aug 2023 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Jul 2023 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Jun 2023 | $1,401 | $0 | $0 on 1/23/2019  |\n|  May 2023 | $1,401 | $0 | $0 on 1/23/2019  |\n|  Apr 2023 | $1,401 | $0 | $0 on 1/23/2019  |\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Mar 2023 | \\$1,401 | \\$0 | \\$0 on 1/23/2019  |\n|  Feb 2023 | \\$1,401 | \\$0 | \\$0 on 1/23/2019  |",
+          "line_num": 603,
+          "summary": "The partial document provides a table of balance histories over a period from February 2023 to January 2025. It includes details such as the balance amount, scheduled payments, and payments made. The balance remains consistent at $1,401 throughout the period, with no scheduled payments or payments made, as indicated by \"$0\" for both columns. All payments are noted as \"$0 on 1/23/2019,\" suggesting no changes or updates in payment activity during the documented timeframe."
+        }
+      ],
+      "prefix_summary": "The partial document provides a detailed payment history guide, listing a series of \"Charge Off\" statuses from January 2019 to February 2025. It also notes instances of being 30, 60, 90, and 120 days past due from September to December 2018. Additionally, it mentions that the account is scheduled to remain on record until May 2025."
+    },
+    {
+      "title": "Additional info",
+      "node_id": "0069",
+      "text": "# Additional info\n\nBetween Feb 2023 and Jan 2025, your credit limit/high balance was \\$1,000",
+      "line_num": 638,
+      "nodes": [
+        {
+          "title": "Contact Info",
+          "node_id": "0070",
+          "text": "## Contact Info\n\nAddress 601 S MINNESOTA AVE, SIOUX FALLS SD 57104 Phone Number (800) 987-5521",
+          "line_num": 642,
+          "summary": "## Contact Info\n\nAddress 601 S MINNESOTA AVE, SIOUX FALLS SD 57104 Phone Number (800) 987-5521"
+        },
+        {
+          "title": "Comment",
+          "node_id": "0071",
+          "text": "## Comment",
+          "line_num": 646,
+          "summary": "## Comment"
+        },
+        {
+          "title": "Current:",
+          "node_id": "0072",
+          "text": "## Current:\n\nAccount information disputed by consumer (Meets requirement of the Fair Credit Reporting Act).",
+          "line_num": 648,
+          "summary": "## Current:\n\nAccount information disputed by consumer (Meets requirement of the Fair Credit Reporting Act)."
+        },
+        {
+          "title": "Previous:",
+          "node_id": "0073",
+          "text": "## Previous:\n\nAccount information disputed by consumer (Meets requirement of the Fair Credit Reporting Act).\n\nFeb 2022 to Jan 2025",
+          "line_num": 652,
+          "summary": "## Previous:\n\nAccount information disputed by consumer (Meets requirement of the Fair Credit Reporting Act).\n\nFeb 2022 to Jan 2025"
+        },
+        {
+          "title": "Reinvestigation Info",
+          "node_id": "0074",
+          "text": "## Reinvestigation Info\n\nThis item was updated from our processing of your dispute in Jan 2025.",
+          "line_num": 658,
+          "summary": "## Reinvestigation Info\n\nThis item was updated from our processing of your dispute in Jan 2025."
+        }
+      ],
+      "prefix_summary": "# Additional info\n\nBetween Feb 2023 and Jan 2025, your credit limit/high balance was \\$1,000"
+    },
+    {
+      "title": "PREMIER BKCRD/FIRST PREMIER",
+      "node_id": "0075",
+      "text": "# PREMIER BKCRD/FIRST PREMIER",
+      "line_num": 662,
+      "nodes": [
+        {
+          "title": "UNDER DISPUTE",
+          "node_id": "0076",
+          "text": "## UNDER DISPUTE\n\nAccount Info\n\n|  Account Name | PREMIER BKCRD/FIRST PREMIER | Balance | \\$563  |\n| --- | --- | --- | --- |\n|  Account Number | 543362XXXXXXXXXXX | Balance Updated | 02/02/2025  |\n|  Account Type | Credit card | Recent Payment | -  |\n|  Responsibility | Individual | Monthly Payment | -  |\n|  Date Opened | 01/26/2015 | Credit Limit | \\$400  |\n|  Status | Account charged off. \\$563 written off. \\$563 past due as of Feb 2025. | Highest Balance | \\$587  |\n|  Status Updated | May 2019 | Terms | -  |\n|   |  | On Record Until | May 2025  |",
+          "line_num": 664,
+          "summary": "## UNDER DISPUTE\n\nAccount Info\n\n|  Account Name | PREMIER BKCRD/FIRST PREMIER | Balance | \\$563  |\n| --- | --- | --- | --- |\n|  Account Number | 543362XXXXXXXXXXX | Balance Updated | 02/02/2025  |\n|  Account Type | Credit card | Recent Payment | -  |\n|  Responsibility | Individual | Monthly Payment | -  |\n|  Date Opened | 01/26/2015 | Credit Limit | \\$400  |\n|  Status | Account charged off. \\$563 written off. \\$563 past due as of Feb 2025. | Highest Balance | \\$587  |\n|  Status Updated | May 2019 | Terms | -  |\n|   |  | On Record Until | May 2025  |"
+        },
+        {
+          "title": "5 Payment History",
+          "node_id": "0077",
+          "text": "## 5 Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2025 | CO | CO | - | - | - | - | - | - | - | - | - | -  |\n|  2024 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2023 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2022 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2021 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2020 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2019 | 90 | 120 | 90 | 120 | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2018 | - | - | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | 30 | 60 | 90  |\n|  $\\checkmark$ | Current / Terms met |  | 30 | Past due 30 days |  |  |  |  |  |  |  |   |\n|  60 | Past due 60 days |  | 90 | Past due 90 days |  |  |  |  |  |  |  |   |",
+          "line_num": 678,
+          "summary": "The partial document provides a detailed payment history table spanning from 2018 to 2025. It tracks monthly payment statuses, including codes such as \"CO\" (Charge Off), numerical indicators for days past due (e.g., 30, 60, 90, 120), and checkmarks ($\\checkmark$) indicating current or on-time payments. The table highlights a consistent \"CO\" status from 2020 to 2025, with earlier years showing a mix of on-time payments, delinquencies, and charge-offs. A legend at the bottom explains the symbols used, such as \"Current / Terms met\" and \"Past due\" categories."
+        }
+      ],
+      "prefix_summary": "# PREMIER BKCRD/FIRST PREMIER"
+    },
+    {
+      "title": "Payment history guide",
+      "node_id": "0078",
+      "text": "# Payment history guide\n\nCharge Off as of Feb 2025, Jan 2025, Dec 2024, Nov 2024, Oct 2024, Sep 2024, Aug 2024, Jul 2024, Jun 2024, May 2024, Apr 2024, Mar 2024, Feb 2024, Jan 2024, Dec 2023, Nov 2023, Oct 2023, Sep 2023, Aug 2023, Jul 2023, Jun 2023, May 2023, Apr 2023, Mar 2023, Feb 2023, Jan 2023, Dec 2022, Nov 2022, Oct 2022, Sep 2022, Aug 2022, Jul 2022, Jun 2022, May 2022, Apr 2022, Mar 2022, Feb 2022, Jan 2022, Dec 2021, Nov 2021, Oct 2021, Sep 2021, Aug 2021, Jul 2021, Jun 2021, May 2021, Apr 2021, Mar 2021, Feb 2021, Jan 2021, Dec 2020, Nov 2020, Oct 2020, Sep 2020, Aug 2020, Jul 2020, Jun 2020, May 2020, Apr 2020, Mar 2020, Feb 2020, Jan 2020, Dec 2019, Nov 2019, Oct 2019, Sep 2019, Aug 2019, Jul 2019, Jun 2019, May 2019, Apr 2019\n\n120 days past due as of Mar 2019, Jan 2019 90 days past due as of Feb 2019, Dec 2018, Nov 2018 60 days past due as of Oct 2018 30 days past due as of Sep 2018 This account is scheduled to continue on record until May 2025.",
+      "line_num": 693,
+      "nodes": [
+        {
+          "title": "Balance Histories",
+          "node_id": "0079",
+          "text": "## Balance Histories\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Jan 2025 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Dec 2024 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Nov 2024 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Oct 2024 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Sep 2024 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Aug 2024 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Jul 2024 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Jun 2024 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  May 2024 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Apr 2024 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Mar 2024 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Feb 2024 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Jan 2024 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Dec 2023 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Nov 2023 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Oct 2023 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Sep 2023 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Aug 2023 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Jul 2023 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Jun 2023 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  May 2023 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Apr 2023 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Mar 2023 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Feb 2023 | \\$563 | \\$0 | \\$0 on 2/23/2019  |\n|  Additional info |  |  |   |\n|  Between Feb 2023 and Jan 2025, your credit limit/high balance was \\$400 |  |  |   |",
+          "line_num": 699,
+          "summary": "The partial document provides a detailed balance history for a specified period, listing monthly balances, scheduled payments, and payments made. It shows a consistent balance of $563 from February 2023 to January 2025, with no scheduled payments or payments made during this time. Additionally, it notes that the credit limit or high balance during this period was $400."
+        }
+      ],
+      "prefix_summary": "The partial document provides a detailed payment history guide, listing instances of \"Charge Off\" from December 2019 to February 2025. It also outlines periods of delinquency, including 120 days past due in early 2019, 90 days past due in late 2018 to early 2019, 60 days past due in October 2018, and 30 days past due in September 2018. Additionally, it notes that the account is scheduled to remain on record until May 2025."
+    },
+    {
+      "title": "Contact Info",
+      "node_id": "0080",
+      "text": "# Contact Info\n\n**Address** 601 S MINNESOTA AVE, SIOUX FALLS SD 57104\n\n**Phone Number** (800) 987-5521",
+      "line_num": 733,
+      "summary": "# Contact Info\n\n**Address** 601 S MINNESOTA AVE, SIOUX FALLS SD 57104\n\n**Phone Number** (800) 987-5521"
+    },
+    {
+      "title": "Comment",
+      "node_id": "0081",
+      "text": "# Comment\n\n**Current:**\n\nAccount information disputed by consumer (Meets requirement of the Fair Credit Reporting Act).\n\n**Previous:**\n\nAccount information disputed by consumer (Meets requirement of the Fair Credit Reporting Act).\n\nFeb 2022 to Jan 2025",
+      "line_num": 739,
+      "summary": "# Comment\n\n**Current:**\n\nAccount information disputed by consumer (Meets requirement of the Fair Credit Reporting Act).\n\n**Previous:**\n\nAccount information disputed by consumer (Meets requirement of the Fair Credit Reporting Act).\n\nFeb 2022 to Jan 2025"
+    },
+    {
+      "title": "Reinvestigation Info",
+      "node_id": "0082",
+      "text": "# Reinvestigation Info\n\nThis item was updated from our processing of your dispute in Jan 2025.",
+      "line_num": 751,
+      "summary": "# Reinvestigation Info\n\nThis item was updated from our processing of your dispute in Jan 2025."
+    },
+    {
+      "title": "REGIONAL ACCEPTANCE CORP",
+      "node_id": "0083",
+      "text": "# REGIONAL ACCEPTANCE CORP",
+      "line_num": 755,
+      "nodes": [
+        {
+          "title": "UNDER DISPUTE",
+          "node_id": "0084",
+          "text": "## UNDER DISPUTE",
+          "line_num": 757,
+          "summary": "## UNDER DISPUTE"
+        }
+      ],
+      "prefix_summary": "# REGIONAL ACCEPTANCE CORP"
+    },
+    {
+      "title": "Account Info",
+      "node_id": "0085",
+      "text": "# Account Info\n\n**Account Name** REGIONAL ACCEPTANCE CORP\n\n**Balance** - **270XXXX**\n\n**Balance Updated** 02/26/2023\n\n**Account Type** Auto Loan\n\n**Recent Payment** -\n\n|  Responsibility | Joint with ANGEL GONZALES | Monthly Payment | -  |\n| --- | --- | --- | --- |\n|  Date Opened | 04/29/2016 | Original Balance | \\$18,727  |\n|  Status | Account charged off. \\$10,076 written off. | Highest Balance | -  |\n|  Status Updated | Jan 2021 | Terms | 82 Months  |\n|   |  | On Record Until | Jul 2027  |",
+      "line_num": 759,
+      "summary": "# Account Info\n\n**Account Name** REGIONAL ACCEPTANCE CORP\n\n**Balance** - **270XXXX**\n\n**Balance Updated** 02/26/2023\n\n**Account Type** Auto Loan\n\n**Recent Payment** -\n\n|  Responsibility | Joint with ANGEL GONZALES | Monthly Payment | -  |\n| --- | --- | --- | --- |\n|  Date Opened | 04/29/2016 | Original Balance | \\$18,727  |\n|  Status | Account charged off. \\$10,076 written off. | Highest Balance | -  |\n|  Status Updated | Jan 2021 | Terms | 82 Months  |\n|   |  | On Record Until | Jul 2027  |"
+    },
+    {
+      "title": "Payment History",
+      "node_id": "0086",
+      "text": "# Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2023 | CO | CO | - | - | - | - | - | - | - | - | - | -  |\n|  2022 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2021 | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO | CO  |\n|  2020 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | VS | VS  |\n|  2019 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n|  $\\checkmark$ | Current / Terms met |  | VS | Voluntarily\nsurrendered |  |  |  |  |  |  |  |   |\n|  CO | Charge off |  |  |  |  |  |  |  |  |  |  |   |",
+      "line_num": 778,
+      "nodes": [
+        {
+          "title": "Payment history guide",
+          "node_id": "0087",
+          "text": "## Payment history guide\n\nCharge Off as of Jan 2021 to Feb 2023 Voluntarily Surrendered as of Dec 2020, Nov 2020\n\nThis account is scheduled to continue on record until Jul 2027.",
+          "line_num": 791,
+          "summary": "## Payment history guide\n\nCharge Off as of Jan 2021 to Feb 2023 Voluntarily Surrendered as of Dec 2020, Nov 2020\n\nThis account is scheduled to continue on record until Jul 2027."
+        },
+        {
+          "title": "Contact Info",
+          "node_id": "0088",
+          "text": "## Contact Info\n\nAddress 1424 E FIRE TOWER RD, GREENVILLE NC 27858 Phone Number (866) 644-7687",
+          "line_num": 797,
+          "summary": "## Contact Info\n\nAddress 1424 E FIRE TOWER RD, GREENVILLE NC 27858 Phone Number (866) 644-7687"
+        }
+      ],
+      "prefix_summary": "The partial document provides a payment history table for the years 2019 to 2023, detailing the payment status for each month. Key points include:\n\n1. **Payment Status Codes**:\n   - \"✔\" indicates payments were current and terms were met.\n   - \"CO\" represents a charge-off status.\n   - \"VS\" indicates voluntary surrender.\n\n2. **Yearly Breakdown**:\n   - 2019: All months show payments as current (\"✔\").\n   - 2020: Payments were current (\"✔\") until October, followed by voluntary surrender (\"VS\") in November and December.\n   - 2021 and 2022: All months show a charge-off status (\"CO\").\n   - 2023: Charge-off status (\"CO\") is recorded for January and February, with no data for subsequent months.\n\n3. **Transition in Payment Status**:\n   - A shift from current payments in 2019 and early 2020 to voluntary surrender and charge-off statuses in later years."
+    },
+    {
+      "title": "2/27/25, 6:19 PM",
+      "node_id": "0089",
+      "text": "# 2/27/25, 6:19 PM",
+      "line_num": 801,
+      "nodes": [
+        {
+          "title": "Annual Credit Report - Experian",
+          "node_id": "0090",
+          "text": "## Annual Credit Report - Experian",
+          "line_num": 803,
+          "nodes": [
+            {
+              "title": "Comment",
+              "node_id": "0091",
+              "text": "### Comment\n\n**Current:**\n\n**Transferred to recovery.**\n\n**Previous:**\n\n**Transferred to recovery.**\n\nMay 2022 to Jan 2023",
+              "line_num": 805,
+              "summary": "### Comment\n\n**Current:**\n\n**Transferred to recovery.**\n\n**Previous:**\n\n**Transferred to recovery.**\n\nMay 2022 to Jan 2023"
+            },
+            {
+              "title": "Reinvestigation Info",
+              "node_id": "0092",
+              "text": "### Reinvestigation Info\n\nThis item remained unchanged from our processing of your dispute in Jan 2025.",
+              "line_num": 817,
+              "summary": "### Reinvestigation Info\n\nThis item remained unchanged from our processing of your dispute in Jan 2025."
+            },
+            {
+              "title": "REPUBLIC FINANCE LLC",
+              "node_id": "0093",
+              "text": "### REPUBLIC FINANCE LLC",
+              "line_num": 821,
+              "nodes": [
+                {
+                  "title": "Account Info",
+                  "node_id": "0094",
+                  "text": "#### Account Info\n\n|  Account Name | REPUBLIC FINANCE LLC | Balance | -  |\n| --- | --- | --- | --- |\n|  Account Number | 142600XXXXXXXX | Balance Updated | -  |\n|  Account Type | Note Loan | Recent Payment | -  |\n|  Responsibility | Joint with ANGEL S GONZALES | Monthly Payment | -  |\n|  Date Opened | 01/30/2020 | Original Balance | $8,575  |\n|  Status | Paid, Closed/Never late. | Highest Balance | -  |\n|  Status Updated | Sep 2023 | Terms | 48 Months  |\n|   |  | On Record Until | Sep 2033  |",
+                  "line_num": 823,
+                  "summary": "#### Account Info\n\n|  Account Name | REPUBLIC FINANCE LLC | Balance | -  |\n| --- | --- | --- | --- |\n|  Account Number | 142600XXXXXXXX | Balance Updated | -  |\n|  Account Type | Note Loan | Recent Payment | -  |\n|  Responsibility | Joint with ANGEL S GONZALES | Monthly Payment | -  |\n|  Date Opened | 01/30/2020 | Original Balance | $8,575  |\n|  Status | Paid, Closed/Never late. | Highest Balance | -  |\n|  Status Updated | Sep 2023 | Terms | 48 Months  |\n|   |  | On Record Until | Sep 2033  |"
+                }
+              ],
+              "prefix_summary": "### REPUBLIC FINANCE LLC"
+            }
+          ],
+          "prefix_summary": "## Annual Credit Report - Experian"
+        }
+      ],
+      "prefix_summary": "# 2/27/25, 6:19 PM"
+    },
+    {
+      "title": "Payment History",
+      "node_id": "0095",
+      "text": "# Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2023 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | CLS | - | - | -  |\n|  2022 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n|  2021 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n|  2020 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n|  $\\checkmark$ Current / Terms met |  | CLS | Closed |  |  |  |  |  |  |  |  |   |\n\nThis account is scheduled to continue on record until Sep 2033.",
+      "line_num": 835,
+      "nodes": [
+        {
+          "title": "Balance Histories",
+          "node_id": "0096",
+          "text": "## Balance Histories\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Aug 2023 | \\$1,961 | \\$295 | \\$295 on 8/31/2023  |\n|  Jul 2023 | \\$2,200 | \\$295 | \\$295 on 7/31/2023  |\n|  Jun 2023 | \\$2,433 | \\$295 | \\$295 on 6/30/2023  |\n|  May 2023 | \\$2,661 | \\$295 | \\$295 on 5/24/2023  |\n|  Apr 2023 | \\$2,896 | \\$295 | \\$295 on 4/28/2023  |\n|  Mar 2023 | \\$3,112 | \\$295 | \\$295 on 3/31/2023  |\n|  Feb 2023 | \\$3,321 | \\$295 | \\$295 on 2/28/2023  |",
+          "line_num": 847,
+          "summary": "The partial document provides a table summarizing balance histories over several months, including the date, balance amount, scheduled payment, and the actual payment made with corresponding dates. It shows a consistent monthly payment of $295, with balances decreasing over time from February 2023 to August 2023."
+        },
+        {
+          "title": "Additional info",
+          "node_id": "0097",
+          "text": "## Additional info\n\nThe original amount of this account was $\\$ 8,575$",
+          "line_num": 859,
+          "summary": "## Additional info\n\nThe original amount of this account was $\\$ 8,575$"
+        }
+      ],
+      "prefix_summary": "The partial document provides a payment history table for the years 2020 to 2023, indicating consistent payments (marked with checkmarks) for most months. In 2023, the account was closed (marked as \"CLS\") in September. The account is noted to remain on record until September 2033."
+    },
+    {
+      "title": "SPECIALIZED LOAN SERVICI",
+      "node_id": "0098",
+      "text": "# SPECIALIZED LOAN SERVICI\n\nUNDER DISPUTE\n\nAccount Info\n\n|  Account Name | SPECIALIZED LOAN SERVICI | Balance | \\$33,693  |\n| --- | --- | --- | --- |\n|  Account Number | 100922XXXX | Balance Updated | 01/31/2024  |\n|  Account Type | Mortgage | Recent Payment | -  |\n|  Responsibility | Joint with ANGEL S GONZALES | Monthly Payment | -  |\n|  Date Opened | 02/12/2007 | Original Balance | \\$33,300  |\n|  Status | Account charged off. \\$2,367 written off. | Highest Balance | -  |\n|   | \\$33,693 past due as of Jan 2024. Balloon payment of \\$30,864 due Mar 2037. | Terms | 30 Years  |\n|  Status Updated | Nov 2023 | On Record Until | Jan 2029  |",
+      "line_num": 863,
+      "nodes": [
+        {
+          "title": "Payment History",
+          "node_id": "0099",
+          "text": "## Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2024 | CO | - | - | - | - | - | - | - | - | - | - | -  |\n|  2023 | 180 | 180 | 180 | 180 | 180 | 180 | 180 | 180 | 180 | 180 | CO | CO  |\n|  2022 | $\\checkmark$ | $\\checkmark$ | 30 | $\\checkmark$ | 30 | 60 | 90 | 120 | 150 | 180 | 180 | 180  |\n|  2021 | $\\checkmark$ | ND | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n|  2020 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n|  2019 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n\n|  2018 | - | - | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | 30 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  $\\checkmark$ | Current / Terms met | 30 | Past due 30 days |  |  |  |  |  |  |  |  |   |\n|  60 | Past due 60 days | 90 | Past due 90 days |  |  |  |  |  |  |  |  |   |\n|  120 | Past due 120 days | 150 | Past due 150 days |  |  |  |  |  |  |  |  |   |\n|  180 | Past due 180 days | CO | Charge off |  |  |  |  |  |  |  |  |   |\n|  ND | No data for this period |  |  |  |  |  |  |  |  |  |  |   |",
+          "line_num": 879,
+          "summary": "The partial document provides a detailed payment history table spanning from 2018 to 2024. It tracks monthly payment statuses, including on-time payments (denoted by \"✓\"), late payments categorized by the number of days past due (30, 60, 90, 120, 150, 180), charge-offs (CO), and periods with no data (ND). The table highlights consistent on-time payments in earlier years (2019-2020), increasing delinquencies in 2022, and charge-offs in late 2023 and 2024. A legend at the bottom explains the symbols and terms used in the table."
+        }
+      ],
+      "prefix_summary": "The partial document provides details about a mortgage account with Specialized Loan Servicing. It includes account information such as the account name, number, type, and responsibility (joint with Angel S. Gonzales). The account has a balance of $33,693, with $2,367 written off and the status marked as charged off. The account is past due as of January 2024, with a balloon payment of $30,864 due in March 2037. The account was opened in February 2007, has a 30-year term, and will remain on record until January 2029. The balance was last updated in January 2024, and the status was last updated in November 2023. No recent or monthly payments are recorded."
+    },
+    {
+      "title": "Payment history guide",
+      "node_id": "0100",
+      "text": "# Payment history guide\n\nCharge Off as of Jan 2024, Dec 2023, Nov 2023 180 days past due as of Oct 2023, Sep 2023, Aug 2023, Jul 2023, Jun 2023, May 2023, Apr 2023, Mar 2023, Feb 2023, Jan 2023, Dec 2022, Nov 2022, Oct 2022 150 days past due as of Sep 2022 120 days past due as of Aug 2022 90 days past due as of Jul 2022 60 days past due as of Jun 2022 30 days past due as of May 2022, Mar 2022, Jul 2018 This account is scheduled to continue on record until Jan 2029.",
+      "line_num": 898,
+      "nodes": [
+        {
+          "title": "Balance Histories",
+          "node_id": "0101",
+          "text": "## Balance Histories\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Dec 2023 | $\\$ 33,682$ | $\\$ 0$ | $\\$ 0$ on $4 / 7 / 2022$  |\n|  Nov 2023 | $\\$ 33,672$ | $\\$ 0$ | $\\$ 0$ on $4 / 7 / 2022$  |\n|  Oct 2023 | $\\$ 33,679$ | $\\$ 21$ | $\\$ 0$ on $4 / 7 / 2022$  |\n|  Sep 2023 | $\\$ 33,552$ | $\\$ 21$ | $\\$ 0$ on $4 / 7 / 2022$  |\n\n|  Date | Balance | Scheduled Payment | Paid  |\n| --- | --- | --- | --- |\n|  Aug 2023 | \\$33,540 | \\$21 | \\$0 on 4/7/2022  |\n|  Jul 2023 | \\$33,528 | \\$21 | \\$0 on 4/7/2022  |\n|  Jun 2023 | \\$33,517 | \\$21 | \\$0 on 4/7/2022  |\n|  May 2023 | \\$33,505 | \\$21 | \\$0 on 4/7/2022  |\n|  Apr 2023 | \\$33,493 | \\$21 | \\$0 on 4/7/2022  |\n|  Mar 2023 | \\$33,480 | \\$21 | \\$0 on 4/7/2022  |\n|  Feb 2023 | \\$33,468 | \\$21 | \\$0 on 4/7/2022  |",
+          "line_num": 902,
+          "summary": "The partial document provides a table summarizing balance histories over several months, including details such as the balance amount, scheduled payments, and payments made. It shows that the balance has slightly fluctuated over time, with scheduled payments of $21 for most months, but no payments have been made since April 7, 2022. The balance has gradually increased in recent months, with no significant changes in payment activity."
+        }
+      ],
+      "prefix_summary": "# Payment history guide\n\nCharge Off as of Jan 2024, Dec 2023, Nov 2023 180 days past due as of Oct 2023, Sep 2023, Aug 2023, Jul 2023, Jun 2023, May 2023, Apr 2023, Mar 2023, Feb 2023, Jan 2023, Dec 2022, Nov 2022, Oct 2022 150 days past due as of Sep 2022 120 days past due as of Aug 2022 90 days past due as of Jul 2022 60 days past due as of Jun 2022 30 days past due as of May 2022, Mar 2022, Jul 2018 This account is scheduled to continue on record until Jan 2029."
+    },
+    {
+      "title": "Additional info",
+      "node_id": "0102",
+      "text": "# Additional info\n\nThe original amount of this account was $\\$ 33,300$",
+      "line_num": 921,
+      "nodes": [
+        {
+          "title": "Contact Info",
+          "node_id": "0103",
+          "text": "## Contact Info\n\nAddress PO BOX 630147, LITTLETON CO 80163 Phone Number (800) 315-4757",
+          "line_num": 925,
+          "summary": "## Contact Info\n\nAddress PO BOX 630147, LITTLETON CO 80163 Phone Number (800) 315-4757"
+        },
+        {
+          "title": "Comment",
+          "node_id": "0104",
+          "text": "## Comment",
+          "line_num": 929,
+          "summary": "## Comment"
+        },
+        {
+          "title": "Current:",
+          "node_id": "0105",
+          "text": "## Current:\n\nTransferred to recovery.",
+          "line_num": 931,
+          "summary": "## Current:\n\nTransferred to recovery."
+        },
+        {
+          "title": "Previous:",
+          "node_id": "0106",
+          "text": "## Previous:\n\nTransferred to recovery. Nov 2023 to Dec 2023\n\nAccount previously in dispute - investigation complete, reported by data furnisher Feb 2022 to Apr 2022",
+          "line_num": 935,
+          "summary": "## Previous:\n\nTransferred to recovery. Nov 2023 to Dec 2023\n\nAccount previously in dispute - investigation complete, reported by data furnisher Feb 2022 to Apr 2022"
+        }
+      ],
+      "prefix_summary": "# Additional info\n\nThe original amount of this account was $\\$ 33,300$"
+    },
+    {
+      "title": "Reinvestigation Info",
+      "node_id": "0107",
+      "text": "# Reinvestigation Info\n\nThis item was updated from our processing of your dispute in Feb 2025.",
+      "line_num": 941,
+      "nodes": [
+        {
+          "title": "TBOM/MILESTONE",
+          "node_id": "0108",
+          "text": "## TBOM/MILESTONE\n\nAccount Info\n\n|  Account Name | TBOM/MILESTONE | Balance | \\$1,056  |\n| --- | --- | --- | --- |\n|  Account Number | 549806XXXXXXXXXXX | Balance Updated | 02/23/2025  |\n|  Account Type | Credit card | Recent Payment | -  |\n|  Responsibility | Individual | Monthly Payment | \\$53  |\n|  Date Opened | 12/06/2024 | Credit Limit | \\$1,000  |\n|  Status | Open/Never late. | Highest Balance | \\$1,056  |\n|  Status Updated | Feb 2025 | Terms | -  |",
+          "line_num": 945,
+          "summary": "## TBOM/MILESTONE\n\nAccount Info\n\n|  Account Name | TBOM/MILESTONE | Balance | \\$1,056  |\n| --- | --- | --- | --- |\n|  Account Number | 549806XXXXXXXXXXX | Balance Updated | 02/23/2025  |\n|  Account Type | Credit card | Recent Payment | -  |\n|  Responsibility | Individual | Monthly Payment | \\$53  |\n|  Date Opened | 12/06/2024 | Credit Limit | \\$1,000  |\n|  Status | Open/Never late. | Highest Balance | \\$1,056  |\n|  Status Updated | Feb 2025 | Terms | -  |"
+        },
+        {
+          "title": "Payment History",
+          "node_id": "0109",
+          "text": "## Payment History\n\n|   | J | F | M | A | M | J | J | A | S | 0 | N | D  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  2025 | $\\checkmark$ | $\\checkmark$ | - | - | - | - | - | - | - | - | - | -  |\n|  2024 | - | - | - | - | - | - | - | - | - | - | - | $\\checkmark$  |\n\n$\\checkmark$ Current / Terms met\n\n|  Balance Histories |  |  |   |\n| --- | --- | --- | --- |\n|  Date | Balance | Scheduled Payment | Paid  |\n|  Jan 2025 | \\$981 | \\$49 | \\$45 on 1/17/2025  |\n|  Dec 2024 | \\$864 | \\$43 | \\$0  |\n|  Additional info |  |  |   |\n|  Between Dec 2024 and Jan 2025, your credit limit/high balance was \\$1,000 |  |  |   |\n|  Contact Info |  |  |   |\n|  Address |  | PO BOX 4499,\nBEAVERTON OR 97076 |   |\n|  Phone Number |  | (800) 305-0330 |   |",
+          "line_num": 958,
+          "summary": "The partial document provides details about payment history and balance history. It includes a table showing payment compliance for specific months in 2024 and 2025, with a checkmark indicating terms met. The balance history outlines the balance, scheduled payments, and actual payments for December 2024 and January 2025, along with a note on the credit limit/high balance during this period. Additionally, it provides contact information, including an address and phone number."
+        }
+      ],
+      "prefix_summary": "# Reinvestigation Info\n\nThis item was updated from our processing of your dispute in Feb 2025."
+    },
+    {
+      "title": "Public Records",
+      "node_id": "0110",
+      "text": "# Public Records\n\nInformation gathered from courts or other government agencies about legal matters associated with you. The most common Public Records are bankruptcies, tax liens, and monetary judgments.\n\nNo public records reported.",
+      "line_num": 979,
+      "nodes": [
+        {
+          "title": "Hard Inquiries",
+          "node_id": "0111",
+          "text": "## Hard Inquiries\n\nHard inquiries are requests for your consumer information based on an action or process initiated by you generally related to a credit or other monetary obligation, such as when you apply for credit, rental property, or utility service, or default on a loan causing it to be sent to a collection agency. Hard inquiries are displayed to companies that receive your consumer report and may stay on your report at least two years.",
+          "line_num": 985,
+          "summary": "## Hard Inquiries\n\nHard inquiries are requests for your consumer information based on an action or process initiated by you generally related to a credit or other monetary obligation, such as when you apply for credit, rental property, or utility service, or default on a loan causing it to be sent to a collection agency. Hard inquiries are displayed to companies that receive your consumer report and may stay on your report at least two years."
+        },
+        {
+          "title": "FD/MR COOPER",
+          "node_id": "0112",
+          "text": "## FD/MR COOPER\n\nInquired on 02/11/2025\n\nPO BOX 530090\nATLANTA GA, 30353\nReal Estate. This inquiry is scheduled to continue on record until Mar 2027.",
+          "line_num": 989,
+          "summary": "## FD/MR COOPER\n\nInquired on 02/11/2025\n\nPO BOX 530090\nATLANTA GA, 30353\nReal Estate. This inquiry is scheduled to continue on record until Mar 2027."
+        },
+        {
+          "title": "CAPITAL ONE",
+          "node_id": "0113",
+          "text": "## CAPITAL ONE\n\nInquired on 12/29/2024\n\n15000 CAPITAL ONE DR RICHMOND VA, 23238\n\nCredit Granting. This inquiry is scheduled to continue on record until Jan 2027.",
+          "line_num": 997,
+          "summary": "## CAPITAL ONE\n\nInquired on 12/29/2024\n\n15000 CAPITAL ONE DR RICHMOND VA, 23238\n\nCredit Granting. This inquiry is scheduled to continue on record until Jan 2027."
+        },
+        {
+          "title": "REPUBLIC FINANCE",
+          "node_id": "0114",
+          "text": "## REPUBLIC FINANCE\n\nLLC\nInquired on 10/30/2023\n\n7031 COMMERCE CIR\nSTE 100 BATON\nROUGE LA, 70809\nUnspecified. This inquiry is scheduled to continue on record until Nov 2025.",
+          "line_num": 1005,
+          "summary": "## REPUBLIC FINANCE\n\nLLC\nInquired on 10/30/2023\n\n7031 COMMERCE CIR\nSTE 100 BATON\nROUGE LA, 70809\nUnspecified. This inquiry is scheduled to continue on record until Nov 2025."
+        },
+        {
+          "title": "DT CREDIT",
+          "node_id": "0115",
+          "text": "## DT CREDIT\n\nInquired on 06/21/2023\n\nPO BOX 2997\nPHOENIX AZ, 85062\nAuto loan. This inquiry is scheduled to continue on record until Jul 2025.",
+          "line_num": 1015,
+          "summary": "## DT CREDIT\n\nInquired on 06/21/2023\n\nPO BOX 2997\nPHOENIX AZ, 85062\nAuto loan. This inquiry is scheduled to continue on record until Jul 2025."
+        }
+      ],
+      "prefix_summary": "# Public Records\n\nInformation gathered from courts or other government agencies about legal matters associated with you. The most common Public Records are bankruptcies, tax liens, and monetary judgments.\n\nNo public records reported."
+    },
+    {
+      "title": "Soft Inquiries",
+      "node_id": "0116",
+      "text": "# Soft Inquiries \n\nSoft inquiries are generally initiated by others, like companies making promotional offers or lenders periodically reviewing your existing credit accounts. Soft inquiries also include checking your own credit report or using credit monitoring services, and have no impact on your credit score.\n\n|  AT\\&T SERVICES\nInquired on 08/06/2024\n200 W ATT CENTER DR, HOFFMAN ESTATES IL 60192 | CAPITAL ONE\nInquired on 02/15/2025\n15000 CAPITAL ONE DR, RICHMOND VA 23238 | CAPITAL ONE\nInquired on 12/29/2024\n15000 CAPITAL ONE DR, RICHMOND VA 23238 | CLM/FDR/ICONIC DEBT RELIEF Inquired on 01/16/2025\n1875 S GRANT ST STE 450, SAN MATEO CA 94402  |\n| --- | --- | --- | --- |\n|  CMS/DHS\nInquired on 02/19/2025\n7500 SECURITY BLVD, BALTIMORE MD 21244 | CONSUMERINFO.COM\nInquired on 02/27/2025\n475 ANTON BLVD, COSTA MESA CA 92626 | CONTINENTAL FINANCE COMP Inquired on 01/22/2025\n4550 NEW LINDEN HILL RD #400, WILMINGTON DE 19808 | CONTINENTAL FINANCE/CELT Inquired on 03/19/2024\n4550 NEW LINDEN HILL RD #400, WILMINGTON DE 19808  |\n|  CREDCO/LOANDEPOT\nInquired on 08/07/2024\nPO BOX 509124, SAN DIEGO CA 92150 (800) 637-2422 | CREDIT KARMA\nInquired on 02/27/2025, 02/25/2025, 02/24/2025, 02/23/2025, 02/22/2025, | CREDIT KARMA\nInquired on 02/23/2025, 02/19/2025, 02/15/2025, 02/12/2025, 02/08/2025, | CREDIT KARMA INC Inquired on 02/11/2025, 12/29/2024, 10/01/2024, 09/03/2024, 06/25/2024,  |\n\n|   | 02/21/2025, | 02/06/2025, | 05/23/2024 and 03/13  |\n| --- | --- | --- | --- |\n|   | 02/20/2025, | 02/01/2025, | /2024  |\n|   | 02/19/2025, | 01/29/2025, |   |\n|   | 02/18/2025, | 01/26/2025, | 760 MARKET ST FL 2,  |\n|   | 02/17/2025, | 01/22/2025, | SAN FRANCISCO CA  |\n|   | 02/16/2025, | 01/18/2025, | 94102  |\n|   | 02/15/2025, | 01/15/2025, |   |\n|   | 02/12/2025, | 01/11/2025, |   |\n|   | 02/11/2025, | 01/08/2025, |   |\n|   | 02/10/2025, | 01/04/2025, |   |\n|   | 02/09/2025, | 01/01/2025, |   |\n|   | 02/08/2025, | 12/29/2024, |   |\n|   | 02/07/2025, | 12/25/2024, |   |\n|   | 02/06/2025, | 12/21/2024, |   |\n|   | 02/05/2025, | 12/18/2024, |   |\n|   | 02/02/2025, | 12/14/2024, |   |\n|   | 02/01/2025, | 12/11/2024, |   |\n|   | 01/30/2025, | 12/07/2024, |   |\n|   | 01/29/2025, | 12/04/2024, |   |\n|   | 01/28/2025, | 12/01/2024, |   |\n|   | 01/26/2025, | 11/27/2024, |   |\n|   | 01/25/2025, | 11/23/2024, |   |\n|   | 01/24/2025, | 11/20/2024, |   |\n|   | 01/23/2025, | 11/16/2024, |   |\n|   | 01/22/2025, | 11/13/2024, |   |\n|   | 01/19/2025, | 11/09/2024, |   |\n|   | 01/18/2025, | 11/06/2024, |   |\n|   | 01/17/2025, | 11/02/2024, |   |\n|   | 01/16/2025, | 10/30/2024, |   |\n|   | 01/12/2025, | 10/27/2024, |   |\n|   | 01/11/2025, | 10/23/2024, |   |\n|   | 01/10/2025, | 10/19/2024, |   |\n\n|   | 01/09/2025, | 10/16/2024,  |\n| --- | --- | --- |\n|   | 01/08/2025, | 10/12/2024,  |\n|   | 01/07/2025, | 10/09/2024,  |\n|   | 01/06/2025, | 10/02/2024,  |\n|   | 01/05/2025, | 09/28/2024,  |\n|   | 01/04/2025, | 09/25/2024,  |\n|   | 01/01/2025, | 09/21/2024,  |\n|   | 12/31/2024, | 09/18/2024,  |\n|   | 12/30/2024, | 09/14/2024,  |\n|   | 12/29/2024, | 09/11/2024,  |\n|   | 12/25/2024, | 09/07/2024,  |\n|   | 12/23/2024, | 09/04/2024,  |\n|   | 12/21/2024, | 08/31/2024,  |\n|   | 12/20/2024, | 08/28/2024,  |\n|   | 12/19/2024, | 08/24/2024,  |\n|   | 12/17/2024, | 08/21/2024,  |\n|   | 12/13/2024, | 08/17/2024,  |\n|   | 12/12/2024, | 08/14/2024,  |\n|   | 12/10/2024, | 08/10/2024,  |\n|   | 12/09/2024, | 08/07/2024,  |\n|   | 12/08/2024, | 08/03/2024,  |\n|   | 12/07/2024, | 07/31/2024,  |\n|   | 12/06/2024, | 07/27/2024,  |\n|   | 12/05/2024, | 07/24/2024,  |\n|   | 12/04/2024, | 07/20/2024,  |\n|   | 12/03/2024, | 07/17/2024,  |\n|   | 12/01/2024, | 07/13/2024,  |\n|   | 11/30/2024, | 07/10/2024,  |\n|   | 11/28/2024, | 07/06/2024,  |\n|   | 11/27/2024, | 07/03/2024,  |\n|   | 11/26/2024, | 06/29/2024,  |\n|   | 11/23/2024, | 06/26/2024,  |\n\n|   | 11/21/2024, | 06/22/2024,  |\n| --- | --- | --- |\n|   | 11/20/2024, | 06/19/2024,  |\n|   | 11/19/2024, | 06/15/2024,  |\n|   | 11/16/2024, | 06/12/2024,  |\n|   | 11/15/2024, | 06/08/2024,  |\n|   | 11/14/2024, | 06/01/2024,  |\n|   | 11/13/2024, | 05/29/2024,  |\n|   | 11/12/2024, | 05/25/2024,  |\n|   | 11/10/2024, | 05/22/2024,  |\n|   | 11/09/2024, | 05/18/2024,  |\n|   | 11/08/2024, | 05/15/2024,  |\n|   | 11/03/2024, | 05/11/2024,  |\n|   | 11/01/2024, | 05/08/2024,  |\n|   | 10/23/2024, | 05/04/2024,  |\n|   | 10/21/2024, | 05/01/2024,  |\n|   | 10/19/2024, | 04/27/2024,  |\n|   | 10/18/2024, | 04/24/2024,  |\n|   | 10/10/2024, | 04/20/2024,  |\n|   | 10/09/2024, | 04/17/2024,  |\n|   | 10/06/2024, | 04/13/2024,  |\n|   | 10/05/2024, | 04/10/2024,  |\n|   | 10/04/2024, | 04/06/2024,  |\n|   | 10/02/2024, | 04/03/2024,  |\n|   | 10/01/2024, | 03/30/2024,  |\n|   | 09/30/2024, | 03/27/2024,  |\n|   | 09/23/2024, | 03/23/2024,  |\n|   | 09/22/2024, | 03/20/2024,  |\n|   | 09/21/2024, | 03/16/2024,  |\n|   | 09/11/2024, | 03/13/2024,  |\n|   | 09/10/2024, | 03/09/2024,  |\n|   | 09/08/2024, | 03/06/2024,  |\n|   | 09/07/2024, |   |\n\n|  09/04/2024, | 03/02/2024 and 02/28  |\n| --- | --- |\n|  09/01/2024, | /2024  |\n|  08/30/2024, |   |\n|  08/29/2024, | 760 MARKET ST FL 2,  |\n|  08/24/2024, | SAN FRANCISCO CA  |\n|  08/22/2024, | 94102  |\n|  08/19/2024, |   |\n|  08/17/2024, |   |\n|  08/15/2024, |   |\n|  08/14/2024, |   |\n|  08/10/2024, |   |\n|  08/10/2024, |   |\n|  08/09/2024, |   |\n|  08/08/2024, |   |\n|  08/04/2024, |   |\n|  08/03/2024, |   |\n|  08/01/2024, |   |\n|  07/25/2024, |   |\n|  07/23/2024, |   |\n|  07/22/2024, |   |\n|  07/21/2024, |   |\n|  07/20/2024, |   |\n|  07/19/2024, |   |\n|  07/07/2024, |   |\n|  07/06/2024, |   |\n|  07/04/2024, |   |\n|  07/01/2024, |   |\n|  06/30/2024, |   |\n|  06/26/2024, |   |\n|  06/17/2024, |   |\n|  06/14/2024, |   |\n|  06/13/2024, |   |\n|  06/12/2024, |   |\n\n|  2/27/25, 6:19 PM |  | Annual Credit Report - Experian |   |\n| --- | --- | --- | --- |\n|   | 05/20/2024,\n05/18/2024,\n05/17/2024,\n05/15/2024,\n05/10/2024,\n05/09/2024,\n05/08/2024,\n05/07/2024,\n05/05/2024,\n05/04/2024,\n05/01/2024,\n04/26/2024,\n04/18/2024,\n04/09/2024,\n04/08/2024,\n04/05/2024,\n04/01/2024,\n03/30/2024,\n03/20/2024,\n03/15/2024,\n03/14/2024,\n03/09/2024,\n03/08/2024,\n03/07/2024,\n03/03/2024 and 03/01\n/2024\n760 MARKET ST FL 2,\nSAN FRANCISCO CA\n94102 |  |   |\n|  CREDIT ONE BANK | (415) 510-5272\nEXPERIAN | FINGERHUT/WEBBAN\nK | FORTIVA/ATLANTICUS\n/TBOM  |\n\n|  2/27/25, 6:19 PM |  | Annual Credit Report - Experian |  |   |\n| --- | --- | --- | --- | --- |\n|  Inquired on\n01/25/2025 | Inquired on\n02/27/2025 | Inquired on\n10/30/2024 | Inquired on\n01/31/2025 |   |\n|  PO BOX 98875,\nLAS VEGAS NV 89193\n(877) 825-3242 | 475 ANTON BLVD,\nCOSTA MESA CA\n92626 | 215 S STATE ST STE\n800,\nSALT LAKE CITY UT\n84111\n(801) 456-8350 | 5 CONCOURSE PKWY\nSTE 400,\nATLANTA GA 30328 |   |\n|  ID ME INC\nInquired on\n05/06/2024 | LEXISNEXIS/INS/P&C\nInquired on\n03/13/2024 | CESER TX\nInquired on\n03/06/2024 | NATIONAL DEBT\nRELIEF LLC\nInquired on\n01/16/2025 |   |\n|  8281 GREENSBORO DR\nSTE 600,\nTYSONS CORNER VA\n22102\n(866) 775-4363 | 1000 ALDERMAN DR,\nALPHARETTA GA\n30005\n(866) 323-0932\nOn behalf of ALLIED\nTRUST AGENT for\nInsurance underwriting | 444 N CAPITOL ST NW\nSTE 300,\nWASHINGTON DC\n20001 | 11 BROADWAY STE\n1300,\nNEW YORK NY 10004\n(888) 703-4948 |   |\n|  OPORTUN/METABANK\nInquired on\n01/30/2025,\n01/02/2025,\n11/22/2024,\n11/08/2024,\n10/11/2024, | PATHWARD\nNA/OPORTUN\nInquired on\n07/24/2024 | PORTFOLIO RECOV\nASSOC\nInquired on\n02/12/2025,\n01/12/2025,\n12/25/2024,\n10/02/2024, | PROGRESSIVE\nINSURANCE\nInquired on\n09/03/2024,\n06/25/2024 and 03/13\n/2024 |   |\n\n|  2/27/25, 6:19 PM |  | Annual Credit Report - Experian |   |\n| --- | --- | --- | --- |\n|  08/29/2024,\n08/02/2024,\n06/20/2024,\n05/22/2024,\n04/26/2024 and 03/29\n/2024 | (866) 488-6090 | 05/24/2024 and 05/10\n/2024 | PO BOX 6807,\nCLEVELAND OH 44101\n(800) 776-4737  |\n|  2 CIRCLE STAR WAY,\nSAN CARLOS CA\n94070\n(866) 488-6090 |  | 120 CORPORATE BLVD\nSTE 100,\nNORFOLK VA 23502\n(844) 675-3408 |   |\n|  REPRISE FINANCIAL\nInquired on\n08/13/2024 | SEEN FINANCE INC\nInquired on\n12/16/2024 | SPEEDY CASH\nInquired on\n12/17/2024 | TBOM/CCI/CHEXSYST\nEMSREPORT\nInquired on\n12/06/2024  |\n|  PO BOX 143454,\nIRVING TX 75014\n(855) 475-6767 | 1193 W 2400 S,\nWEST VALLEY CITY UT\n84119\n(833) 923-7336 | 2312 E TRIN MILLS RD\nSTE 100,\nCARROLLTON TX\n75006\n(888) 333-1360 | 14600 NW\nGREENBRIER PKWY,\nBEAVERTON OR 97006\n(800) 300-0330  |\n|  TRANSUNION\nINTERACTIVE I\nInquired on\n02/14/2025,\n01/15/2025,\n12/16/2024 and 11/11\n/2024 | XACTUS\nAVANTUS/ROCKET\nMO\nInquired on\n08/16/2024 |  |   |\n\n100 CROSS ST STE\n202,\nSAN LUIS OBISPO CA\n93401\n(805) 782-8282\n\n1050 WOODWARD\nAVE,\nDETROIT MI 48226",
+      "line_num": 1023,
+      "summary": "The partial document provides an overview of soft credit inquiries, explaining that they are typically initiated by third parties, such as companies offering promotions or lenders reviewing existing accounts, and do not impact credit scores. It includes a detailed list of entities that have conducted soft inquiries, along with their inquiry dates, addresses, and contact information. The document also highlights frequent inquiries from organizations like AT&T, Capital One, Credit Karma, and others, as well as various financial institutions, credit monitoring services, and insurance companies. The data is presented in a tabular format, organized by entity and inquiry details, covering a wide range of dates and locations."
+    },
+    {
+      "title": "Important Messages",
+      "node_id": "0117",
+      "text": "# Important Messages",
+      "line_num": 1352,
+      "nodes": [
+        {
+          "title": "Medical Information",
+          "node_id": "0118",
+          "text": "## Medical Information\n\nBy law, we cannot disclose certain medical information (relating to physical, mental, or behavioral health or condition). Although we do not generally collect such information, it could appear in the name of a data furnisher (i.e., \"Cancer Center\") that reports your payment history to us. If so, those names display on your report, but on reports to others they display only as \"MEDICAL PAYMENT DATA.\" Consumer statements included on your report at your request that contain medical information are disclosed to others.",
+          "line_num": 1354,
+          "summary": "## Medical Information\n\nBy law, we cannot disclose certain medical information (relating to physical, mental, or behavioral health or condition). Although we do not generally collect such information, it could appear in the name of a data furnisher (i.e., \"Cancer Center\") that reports your payment history to us. If so, those names display on your report, but on reports to others they display only as \"MEDICAL PAYMENT DATA.\" Consumer statements included on your report at your request that contain medical information are disclosed to others."
+        },
+        {
+          "title": "Public Records Information",
+          "node_id": "0119",
+          "text": "## Public Records Information\n\nIf your report contains public records, the Public Records section includes items from courts that Experian may have obtained through a third party vendor, LexisNexis Risk Data Management Inc. You may contact them at LexisNexis Consumer Center, PO Box 105615, Atlanta, GA 30348-5108, or visit https://experianconsumers.lexisnexis.com .",
+          "line_num": 1358,
+          "summary": "## Public Records Information\n\nIf your report contains public records, the Public Records section includes items from courts that Experian may have obtained through a third party vendor, LexisNexis Risk Data Management Inc. You may contact them at LexisNexis Consumer Center, PO Box 105615, Atlanta, GA 30348-5108, or visit https://experianconsumers.lexisnexis.com ."
+        },
+        {
+          "title": "Contact Experian",
+          "node_id": "0120",
+          "text": "## Contact Experian",
+          "line_num": 1362,
+          "summary": "## Contact Experian"
+        },
+        {
+          "title": "Online",
+          "node_id": "0121",
+          "text": "## Online\n\nVisit Experian.com/dispute to dispute any inaccurate information, or click the dispute link next to the item. For\n\nPhone\nMonday - Friday\n9am to 5pm\n\nMail\nExperian\nPO Box 9701\n\nFAQs and online access to your Experian Credit Report, Fraud\nAlerts, and Security Freezes, visit Experian.com/help",
+          "line_num": 1364,
+          "summary": "## Online\n\nVisit Experian.com/dispute to dispute any inaccurate information, or click the dispute link next to the item. For\n\nPhone\nMonday - Friday\n9am to 5pm\n\nMail\nExperian\nPO Box 9701\n\nFAQs and online access to your Experian Credit Report, Fraud\nAlerts, and Security Freezes, visit Experian.com/help"
+        }
+      ],
+      "prefix_summary": "# Important Messages"
+    },
+    {
+      "title": "Know Your Rights",
+      "node_id": "0122",
+      "text": "# Know Your Rights",
+      "line_num": 1379,
+      "nodes": [
+        {
+          "title": "Fair Credit Reporting Act (FCRA)",
+          "node_id": "0123",
+          "text": "## Fair Credit Reporting Act (FCRA)\n\nPara información en español, visite www.consumerfinance.gov/learnmore o escribe a la Consumer Financial Protection Bureau, 1700 G Street N.W., Washington, D.C. 20552.",
+          "line_num": 1381,
+          "summary": "## Fair Credit Reporting Act (FCRA)\n\nPara información en español, visite www.consumerfinance.gov/learnmore o escribe a la Consumer Financial Protection Bureau, 1700 G Street N.W., Washington, D.C. 20552."
+        },
+        {
+          "title": "A Summary of Your Rights Under the Fair Credit Reporting Act.",
+          "node_id": "0124",
+          "text": "## A Summary of Your Rights Under the Fair Credit Reporting Act.\n\nThe federal Fair Credit Reporting Act (FCRA) promotes the accuracy, fairness, and privacy of information in the files of consumer reporting agencies. There are many types of consumer reporting agencies, including credit bureaus and specialty agencies (such as agencies that sell information about check writing histories, medical records, and rental history records). Here is a summary of your major rights under the FCRA. For more information, including information about additional rights, go to www.consumerfinance.gov/learnmore or write to: Consumer Financial Protection Bureau, 1700 G Street N.W., Washington, D.C. 20552.\n\nYou must be told if information in your file has been used against you. Anyone who uses a credit report or another type of consumer report to deny your application for credit, insurance, or employment - or to take another adverse action against you must tell you, and must give you the name, address, and phone number of the agency that provided the information.\n\nYou have the right to know what is in your file. You may request and obtain all the information about you in the files of a consumer reporting agency (your \"file disclosure\"). You will be required to provide proper identification, which may include your Social Security number. In many cases, the disclosure will be free. You are entitled to a free file disclosure if:\n\n- a person has taken adverse action against you because of information in your credit report;\n- you are the victim of identity theft and place a fraud alert in your file;\n- your file contains inaccurate information as a result of fraud;\n- you are on public assistance;\n- you are unemployed but expect to apply for employment within 60 days.\n\nIn addition, all consumers are entitled to one free disclosure every 12 months upon request from each nationwide credit bureau and from nationwide specialty consumer reporting agencies. See www.consumerfinance.gov/learnmore for additional information.\n\nYou have the right to ask for a credit score. Credit scores are numerical summaries of your creditworthiness based on information from credit bureaus. You may request a credit score from consumer reporting agencies that create scores or distribute scores used in residential real property loans, but you will have to pay for it. In some mortgage transactions, you will receive credit score information for free from the mortgage lender.\n\nYou have the right to dispute incomplete or inaccurate information. If you identify information in your file that is incomplete or inaccurate, and report it to the consumer reporting agency, the agency must investigate unless your dispute is frivolous. See www.consumerfinance.gov/learnmore for an explanation of dispute procedures.\n\nConsumer reporting agencies must correct or delete inaccurate, incomplete, or unverifiable information. Inaccurate, incomplete or unverifiable information must be removed or corrected, usually within 30 days. However, a consumer reporting agency may continue to report information it has verified as accurate.\n\nConsumer reporting agencies may not report outdated negative information. In most cases, a consumer reporting agency may not report negative information that is more than seven years old, or bankruptcies that are more than 10 years old.\n\nAccess to your file is limited. A consumer reporting agency may provide information about you only to people with a valid need - usually to consider an application with a creditor, insurer, employer, landlord, or other business. The FCRA specifies those with a valid need for access.\n\nYou must give your consent for reports to be provided to employers. A consumer reporting agency may not give out information about you to your employer, or a potential employer, without your written consent given to the employer. Written consent generally is not required in the trucking industry. For more information, go to www.consumerfinance.gov/learnmore.\n\nYou may limit \"prescreened\" offers of credit and insurance you get based on information in your credit report. Unsolicited \"prescreened\" offers for credit and insurance must include a toll-free phone number you can call if you choose to remove your name and address from the lists these offers are based on. You may opt-out with the nationwide credit bureaus at 1888 50PTOUT (1 888567 8688).\n\nYou may seek damages from violators. If a consumer reporting agency, or, in some cases, a user of consumer reports or a furnisher of information to a consumer reporting agency violates the FCRA, you may be able to sue in state or federal court.",
+          "line_num": 1385,
+          "summary": "The partial document provides a summary of consumer rights under the Fair Credit Reporting Act (FCRA). It highlights the following key points:\n\n1. **Notification of Adverse Actions**: Consumers must be informed if information in their credit file is used against them, including details of the agency that provided the information.\n2. **Access to File Information**: Consumers have the right to know what is in their file and can request a free file disclosure under specific circumstances or annually from nationwide credit bureaus.\n3. **Right to Credit Scores**: Consumers can request their credit score, often for a fee, except in certain mortgage transactions where it may be provided for free.\n4. **Disputing Inaccurate Information**: Consumers can dispute incomplete or inaccurate information, and agencies are required to investigate and correct or delete unverifiable data.\n5. **Limitations on Reporting**: Agencies cannot report outdated negative information (e.g., over seven years old) or bankruptcies older than ten years.\n6. **Restricted File Access**: Access to consumer files is limited to those with a valid need, such as creditors, insurers, employers, or landlords.\n7. **Employer Consent**: Employers must obtain written consent from consumers before accessing their reports, with some exceptions in the trucking industry.\n8. **Opt-Out of Prescreened Offers**: Consumers can limit unsolicited credit and insurance offers by opting out through a toll-free number.\n9. **Legal Recourse**: Consumers can seek damages in court if their rights under the FCRA are violated. \n\nThe document also provides resources for further information and assistance."
+        }
+      ],
+      "prefix_summary": "# Know Your Rights"
+    },
+    {
+      "title": "2/27/25, 6:19 PM",
+      "node_id": "0125",
+      "text": "# 2/27/25, 6:19 PM",
+      "line_num": 1417,
+      "nodes": [
+        {
+          "title": "Annual Credit Report - Experian",
+          "node_id": "0126",
+          "text": "## Annual Credit Report - Experian\n\n**Identity theft victims and active duty military personnel have additional rights.** For more information, visit www.consumerfinance.gov/learnmore.",
+          "line_num": 1419,
+          "nodes": [
+            {
+              "title": "Consumers Have The Right To Obtain A Security Freeze",
+              "node_id": "0127",
+              "text": "### Consumers Have The Right To Obtain A Security Freeze\n\nYou have a right to place a 'security freeze' on your credit report, which will prohibit a consumer reporting agency from releasing information in your credit report without your express authorization. The security freeze is designed to prevent credit, loans, and services from being approved in your name without your consent. However, you should be aware that using a security freeze to take control over who gets access to the personal and financial information in your credit report may delay, interfere with, or prohibit the timely approval of any subsequent request or application you make regarding a new loan, credit, mortgage, or any other account involving the extension of credit.\n\nAs an alternative to a security freeze, you have the right to place an initial or extended fraud alert on your credit file at no cost. An initial fraud alert is a 1-year alert that is placed on a consumer's credit file. Upon seeing a fraud alert display on a consumer's credit file, a business is required to take steps to verify the consumer's identity before extending new credit. If you are a victim of identity theft, you are entitled to an extended fraud alert, which is a fraud alert lasting 7 years.\n\nA security freeze does not apply to a person or entity, or its affiliates, or collection agencies acting on behalf of the person or entity, with which you have an existing account that requests information in your credit report for the purposes of reviewing or collecting the account. Reviewing the account includes activities related to account maintenance, monitoring, credit line increases, and account upgrades and enhancements.\n\n**States may enforce the FCRA, and many states have their own consumer reporting laws. In some cases, you may have more rights under state law. For more information, contact your state or local consumer protection agency or your state Attorney General. For more information about your federal rights, contact:**",
+              "line_num": 1423,
+              "summary": "The partial document outlines consumers' rights to place a security freeze on their credit reports to prevent unauthorized access and protect against identity theft. It explains the purpose and potential consequences of a security freeze, such as delays in credit approvals. It also describes an alternative option of placing fraud alerts, including initial and extended fraud alerts, to safeguard against identity theft. Additionally, it clarifies exceptions to the security freeze for existing accounts and highlights the role of state and federal laws in providing consumer protections, advising consumers to contact relevant agencies for more information."
+            },
+            {
+              "title": "FOR QUESTIONS OR CONCERNS REGARDING:",
+              "node_id": "0128",
+              "text": "### FOR QUESTIONS OR CONCERNS REGARDING:\n\n1. a. Banks, savings associations, and credit unions with total assets of over $10 billion and their affiliates.\n\nb. Such affiliates that are not banks, savings associations, or credit unions also should list in addition to the Bureau:",
+              "line_num": 1433,
+              "summary": "### FOR QUESTIONS OR CONCERNS REGARDING:\n\n1. a. Banks, savings associations, and credit unions with total assets of over $10 billion and their affiliates.\n\nb. Such affiliates that are not banks, savings associations, or credit unions also should list in addition to the Bureau:"
+            },
+            {
+              "title": "PLEASE CONTACT:",
+              "node_id": "0129",
+              "text": "### PLEASE CONTACT:\n\na. Bureau of Consumer Financial Protection\n1700 G Street NW\nWashington, DC 20552\n\nb. Federal Trade Commission Consumer Response Center\n\n2. To the extent not included in item 1 above:\na. National banks, federal savings associations, and federal branches and federal agencies of foreign banks\nb. State member banks, branches and agencies of foreign banks (other than federal branches, federal agencies, and insured state branches of foreign banks), commercial lending companies owned or controlled by foreign banks, and organizations operating under section 25 or 25A of the Federal Reserve Act\nc. Nonmember Insured banks, Insured State Branches of Foreign Banks, and insured state savings associations\nd. Federal Credit Unions\n\n600 Pennsylvania Avenue NW\nWashington, DC 20580\na. Office of the Comptroller of the Currency\nCustomer Assistance Group\nP.O. Box 53570\n\nHouston, TX 77052\nb. Federal Reserve Consumer Help Center\nPO Box 1200\nMinneapolis, MN 55480\nc. Division of Depositor and Consumer Protection\nNational Center for Consumer and Depositor Assistance\nFederal Deposit Insurance Corporation\n1100 Walnut Street, Box \\#11\nKansas City, MO 64106\nd. National Credit Union Administration Office of Consumer Financial Protection\n1775 Duke Street\nAlexandria, VA 22314\n\n3. Air carriers\n\n4. Creditors Subject to Surface Transportation Board\n5. Creditors Subject to Packers and Stockyards Act\n6. Small Business Investment Companies\n7. Brokers and Dealers\n\nAssistant General Counsel for Office of Aviation Consumer Protection Department of Transportation 1200 New Jersey Avenue SE Washington, DC 20590\n\nOffice of Public Assistance, Governmental Affairs, and Compliance Surface Transportation Board 395 E Street SW Washington, DC 20423\n\nNearest Packers and Stockyards Division Regional Office\n\nAssociate Administrator, Office of Capital Access\nUnited States Small Business\nAdministration\n409 Third Street SW, Suite 8200\nWashington, DC 20416\n\nSecurities and Exchange Commission\n100 F Street NE\nWashington, DC 20549\n\n8. Federal Land Banks, Federal Land Bank Associations, Federal Intermediate Credit Banks, and Production Credit Associations\n9. Retailers, Finance Companies, and All Other Creditors Not Listed Above",
+              "line_num": 1439,
+              "summary": "The partial document provides a detailed list of contact information for various regulatory and consumer protection agencies. It includes points of contact for financial institutions such as national banks, federal savings associations, state member banks, credit unions, and foreign bank branches. It also lists agencies responsible for specific industries, including air carriers, surface transportation, packers and stockyards, small business investment companies, brokers and dealers, and federal land banks. Additionally, it provides contact details for organizations overseeing retailers, finance companies, and other creditors not explicitly mentioned."
+            }
+          ],
+          "prefix_summary": "## Annual Credit Report - Experian\n\n**Identity theft victims and active duty military personnel have additional rights.** For more information, visit www.consumerfinance.gov/learnmore."
+        },
+        {
+          "title": "Notification of Rights",
+          "node_id": "0130",
+          "text": "## Notification of Rights\n\n- Notification of Rights for California Consumers\n- Notification of Rights for Colorado Consumers\n- Notification of Rights for Connecticut Consumers\n- Notification of Rights for Maryland Consumers\n- Notification of Rights for Massachusetts Consumers\n- Notification of Rights for Texas Consumers\n- Notification of Rights for Vermont Consumers\n- Notification of Rights for Washington Consumers\n\nFarm Credit Administration\n1501 Farm Credit Drive\nMcLean, VA 22102-5090\n\nFTC Regional Office for region in which the creditor operates or Federal Trade Commission: Consumer Response Center - FCRA\nWashington, DC 20580\n(877) 382-4357",
+          "line_num": 1498,
+          "summary": "## Notification of Rights\n\n- Notification of Rights for California Consumers\n- Notification of Rights for Colorado Consumers\n- Notification of Rights for Connecticut Consumers\n- Notification of Rights for Maryland Consumers\n- Notification of Rights for Massachusetts Consumers\n- Notification of Rights for Texas Consumers\n- Notification of Rights for Vermont Consumers\n- Notification of Rights for Washington Consumers\n\nFarm Credit Administration\n1501 Farm Credit Drive\nMcLean, VA 22102-5090\n\nFTC Regional Office for region in which the creditor operates or Federal Trade Commission: Consumer Response Center - FCRA\nWashington, DC 20580\n(877) 382-4357"
+        }
+      ],
+      "prefix_summary": "# 2/27/25, 6:19 PM"
+    }
+  ]
+}

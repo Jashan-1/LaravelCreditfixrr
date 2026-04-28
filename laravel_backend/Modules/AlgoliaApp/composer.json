@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/algoliaapp",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\AlgoliaApp\\": "app/",
+            "Modules\\AlgoliaApp\\Database\\Factories\\": "database/factories/",
+            "Modules\\AlgoliaApp\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\AlgoliaApp\\Tests\\": "tests/"
+        }
+    }
+}

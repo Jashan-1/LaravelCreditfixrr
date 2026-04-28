@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/paydownapi",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\PaydownApi\\": "app/",
+            "Modules\\PaydownApi\\Database\\Factories\\": "database/factories/",
+            "Modules\\PaydownApi\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\PaydownApi\\Tests\\": "tests/"
+        }
+    }
+}

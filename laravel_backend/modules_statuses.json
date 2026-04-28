@@ -1,0 +1,13 @@
+{
+    "AskAiApi": true,
+    "EngineApi": true,
+    "FlaggingApi": true,
+    "ImporterApi": true,
+    "InsightsApi": true,
+    "LetterApi": true,
+    "LetterBuilderApi": true,
+    "PaydownApi": true,
+    "ReportCompareApi": true,
+    "SLetterApi": true,
+    "AlgoliaApp": true
+}

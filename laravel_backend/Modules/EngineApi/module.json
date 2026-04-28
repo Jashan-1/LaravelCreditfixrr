@@ -1,0 +1,11 @@
+{
+    "name": "EngineApi",
+    "alias": "engineapi",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\EngineApi\\Providers\\EngineApiServiceProvider"
+    ],
+    "files": []
+}

@@ -1,0 +1,11 @@
+{
+    "name": "LetterBuilderApi",
+    "alias": "letterbuilderapi",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\LetterBuilderApi\\Providers\\LetterBuilderApiServiceProvider"
+    ],
+    "files": []
+}

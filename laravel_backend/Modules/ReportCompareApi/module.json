@@ -1,0 +1,11 @@
+{
+    "name": "ReportCompareApi",
+    "alias": "reportcompareapi",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\ReportCompareApi\\Providers\\ReportCompareApiServiceProvider"
+    ],
+    "files": []
+}

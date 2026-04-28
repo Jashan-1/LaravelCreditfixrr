@@ -1,0 +1,773 @@
+{
+  "doc_name": "TransUnion Credit Report",
+  "structure": [
+    {
+      "title": "A Personal Information",
+      "node_id": "0000",
+      "text": "# A Personal Information \n\nYou have been on our files since 01/01/1991. Your SSN has been masked for your protection.",
+      "line_num": 14,
+      "nodes": [
+        {
+          "title": "Credit Report Date",
+          "node_id": "0001",
+          "text": "## Credit Report Date\n\n02/28/2025",
+          "line_num": 18,
+          "summary": "## Credit Report Date\n\n02/28/2025"
+        },
+        {
+          "title": "Social Security Number",
+          "node_id": "0002",
+          "text": "## Social Security Number\n\nXXX-XX-7828",
+          "line_num": 22,
+          "summary": "## Social Security Number\n\nXXX-XX-7828"
+        },
+        {
+          "title": "Date of Birth",
+          "node_id": "0003",
+          "text": "## Date of Birth\n\n07/05/1968",
+          "line_num": 26,
+          "summary": "## Date of Birth\n\n07/05/1968"
+        },
+        {
+          "title": "Name",
+          "node_id": "0004",
+          "text": "## Name\n\nBETH ANNE GONZALES",
+          "line_num": 30,
+          "summary": "## Name\n\nBETH ANNE GONZALES"
+        },
+        {
+          "title": "Also Known As",
+          "node_id": "0005",
+          "text": "## Also Known As",
+          "line_num": 34,
+          "summary": "## Also Known As"
+        }
+      ],
+      "prefix_summary": "# A Personal Information \n\nYou have been on our files since 01/01/1991. Your SSN has been masked for your protection."
+    },
+    {
+      "title": "Addresses",
+      "node_id": "0006",
+      "text": "# Addresses",
+      "line_num": 36,
+      "nodes": [
+        {
+          "title": "Current Address",
+          "node_id": "0007",
+          "text": "## Current Address\n\n2308 EVERGREEN ST CARROLLTON, TX 75006-1629",
+          "line_num": 38,
+          "summary": "## Current Address\n\n2308 EVERGREEN ST CARROLLTON, TX 75006-1629"
+        },
+        {
+          "title": "Date Reported",
+          "node_id": "0008",
+          "text": "## Date Reported\n\n03/05/2007",
+          "line_num": 42,
+          "summary": "## Date Reported\n\n03/05/2007"
+        },
+        {
+          "title": "Phone Numbers",
+          "node_id": "0009",
+          "text": "## Phone Numbers",
+          "line_num": 46,
+          "summary": "## Phone Numbers"
+        },
+        {
+          "title": "Phone Number",
+          "node_id": "0010",
+          "text": "## Phone Number\n\n(972) 467-2798",
+          "line_num": 48,
+          "summary": "## Phone Number\n\n(972) 467-2798"
+        },
+        {
+          "title": "Phone Number",
+          "node_id": "0011",
+          "text": "## Phone Number\n\n(972) 466-3600",
+          "line_num": 52,
+          "summary": "## Phone Number\n\n(972) 466-3600"
+        },
+        {
+          "title": "Phone Number",
+          "node_id": "0012",
+          "text": "## Phone Number\n\n(972) 245-0344",
+          "line_num": 56,
+          "summary": "## Phone Number\n\n(972) 245-0344"
+        },
+        {
+          "title": "Phone Number",
+          "node_id": "0013",
+          "text": "## Phone Number\n\n(972) 242-9399",
+          "line_num": 60,
+          "summary": "## Phone Number\n\n(972) 242-9399"
+        },
+        {
+          "title": "Phone Number",
+          "node_id": "0014",
+          "text": "## Phone Number\n\n(419) 668-9044",
+          "line_num": 64,
+          "summary": "## Phone Number\n\n(419) 668-9044"
+        },
+        {
+          "title": "Phone Number",
+          "node_id": "0015",
+          "text": "## Phone Number\n\n(469) 371-0430",
+          "line_num": 68,
+          "summary": "## Phone Number\n\n(469) 371-0430"
+        },
+        {
+          "title": "Phone Number",
+          "node_id": "0016",
+          "text": "## Phone Number\n\n(972) 467-7980",
+          "line_num": 72,
+          "summary": "## Phone Number\n\n(972) 467-7980"
+        },
+        {
+          "title": "Phone Number",
+          "node_id": "0017",
+          "text": "## Phone Number\n\n(972) 469-2798\n\nPhone Number\n(515) 778-0953\n\nPhone Number\n(214) 214-2114\n\nPhone Number\n(972) 467-6727\n\nPhone Number\n(467) 279-2798",
+          "line_num": 76,
+          "summary": "## Phone Number\n\n(972) 469-2798\n\nPhone Number\n(515) 778-0953\n\nPhone Number\n(214) 214-2114\n\nPhone Number\n(972) 467-6727\n\nPhone Number\n(467) 279-2798"
+        }
+      ],
+      "prefix_summary": "# Addresses"
+    },
+    {
+      "title": "Employers",
+      "node_id": "0018",
+      "text": "# Employers",
+      "line_num": 92,
+      "nodes": [
+        {
+          "title": "Employer",
+          "node_id": "0019",
+          "text": "## Employer\n\nBEEMAN HOTEL\n\nOccupation\nFILLER\n\nDate Verified\n$10 / 01 / 2024$\n\nMARY KAY\n\nDate Verified\n$05 / 31 / 2019$\n\nDO NOT WANT TO PROVIDE\n\nDate Verified\n$02 / 28 / 2019$\n\nNLE\n\nDate Verified\n$01 / 31 / 2019$",
+          "line_num": 94,
+          "summary": "## Employer\n\nBEEMAN HOTEL\n\nOccupation\nFILLER\n\nDate Verified\n$10 / 01 / 2024$\n\nMARY KAY\n\nDate Verified\n$05 / 31 / 2019$\n\nDO NOT WANT TO PROVIDE\n\nDate Verified\n$02 / 28 / 2019$\n\nNLE\n\nDate Verified\n$01 / 31 / 2019$"
+        },
+        {
+          "title": "CHARTER OAK APTS",
+          "node_id": "0020",
+          "text": "## CHARTER OAK APTS\n\nOccupation\nCOMMUNITY DIRECTOR",
+          "line_num": 119,
+          "summary": "## CHARTER OAK APTS\n\nOccupation\nCOMMUNITY DIRECTOR"
+        },
+        {
+          "title": "PMF",
+          "node_id": "0021",
+          "text": "## PMF\n\nOccupation\nCOMMUNITY DIRECTOR",
+          "line_num": 124,
+          "summary": "## PMF\n\nOccupation\nCOMMUNITY DIRECTOR"
+        },
+        {
+          "title": "PMG",
+          "node_id": "0022",
+          "text": "## PMG\n\nDate Verified\n04/28/2016",
+          "line_num": 129,
+          "summary": "## PMG\n\nDate Verified\n04/28/2016"
+        },
+        {
+          "title": "APARTMENTS SERV CO",
+          "node_id": "0023",
+          "text": "## APARTMENTS SERV CO\n\nDate Verified\n09/30/2013",
+          "line_num": 134,
+          "summary": "## APARTMENTS SERV CO\n\nDate Verified\n09/30/2013"
+        },
+        {
+          "title": "ESTEE LAUDER CO",
+          "node_id": "0024",
+          "text": "## ESTEE LAUDER CO\n\nDate Verified\n10/01/1999",
+          "line_num": 139,
+          "summary": "## ESTEE LAUDER CO\n\nDate Verified\n10/01/1999"
+        },
+        {
+          "title": "DILLARDS",
+          "node_id": "0025",
+          "text": "## DILLARDS\n\nDate Verified\n08/01/1993",
+          "line_num": 144,
+          "summary": "## DILLARDS\n\nDate Verified\n08/01/1993"
+        },
+        {
+          "title": "Adjustable Rate Mortgage Information",
+          "node_id": "0026",
+          "text": "## Adjustable Rate Mortgage Information\n\nThe information regarding adjustable rate mortgages was obtained from public records and appears on your report. TransUnion uses a vendor to collect Adjustable Rate Mortgage (Gquot;ARMGquot;) information from public record sources. This ARM data may be included in your report when it is requested by TransUnion customers qualified to receive it. The information was obtained from the Recorder's Office in the jurisdiction and state specified. None of these items contains adverse information; they are simply a listing of the information filed in the Recorder's Office concerning your adjustable rate mortgage.\n\nRecord Name\n\n|  Recorder's Office | Origination Date | Loan Amount  |\n| --- | --- | --- |\n|  - - - | 02/2007 | $133,200  |\n|  Initial Rate Adjustment | Initial Interest Rate | Next Rate Change Date  |\n|  03/2009 | 8.650% | 03/2025  |\n|  Rate Change Frequency | Rate Calculation Change | Change Percent Limit  |\n|  MONTHLY | 5.400% | 1.000%  |\n|  Rate Change Interval | First Rate Change Cap | Index Type  |\n|  6 | 11.6500 | LIBOR  |\n|  Maximum Rate | Look Back Period | Combined Loan to Value  |\n|  14.650% | 30 | 94.000%  |\n|  Pre-Payment Penalty Term |  |   |\n|  24 |  |   |",
+          "line_num": 149,
+          "summary": "The partial document provides information about adjustable rate mortgages (ARMs) obtained from public records and included in credit reports by TransUnion. It explains that the data is collected from the Recorder's Office and does not contain adverse information. The document includes details such as origination date, loan amount, initial interest rate, rate adjustment schedule, rate change frequency, rate calculation changes, change percent limits, index type (LIBOR), maximum rate, look-back period, combined loan-to-value ratio, and pre-payment penalty term."
+        },
+        {
+          "title": "Accounts",
+          "node_id": "0027",
+          "text": "## Accounts\n\nTypically, creditors report any changes made to your account information monthly. This means that some accounts listed below may not reflect the most recent activity until the creditor's next reporting. This information may include things such as balances, payments, dates, remarks, ratings, etc. The rating key is provided to help you understand some of the account information that could be reported. Pay Status represents the current status of accounts and indicates how you are currently paying. For accounts that have been paid and closed, sold, or transferred, Pay Status represents the last reported status of the account.\n\n☑ TransUnion is now including some Buy Now, Pay Later (BNPL) installment loans, also known as a \"point-of-sale installment loans\" on credit reports. At this time, BNPL information provided to TransUnion is visible to you, but scoring providers, lenders, insurers or other authorized companies that may access your credit report will not be able to use this data. As a result, it will not affect credit decisions or credit scores calculated using TransUnion data. In the future, Buy Now, Pay Later may be factored in to credit scores and credit decisions (for example, account opening or account review decisions). Visit our FAQs to learn more.",
+          "line_num": 169,
+          "nodes": [
+            {
+              "title": "Payment/Remarks Key",
+              "node_id": "0028",
+              "text": "### Payment/Remarks Key",
+              "line_num": 175,
+              "summary": "### Payment/Remarks Key"
+            },
+            {
+              "title": "Ratings",
+              "node_id": "0029",
+              "text": "### Ratings\n\n- **OK**: Current, paying or paid as agreed\n- **N/R**: Not Reported\n\nx Unknown\n30 Account 30 days late\n60 Account 60 days late\n90 Account 90 days late\n120 Account 120 or more days late\nCOL Transferred to collection\nVS Voluntarily surrendered\nRPO Repossession\nC/O Charged off by account provider\nFC Foreclosure",
+              "line_num": 177,
+              "summary": "### Ratings\n\n- **OK**: Current, paying or paid as agreed\n- **N/R**: Not Reported\n\nx Unknown\n30 Account 30 days late\n60 Account 60 days late\n90 Account 90 days late\n120 Account 120 or more days late\nCOL Transferred to collection\nVS Voluntarily surrendered\nRPO Repossession\nC/O Charged off by account provider\nFC Foreclosure"
+            }
+          ],
+          "prefix_summary": "The partial document discusses how creditors report account information, including details like balances, payments, and account statuses, typically on a monthly basis. It explains the meaning of Pay Status and how it reflects the current or last reported status of accounts. Additionally, it highlights that TransUnion has started including Buy Now, Pay Later (BNPL) installment loans on credit reports, but this data is currently visible only to consumers and does not impact credit scores or decisions. It also notes that BNPL data may influence credit scores and decisions in the future."
+        }
+      ],
+      "prefix_summary": "# Employers"
+    },
+    {
+      "title": "Remarks",
+      "node_id": "0030",
+      "text": "# Remarks \n\nAAP: Loan assumed by another party\nACQ: Acquired from another lender\nACR: Account closed due to refinance\nACT: Account closed due to transfer\nAFR: Account acquired by RTC/FDIC\nAID: Account information disputed by consumer\nAJP: Adjustment pending\nAMD: Active military duty\nAND: Affected by natural disaster\nBAL: Balloon payment\nBKL: Included in bankruptcy\nBKW: Bankruptcy withdrawn\nCAD: Dispute account/closed by consumer\nCBC: Account closed by consumer\nCBD: Dispute resolved/consumer disagrees/closed by consumer\nCBG: Canceled by credit grantor\nCBL: Chapter 7 bankruptcy\nCBR: Chapter 11 bankruptcy\n\nCBT: Chapter 12 bankruptcy\nCLA: Placed for collection\nCLO: Closed\nCLS: Credit line suspended\nCRB: Collateral released-balance owing\nCTR: Account closed-transfer to refinance\nCTS: Contact subscriber\nDDR: -none-\nDLU: Deed in lieu\nDM: Bankruptcy dismissed\nDRC: Dispute resolved/consumer disagrees\nDRG: Dispute resolved reported by credit grantor\nER: Election of remedy\nETB: Early termination/balance owing\nETI: Early termination by default\nETO: Early termination/obligation settled\nETS: Early termination/status pending\nFCL: Foreclosure\nFPD: Account paid, foreclosure started\nFPI: Foreclosure initiated\nFRD: Foreclosure collateral sold\nFTB: Full termination/balance owing\nFTO: Full termination/obligation satisfied\nFTS: Full termination/status pending\nINA: Inactive account\nINP: Debt being paid through insurance\nINS: Paid by insurance\nIRB: Involuntary repossession/balance owing\nIRE: Involuntary repossession\nIRO: Involuntary repossession/obligation satisfied\nJUG: Judgment granted\n\nLA: Lease assumption\nLMN: Loan Modified Not GOVT (government)\nLNA: Credit line is no longer available\nMCC: Managed by credit counseling service\nMOV: No forwarding address\nNIR: Student loan not in repayment\nNPA: Now paying\nPAL: Purchase by another lender\nPCL: Paid collection\nPDD: Paid by dealer\nPDE: Payment deferred\nPDI: Principle deferred/initial payment only\nPFC: Account paid from collateral\nPLL: Prepaid lease\nPLP: Profit and loss now paying\nPNR: First payment never received\nPPA: Paying partial payment agreement\nPPD: Paid by co-maker\nPPL: Paid profit and loss\nPRD: Payroll deduction\nPRL: Profit and loss write-off\nPWG: Account payment, wage garnish\nREA: Reaffirmation of debt\nREP: Substitute/replacement account\nRFN: Refinanced\nRPD: Paid repossession\nRPO: Repossession\nRRE: Repossession redeemed\nRVN: Returned voluntarily\nRVR: Returned voluntarily/redeemed\nSET: Settled-less than full balance\n\nSGL: Government secured guaranteed\nSIL: Simple interest loan\nSLP: Student loan perm assign government\nSPL: Single payment loan\nSTL: Credit card lost/stolen\nTRF: Transfer\nTRL: Transferred to another lender\nTTR: Transferred to recovery\nWEP: Chapter 13 bankruptcy\nFor account information other than payment history, we may show brackets > < to indicate information that may negatively affect your credit health.",
+      "line_num": 193,
+      "summary": "The partial document provides a comprehensive list of abbreviations and their corresponding meanings related to credit and loan account statuses. It covers various scenarios such as account closures, disputes, bankruptcies, foreclosures, repossessions, payment statuses, loan modifications, and other account-related actions. The document also mentions the use of brackets to indicate information that may negatively impact credit health."
+    },
+    {
+      "title": "Accounts with Adverse Information",
+      "node_id": "0031",
+      "text": "# Accounts with Adverse Information \n\nAdverse information typically remains on your credit file for up to 7 years from the date of the delinquency. To help you understand what is generally considered adverse, we have added >brackets< to those items in this report. For your protection, your account numbers have been partially masked, and in some cases scrambled. Please note: Accounts are reported as \"Current; Paid or paying as agreed\" if paid within 30 days of the due date. Accounts reported as Current may still incur late fees or interest charges if not paid on or before the due date.\n\nAccount Name\n\nBRIDGECREST FORMERLY DRIVETIME 10401872****",
+      "line_num": 289,
+      "nodes": [
+        {
+          "title": "Account Information",
+          "node_id": "0032",
+          "text": "## Account Information\n\nAddress\nP O BOX 29018 PHOENIX, AZ 85038\n\nPhone\n(800) 843-3825\n\nMonthly Payment\n\\$0\n\nDate Opened\n$11 / 08 / 2016$\n\nResponsibility\nJoint Account\n\n|  Account Type | Installment Account  |\n| --- | --- |\n|  Loan Type | AUTOMOBILE  |\n|  Balance | $0  |\n|  Date Updated | 10/29/2022  |\n|  Payment Received | $321  |\n|  Last Payment Made | 10/29/2022  |\n|  High Balance | $22,012  |\n|  Pay Status | >Paid, Closed; was 90 days past due date  |\n|  Terms | $0 per month, paid Monthly for 71 months  |\n|  Date Closed | 10/29/2022  |\n|  Estimated month and year this item will be removed | 05/2028  |\n|  Remarks | CLOSED  |\n\nPayment History\n\n|  February 2018 | March 2018 | April 2018 | May 2018 | June 2018 | July 2018  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n\n|  August 2018 | September 2018 | October 2018 | November 2018 | December 2018 | January 2019  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n\n|  February 2019 | March 2019 | April 2019 | May 2019 | June 2019 | July 2019  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n\n|  August 2019 | September 2019 | October 2019 | November 2019 | December 2019 | January 2020  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n\n|  February 2020 | March 2020 | April 2020 | May 2020 | June 2020 | July 2020  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n\n|  August 2020 | September 2020 | October 2020 | November 2020 | December 2020 | January 2021  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  February 2021 | March 2021 | April 2021 | May 2021 | June 2021 | July 2021  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  30 | OK | OK | OK | 30 | 30  |\n|  August 2021 | September 2021 | October 2021 | November 2021 | December 2021 | January 2022  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  60 | 60 | 60 | 60 | 30 | 60  |\n|  February 2022 | March 2022 | April 2022 | May 2022 | June 2022 | July 2022  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  30 | 60 | 60 | 60 | 30 | 60  |\n|  August 2022 | September 2022 |  |  |  |   |\n|  Rating | Rating |  |  |  |   |\n|  60 | 60 |  |  |  |   |\n\nTotal Months: 56\n\nNATIONSTAR MORTGAGE LLC 61038*****\n\nAccount Information\n\n|  Address | 8950 CYPRESS WATERS BLVD DALLAS, TX 75063  |\n| --- | --- |\n|  Phone | (888) 480-2432  |\n|  Monthly Payment | \\$1,824  |\n|  Date Opened | 02/12/2007  |\n|  Responsibility | Joint Account  |\n|  Account Type | Mortgage Account  |\n|  Loan Type | CONVENTIONAL REAL ESTATE MTG  |\n|  Balance | \\$132,938  |\n|  Date Updated | 12/31/2024  |\n|  Payment Received | \\$1,824  |\n|  Last Payment Made | 12/31/2024  |\n|  High Balance | \\$133,200  |\n|  Pay Status | Current Account  |\n|  Terms | \\$1,824 per month, paid Monthly for 576 months  |\n|  Remarks | LOAN MODIFIED/FEDRL GOVT PLAN  |",
+          "line_num": 297,
+          "summary": "The partial document provides detailed account information for two financial accounts. \n\n1. **Automobile Installment Account**:\n   - Address: P.O. Box in Phoenix, AZ.\n   - Joint account opened on 11/08/2016 and closed on 10/29/2022.\n   - Loan type: Automobile, with a high balance of $22,012.\n   - Monthly payment: $0, with the account paid and closed after being 90 days past due.\n   - Payment history shows consistent \"OK\" ratings until 2021, followed by late payments (30, 60 days) from mid-2021 to account closure in 2022.\n   - Estimated removal date: May 2028.\n\n2. **Mortgage Account**:\n   - Address: Cypress Waters Blvd, Dallas, TX.\n   - Joint account opened on 02/12/2007.\n   - Loan type: Conventional real estate mortgage, with a high balance of $133,200 and a current balance of $132,938.\n   - Monthly payment: $1,824, with the last payment made on 12/31/2024.\n   - Pay status: Current account, with remarks indicating a loan modification under a federal government plan.\n   - Terms: $1,824 per month for 576 months."
+        }
+      ],
+      "prefix_summary": "# Accounts with Adverse Information \n\nAdverse information typically remains on your credit file for up to 7 years from the date of the delinquency. To help you understand what is generally considered adverse, we have added >brackets< to those items in this report. For your protection, your account numbers have been partially masked, and in some cases scrambled. Please note: Accounts are reported as \"Current; Paid or paying as agreed\" if paid within 30 days of the due date. Accounts reported as Current may still incur late fees or interest charges if not paid on or before the due date.\n\nAccount Name\n\nBRIDGECREST FORMERLY DRIVETIME 10401872****"
+    },
+    {
+      "title": "Payment History",
+      "node_id": "0033",
+      "text": "# Payment History\n\n|  April 2018 | May 2018 | June 2018 | July 2018 | August 2018 | September 2018  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | 30 | OK | OK | OK | OK  |\n\n|  October 2018 | November 2018 | December 2018 | January 2019 | February 2019 | March 2019  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n\n|  April 2019 | May 2019 | June 2019 | July 2019 | August 2019 | September 2019  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n\n|  October 2019 | November 2019 | December 2019 | January 2020 | February 2020 | March 2020  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n\n|  April 2020 | May 2020 | June 2020 | July 2020 | August 2020 | September 2020  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n\n|  October 2020 | November 2020 | December 2020 | January 2021 | February 2021 | March 2021  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | 30 | OK | OK | OK  |\n|  April 2021 | May 2021 | June 2021 | July 2021 | August 2021 | September 2021  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  October 2021 | November 2021 | December 2021 | January 2022 | February 2022 | March 2022  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  April 2022 | May 2022 | June 2022 | July 2022 | August 2022 | September 2022  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  October 2022 | November 2022 | December 2022 | January 2023 | February 2023 | March 2023  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n\n|  April 2023 | May 2023 | June 2023 | July 2023 | August 2023 | September 2023  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  October 2023 | November 2023 | December 2023 | January 2024 | February 2024 | March 2024  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  April 2024 | May 2024 | June 2024 | July 2024 | August 2024 | September 2024  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  October 2024 | November 2024 |  |  |  |   |\n|  Rating | Rating |  |  |  |   |\n|  OK | OK |  |  |  |   |\n\nTotal Months: 80\n\nREGIONAL ACCEPTANCE CORP 27049**",
+      "line_num": 395,
+      "summary": "The partial document provides a detailed payment history spanning from April 2018 to November 2024, covering a total of 80 months. It includes monthly ratings for each period, with most months marked as \"OK,\" indicating satisfactory payment status. Exceptions include a \"30\" rating in May 2018 and December 2020, which may signify a late payment. The data is organized in a tabular format, segmented by six-month intervals, and pertains to REGIONAL ACCEPTANCE CORP 27049**."
+    },
+    {
+      "title": "Account Information",
+      "node_id": "0034",
+      "text": "# Account Information\n\nAddress 1424 E FIRE TOWER RD GREENVILLE, NC 27858\n\nPhone (866) 644-7687\n\n|  Monthly Payment | $0  |\n| --- | --- |\n|  Date Opened | 04/29/2016  |\n|  Responsibility | Joint Account  |\n|  Account Type | Installment Account  |\n|  Loan Type | AUTOMOBILE  |\n|  Balance | $0  |\n|  Date Updated | 11/30/2020  |\n|  Payment Received | $0  |\n|  Last Payment Made | 12/22/2020  |\n|  High Balance | $18,727  |\n|  Pay Status | >Charge-off<  |\n|  Terms | $0 per month, paid Monthly for 82 months  |\n|  Date Closed | 11/30/2020  |\n|  Estimated month and year this item will be removed | 10/2027  |\n|  Remarks | TRANSFERRED TO RECOVERY; UNPAID BALANCE CHARGED OFF  |\n\nPayment History\n\n|  May 2016 | June 2016 | July 2016 | August 2016 | September 2016 | October 2016  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  November 2016 | December 2016 | January 2017 | February 2017 | March 2017 | April 2017  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  May 2017 | June 2017 | July 2017 | August 2017 | September 2017 | October 2017  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  November 2017 | December 2017 | January 2018 | February 2018 | March 2018 | April 2018  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  May 2018 | June 2018 | July 2018 | August 2018 | September 2018 | October 2018  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n\n|  November 2018 | December 2018 | January 2019 | February 2019 | March 2019 | April 2019  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  30 | OK | OK | OK | OK | OK  |\n|  May 2019 | June 2019 | July 2019 | August 2019 | September 2019 | October 2019  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  November 2019 | December 2019 | January 2020 | February 2020 | March 2020 | April 2020  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  May 2020 | June 2020 | July 2020 | August 2020 | September 2020 | October 2020  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n\nTotal Months: 54\n\nSLS 100922****",
+      "line_num": 457,
+      "summary": "The partial document provides detailed account information for a joint automobile installment account. Key points include the account's opening date (04/29/2016), closure date (11/30/2020), and a high balance of $18,727. The account has a $0 balance and monthly payment, with a charge-off status and remarks indicating it was transferred to recovery with an unpaid balance charged off. Payment history is outlined for 54 months, showing consistent \"OK\" ratings except for a 30-day delinquency in November 2018. The account is estimated to be removed by October 2027."
+    },
+    {
+      "title": "Account Information",
+      "node_id": "0035",
+      "text": "# Account Information\n\nAddress PO BOX 10826 GREENVILLE, SC 29603\n\nPhone (720) 241-7200\n\n|  Monthly Payment | $0  |\n| --- | --- |\n|  Date Opened | 02/12/2007  |\n|  Responsibility | Joint Account  |\n|  Account Type | Mortgage Account  |\n|  Loan Type | SECOND MORTGAGE  |\n|  Balance | $0  |\n|  Date Updated | 01/31/2024  |\n|  Payment Received | $0  |\n|  Last Payment Made | 04/07/2022  |\n|  High Balance | $33,300  |\n|  Pay Status | >Charge-off<  |\n|  Terms | $0 per month, paid Monthly for 360 months  |\n|  Estimated month and year this item will be removed | 04/2029  |\n|  Remarks | TRANSFERRED TO RECOVERY; PAID IN FULL/WAS A CHARGE OFF  |\n\nPayment History\n\n|  January 2019 | February 2019 | March 2019 | April 2019 | May 2019 | June 2019  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  July 2019 | August 2019 | September 2019 | October 2019 | November 2019 | December 2019  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  January 2020 | February 2020 | March 2020 | April 2020 | May 2020 | June 2020  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  July 2020 | August 2020 | September 2020 | October 2020 | November 2020 | December 2020  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  January 2021 | February 2021 | March 2021 | April 2021 | May 2021 | June 2021  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | X | OK | OK | OK  |\n\n|  July 2021 | August 2021 | September 2021 | October 2021 | November 2021 | December 2021  |\n| --- | --- | --- | --- | --- | --- |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | OK | OK  |\n|  January 2022 | February 2022 | March 2022 | April 2022 | May 2022 | June 2022  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  OK | OK | OK | OK | 30 | 60  |\n|  July 2022 | August 2022 | September 2022 | October 2022 | November 2022 | December 2022  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  90 | 120 | 120 | 120 | 120 | 120  |\n|  January 2023 | February 2023 | March 2023 | April 2023 | May 2023 | June 2023  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  120 | 120 | 120 | 120 | 120 | 120  |\n|  July 2023 | August 2023 | September 2023 | October 2023 | November 2023 | December 2023  |\n|  Rating | Rating | Rating | Rating | Rating | Rating  |\n|  120 | 120 | 120 | 120 | C/O | C/O  |\n\nTotal Months: 60",
+      "line_num": 517,
+      "summary": "The partial document provides detailed account information for a joint mortgage account, including key details such as the account type (second mortgage), date opened (02/12/2007), balance ($0), and payment terms (360 months). It notes the account's charge-off status, with the last payment made on 04/07/2022 and an estimated removal date of 04/2029. The remarks indicate the account was transferred to recovery and paid in full after being charged off. The payment history outlines monthly ratings from January 2019 to December 2023, showing consistent \"OK\" ratings until March 2021, followed by increasing delinquencies starting in May 2022, culminating in a charge-off (C/O) status in November and December 2023. The document also highlights a high balance of $33,300 and a total of 60 months of payment history."
+    },
+    {
+      "title": "Satisfactory Accounts",
+      "node_id": "0036",
+      "text": "# Satisfactory Accounts\n\nThe following accounts are reported with no adverse information. For your protection, your account numbers have been partially masked, and in some cases scrambled. Please note: Accounts are reported as \"Current; Paid or paying as agreed\" if paid within 30 days of the due date. Accounts reported as Current may still incur late fees or interest charges if not paid on or before the due date.\n\nAccount Name\n\nBRIDGECREST FORMERLY DRIVETIME 10402620****\n\nAccount Information\n\nAddress P O BOX 29018 PHOENIX, AZ 85038\n\nPhone (800) 843-3825\n\nMonthly Payment \\$818\n\nDate Opened 06/21/2023\n\nResponsibility Joint Account\n\nAccount Type Installment Account\n\nLoan Type AUTOMOBILE\n\nBalance \\$30,194\n\nDate Updated 01/31/2025\n\nPayment Received \\$1,136\n\nLast Payment Made 01/31/2025\n\nPay Status Current Account\n\nTerms \\$818 per month, paid Bi-weekly for 71 months",
+      "line_num": 577,
+      "summary": "The partial document provides details about a satisfactory account with no adverse information. It includes information on account masking for protection, reporting criteria for \"Current; Paid or paying as agreed\" accounts, and potential late fees or interest charges. The document specifies account details such as the account name (BRIDGECREST FORMERLY DRIVETIME), address, phone number, monthly payment amount, account opening date, responsibility type (Joint Account), account type (Installment Account), loan type (Automobile), balance, last updated date, payment received, last payment date, pay status (Current Account), and payment terms (\\$818 per month, paid bi-weekly for 71 months)."
+    },
+    {
+      "title": "High Balance (Hist.)",
+      "node_id": "0037",
+      "text": "# High Balance (Hist.) \n\nHigh balance of $\\$ 36,732$ from 11/2024 to 01/2025",
+      "line_num": 613,
+      "nodes": [
+        {
+          "title": "Payment History",
+          "node_id": "0038",
+          "text": "## Payment History\n\n|  June 2023 | July 2023 | August 2023 | September 2023 | October 2023 | November 2023  |\n| --- | --- | --- | --- | --- | --- |\n|  Balance\n- - - | Balance\n- - - | Balance\n- - - | Balance\n- - - | Balance\n- - - | Balance\n- - -  |\n|  Past Due\n- - - | Past Due\n- - - | Past Due\n- - - | Past Due\n- - - | Past Due\n- - - | Past Due\n- - -  |\n|  Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - -  |\n|  Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - -  |\n|  Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK  |\n|  December 2023 | January 2024 | February 2024 | March 2024 | April 2024 | May 2024  |\n|  Balance\n- - - | Balance\n- - - | Balance\n- - - | Balance\n- - - | Balance\n- - - | Balance\n- - -  |\n|  Past Due\n- - - | Past Due\n- - - | Past Due\n- - - | Past Due\n- - - | Past Due\n- - - | Past Due\n- - -  |\n|  Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - -  |\n|  Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - -  |\n|  Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK  |\n\n|  June 2024 | July 2024 | August 2024 | September 2024 | October 2024 | November 2024  |\n| --- | --- | --- | --- | --- | --- |\n|  Balance\n- - - | Balance\n- - - | Balance\n- - - | Balance\n- - - | Balance\n- - - | Balance\n\\$31,233  |\n|  Past Due\n- - - | Past Due\n- - - | Past Due\n- - - | Past Due\n- - - | Past Due\n- - - | Past Due\n\\$0  |\n|  Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n\\$757  |\n|  Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n\\$818  |\n|  Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK  |\n|  December 2024 | January 2025 |  |  |  |   |\n|  Balance\n\\$30,905 | Balance\n\\$30,194 |  |  |  |   |\n|  Past Due\n\\$0 | Past Due\n\\$0 |  |  |  |   |\n|  Amount Paid\n\\$757 | Amount Paid\n\\$1,136 |  |  |  |   |\n|  Scheduled Payment\n\\$818 | Scheduled Payment\n\\$818 |  |  |  |   |\n|  Rating\nOK | Rating\nOK |  |  |  |   |\n\n|  CAPITAL ONE 517805976863**** |   |\n| --- | --- |\n|  Account Information |   |\n|  Address | P O Box 31293 Salt Lake City, UT 84131  |\n|  Phone | (800) 955-7070  |\n|  Monthly Payment | $25  |\n|  Date Opened | 12/29/2024  |\n|  Responsibility | Individual Account  |\n|  Account Type | Revolving Account  |\n|  Loan Type | CREDIT CARD  |\n|  Balance | $275  |\n|  Date Updated | 02/10/2025  |\n|  Last Payment Made | 02/07/2025  |\n|  High Balance | $299  |\n|  Credit Limit | $300  |\n|  Pay Status | Current Account  |\n|  Terms | $25 per month; paid Monthly  |\n|  Payment History |   |\n\nJanuary 2025\n\nRating\nOK\n\nTotal Months: 1\n\nCB INDIGO 534348072486****",
+          "line_num": 617,
+          "summary": "The partial document provides a detailed payment history and account information for various time periods and accounts. It includes monthly data on balances, past due amounts, amounts paid, scheduled payments, and ratings (all marked as \"OK\") for June 2023 through January 2025. Specific details for a Capital One credit card account are also provided, including account type, loan type, balance, credit limit, high balance, monthly payment terms, and payment status. Additionally, it mentions the account's opening date, last payment date, and contact information. The document also briefly references another account (CB Indigo) with minimal details."
+        }
+      ],
+      "prefix_summary": "# High Balance (Hist.) \n\nHigh balance of $\\$ 36,732$ from 11/2024 to 01/2025"
+    },
+    {
+      "title": "Account Information",
+      "node_id": "0039",
+      "text": "# Account Information \n\nAddress\nPO BOX 4499 BEAVERTON, OR 97076\nPhone\n(866) 946-9545\n\nMonthly Payment\n$\\$ 40$\n\nDate Opened\n$12 / 17 / 2024$\n\nResponsibility\nIndividual Account\n\nAccount Type\nRevolving Account\n\nLoan Type\nCREDIT CARD\n\nBalance\n$\\$ 679$\n\nDate Updated\n$02 / 10 / 2025$\n\nPayment Received\n$\\$ 40$\n\nLast Payment Made\n$02 / 09 / 2025$\n\n|  Pay Status | Current Account  |\n| --- | --- |\n|  Terms | $40 per month; paid Monthly  |\n|  High Balance (Hist.) | High balance of $644 from 01/2025 to 01/2025; $700 from 02/2025 to 02/2025  |\n|  Credit Limit (Hist.) | Credit limit of $700 from 01/2025 to 02/2025  |",
+      "line_num": 775,
+      "nodes": [
+        {
+          "title": "Payment History",
+          "node_id": "0040",
+          "text": "## Payment History\n\n|  January 2025 | February 2025  |\n| --- | --- |\n|  Balance | Balance  |\n|  $644 | $679  |\n|  Past Due | Past Due  |\n|  $0 | $0  |\n|  Amount Paid | Amount Paid  |\n|  $0 | $40  |\n|  Scheduled Payment | Scheduled Payment  |\n|  $40 | $40  |\n|  Rating | Rating  |\n|  OK | OK  |\n\nTotal Months: 2\n\nCREDIT ONE BANK 444796278879****",
+          "line_num": 815,
+          "summary": "## Payment History\n\n|  January 2025 | February 2025  |\n| --- | --- |\n|  Balance | Balance  |\n|  $644 | $679  |\n|  Past Due | Past Due  |\n|  $0 | $0  |\n|  Amount Paid | Amount Paid  |\n|  $0 | $40  |\n|  Scheduled Payment | Scheduled Payment  |\n|  $40 | $40  |\n|  Rating | Rating  |\n|  OK | OK  |\n\nTotal Months: 2\n\nCREDIT ONE BANK 444796278879****"
+        },
+        {
+          "title": "Account Information",
+          "node_id": "0041",
+          "text": "## Account Information\n\nAddress PO BOX 98872 LAS VEGAS, NV 89193-8872\n\n|  Phone | (877) 825-3242  |\n| --- | --- |\n|  Monthly Payment | \\$30  |\n|  Date Opened | 05/26/2024  |\n|  Responsibility | Individual Account  |\n|  Account Type | Revolving Account  |\n|  Loan Type | CREDIT CARD  |\n|  Balance | \\$335  |\n|  Date Updated | 02/08/2025  |\n|  Payment Received | \\$0  |\n|  Last Payment Made | 01/03/2025  |\n|  Pay Status | Current Account  |\n|  Terms | \\$30 per month; paid Monthly  |\n|  Date Closed | 01/05/2025  |\n|  High Balance (Hist.) | High balance of $\\$ 408$ from 01/2025 to 02/2025  |\n|  Credit Limit (Hist.) | Credit limit of $\\$ 300$ from 01/2025 to 02/2025  |\n\nPayment History\n\n|  June 2024 | July 2024 | August 2024 | September 2024 | October 2024 | November 2024  |\n| --- | --- | --- | --- | --- | --- |\n|  Balance\n- - - | Balance\n- - - | Balance\n- - - | Balance\n- - - | Balance\n- - - | Balance\n- - -  |\n|  Past Due\n- - - | Past Due\n- - - | Past Due\n- - - | Past Due\n- - - | Past Due\n- - - | Past Due\n- - -  |\n|  Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - - | Amount Paid\n- - -  |\n|  Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - - | Scheduled Payment\n- - -  |\n|  Remarks\n- - - | Remarks\n- - - | Remarks\n- - - | Remarks\n- - - | Remarks\n- - - | Remarks\n- - -  |\n|  Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK  |\n\n|  December 2024 | January 2025 | February 2025  |\n| --- | --- | --- |\n|  Balance\n- - - | Balance\n$\\$ 298$ | Balance\n$\\$ 335$  |\n|  Past Due\n- - - | Past Due\n$\\$ 0$ | Past Due\n$\\$ 0$  |\n|  Amount Paid\n- - - | Amount Paid\n$\\$ 50$ | Amount Paid\n$\\$ 0$  |\n|  Scheduled Payment\n- - - | Scheduled Payment\n$\\$ 30$ | Scheduled Payment\n$\\$ 30$  |\n|  Remarks\n- - - | Remarks\nDRG/CBG | Remarks\nDRG/CBG  |\n|  Rating\nOK | Rating\nOK | Rating\nOK  |\n\nTotal Months: 9\n\nMISSION LANE TAB BANK 431503752122",
+          "line_num": 834,
+          "summary": "The partial document provides detailed account information for a revolving credit card account. Key points include:\n\n1. **Account Details**: \n   - Address: PO BOX 98872, Las Vegas, NV.\n   - Phone: (877) 825-3242.\n   - Monthly Payment: $30.\n   - Date Opened: 05/26/2024.\n   - Responsibility: Individual Account.\n   - Account Type: Revolving Account.\n   - Loan Type: Credit Card.\n   - Balance: $335 (as of 02/08/2025).\n   - Credit Limit: $300 (historical, from 01/2025 to 02/2025).\n   - High Balance: $408 (historical, from 01/2025 to 02/2025).\n   - Pay Status: Current Account.\n   - Terms: $30 per month, paid monthly.\n   - Date Closed: 01/05/2025.\n\n2. **Payment History**:\n   - Covers June 2024 to February 2025.\n   - Payments were consistent with a \"Rating OK\" status throughout.\n   - Balance increased from $298 in January 2025 to $335 in February 2025.\n   - No past due amounts recorded.\n   - Scheduled payments were $30, with $50 paid in January 2025 and $0 in February 2025.\n   - Remarks for January and February 2025 include \"DRG/CBG.\"\n\n3. **Summary**:\n   - Total months tracked: 9.\n   - Account managed by Mission Lane TAB Bank."
+        }
+      ],
+      "prefix_summary": "The partial document provides detailed account information for a revolving credit card account. It includes the account holder's address, phone number, monthly payment amount ($40), account opening date (12/17/2024), and responsibility type (individual account). The account type is specified as a revolving account with a loan type of credit card. The current balance is $679, with the last payment of $40 made on 02/09/2025. The account status is current, with terms of $40 per month. Historical data includes a high balance of $644 in 01/2025 and $700 in 02/2025, along with a credit limit of $700 during the same period. The account was last updated on 02/10/2025."
+    },
+    {
+      "title": "Account Information",
+      "node_id": "0042",
+      "text": "# Account Information\n\nAddress PO BOX 105286,SW # 1340 ATLANTA, GA 30348\n\nPhone (855) 790-8860\n\nMonthly Payment \\$34\n\nDate Opened 04/08/2024\n\nResponsibility Individual Account\n\n|  Account Type | Revolving Account  |\n| --- | --- |\n|  Loan Type | CREDIT CARD  |\n|  Balance | \\$991  |\n|  Date Updated | 02/07/2025  |\n|  Payment Received | \\$34  |\n|  Last Payment Made | 02/04/2025  |\n|  Pay Status | Current Account  |\n|  Terms | \\$34 per month; paid Monthly  |\n|  High Balance (Hist.) | High balance of \\$878 from 05/2024 to 05/2024; \\$911 from 06/2024 to 06/2024; \\$997 from 07/2024 to 07/2024; \\$1,053 from 08/2024 to 02/2025  |\n|  Credit Limit (Hist.) | Credit limit of \\$1,000 from 05/2024 to 02/2025  |\n\nPayment History\n\n|  May 2024 | June 2024 | July 2024 | August 2024 | September 2024 | October 2024  |\n| --- | --- | --- | --- | --- | --- |\n|  Balance\n\\$878 | Balance\n\\$911 | Balance\n\\$985 | Balance\n\\$1,053 | Balance\n\\$954 | Balance\n\\$958  |\n|  Past Due\n\\$0 | Past Due\n\\$0 | Past Due\n\\$0 | Past Due\n\\$0 | Past Due\n\\$0 | Past Due\n\\$0  |\n|  Amount Paid\n\\$0 | Amount Paid\n\\$217 | Amount Paid\n\\$40 | Amount Paid\n\\$0 | Amount Paid\n\\$103 | Amount Paid\n\\$60  |\n|  Scheduled Payment\n\\$0 | Scheduled Payment\n\\$25 | Scheduled Payment\n\\$34 | Scheduled Payment\n\\$37 | Scheduled Payment\n\\$65 | Scheduled Payment\n\\$39  |\n|  Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK  |\n|  November 2024 | December 2024 | January 2025 | February 2025 |  |   |\n|  Balance\n\\$1,020 | Balance\n\\$907 | Balance\n\\$888 | Balance\n\\$991 |  |   |\n|  Past Due\n\\$0 | Past Due\n\\$0 | Past Due\n\\$0 | Past Due\n\\$0 |  |   |\n|  Amount Paid\n\\$0 | Amount Paid\n\\$112 | Amount Paid\n\\$45 | Amount Paid\n\\$34 |  |   |\n|  Scheduled Payment\n\\$37 | Scheduled Payment\n\\$73 | Scheduled Payment\n\\$36 | Scheduled Payment\n\\$34 |  |   |\n|  Rating\nOK | Rating\nOK | Rating\nOK | Rating\nOK |  |   |\n|  |   |   |   |   |   |\n|  |   |   |   |   |   |\n\nTotal Months: 10\n\n|  THE BANK OF MISSOURI/MILSTNE 549806108418**** |   |\n| --- | --- |\n|  Account Information |   |\n|  Address | PO BOX 4499 BEAVERTON, OR 97076  |\n|  Phone | (800) 305-0330  |\n|  Monthly Payment | $53  |\n|  Date Opened | 12/06/2024  |\n|  Responsibility | Individual Account  |\n|  Account Type | Revolving Account  |\n|  Loan Type | CREDIT CARD  |\n|  Balance | $1,056  |\n|  Date Updated | 02/23/2025  |\n|  Payment Received | $0  |\n|  Last Payment Made | 01/17/2025  |\n|  Pay Status | Current Account  |\n|  Terms | $53 per month; paid Monthly  |\n|   | High balance of $864 from 12/2024 to 12/2024; $998 from 01/2025 to 01/2025; $1,056 from 02/2025 to 02/2025  |",
+      "line_num": 933,
+      "summary": "The partial document provides detailed account information for two credit card accounts. \n\n1. **First Account**:\n   - Address: PO BOX 105286, ATLANTA, GA.\n   - Monthly Payment: $34.\n   - Date Opened: 04/08/2024.\n   - Account Type: Revolving Account (Credit Card).\n   - Balance: $991 (as of 02/07/2025).\n   - Payment History: Includes monthly balances, past due amounts (all $0), amounts paid, scheduled payments, and ratings (all \"OK\") for the period from May 2024 to February 2025.\n   - High Balance History: Ranges from $878 to $1,053 between May 2024 and February 2025.\n   - Credit Limit: $1,000 from May 2024 to February 2025.\n   - Pay Status: Current Account.\n\n2. **Second Account**:\n   - Address: PO BOX 4499, BEAVERTON, OR.\n   - Monthly Payment: $53.\n   - Date Opened: 12/06/2024.\n   - Account Type: Revolving Account (Credit Card).\n   - Balance: $1,056 (as of 02/23/2025).\n   - Payment History: High balance history includes $864 in December 2024, $998 in January 2025, and $1,056 in February 2025.\n   - Pay Status: Current Account.\n\nBoth accounts are individual accounts with no past due amounts and are in good standing."
+    },
+    {
+      "title": "Payment History",
+      "node_id": "0043",
+      "text": "# Payment History\n\n|  December 2024 | January 2025 | February 2025  |\n| --- | --- | --- |\n|  Balance\n\\$864 | Balance\n\\$981 | Balance\n\\$1,056  |\n|  Past Due\n\\$0 | Past Due\n\\$0 | Past Due\n\\$0  |\n|  Amount Paid\n\\$0 | Amount Paid\n\\$45 | Amount Paid\n\\$0  |\n|  Scheduled Payment\n\\$43 | Scheduled Payment\n\\$49 | Scheduled Payment\n\\$53  |\n|  Rating\nOK | Rating\nOK | Rating\nOK  |",
+      "line_num": 1045,
+      "nodes": [
+        {
+          "title": "Inquiries",
+          "node_id": "0044",
+          "text": "## Inquiries",
+          "line_num": 1070,
+          "summary": "## Inquiries"
+        },
+        {
+          "title": "Regular Inquiries",
+          "node_id": "0045",
+          "text": "## Regular Inquiries\n\nRegular Inquiries are posted when someone accesses your credit information from TransUnion. The presence of an inquiry means that the company listed received your credit information on the dates specified. These inquiries will remain on your credit file for up to 2 years.",
+          "line_num": 1072,
+          "summary": "## Regular Inquiries\n\nRegular Inquiries are posted when someone accesses your credit information from TransUnion. The presence of an inquiry means that the company listed received your credit information on the dates specified. These inquiries will remain on your credit file for up to 2 years."
+        },
+        {
+          "title": "Name",
+          "node_id": "0046",
+          "text": "## Name\n\nMR COOPER via FDMRCOOPER\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  8950 CYPRESS WATERS BLVD | 02/11/2025, 10/01/2024, 12/18/2023 | (888) 480-2432  |\n|  DALLAS, TX 75019 |  |   |\n|  Inquiry Type | Permissible Purpose |   |\n|  Individual | CREDIT TRANSACTION |   |\n|  CAPITAL ONE |  |   |\n|  Location | Requested On | Phone  |\n|  15000 CAPITAL ONE DRIVE | 12/29/2024 | (800) 955-7070  |\n|  RICHMOND, VA 23238 |  |   |\n|  Inquiry Type |  |   |\n|  Individual |  |   |\n|  CBINDIGO |  |   |\n|  Location | Requested On | Phone  |\n|  PO BOX 4499 | 12/17/2024 | (800) 229-0386  |\n|  BEAVERTON, OR 97076 |  |   |\n|  Inquiry Type |  |   |\n|  Individual |  |   |\n|  TBOMMILESTONE |  |   |\n|  Location | Requested On | Phone  |\n|  PO BOX 4499 | 12/06/2024 | (800) 229-0386  |\n|  BEAVERTON, OR 97076 |  |   |\n|  Inquiry Type |  |   |\n|  Individual |  |   |\n|  MISSION LANE |  |   |\n|  Location | Requested On | Phone  |\n|  PO BOX 105286 | 04/08/2024 | (855) 790-8860  |\n|  ATLANTA, GA 30304 |  |   |\n|  Inquiry Type |  |   |\n|  Individual |  |   |",
+          "line_num": 1076,
+          "summary": "The partial document appears to be a record of inquiries or requests made by various entities, including MR COOPER, CAPITAL ONE, CBINDIGO, TBOMMILESTONE, and MISSION LANE. It includes details such as locations, dates of requests, phone numbers, and inquiry types. The inquiries are primarily related to credit transactions or permissible purposes, with specific dates and contact information provided for each entity."
+        }
+      ],
+      "prefix_summary": "# Payment History\n\n|  December 2024 | January 2025 | February 2025  |\n| --- | --- | --- |\n|  Balance\n\\$864 | Balance\n\\$981 | Balance\n\\$1,056  |\n|  Past Due\n\\$0 | Past Due\n\\$0 | Past Due\n\\$0  |\n|  Amount Paid\n\\$0 | Amount Paid\n\\$45 | Amount Paid\n\\$0  |\n|  Scheduled Payment\n\\$43 | Scheduled Payment\n\\$49 | Scheduled Payment\n\\$53  |\n|  Rating\nOK | Rating\nOK | Rating\nOK  |"
+    },
+    {
+      "title": "REPUBLIC FINANCE",
+      "node_id": "0047",
+      "text": "# REPUBLIC FINANCE \n\nLocation\n7031 COMMERCE CIRCLE\nBATON ROUGE, LA 70809\nInquiry Type\nIndividual",
+      "line_num": 1111,
+      "nodes": [
+        {
+          "title": "Promotional Inquiries",
+          "node_id": "0048",
+          "text": "## Promotional Inquiries\n\nThe companies listed below received your name, address and other limited information about you so they could make a firm offer of credit or insurance. They did not receive your full credit report. These inquiries are not seen by anyone but you and do not affect your score.",
+          "line_num": 1119,
+          "summary": "## Promotional Inquiries\n\nThe companies listed below received your name, address and other limited information about you so they could make a firm offer of credit or insurance. They did not receive your full credit report. These inquiries are not seen by anyone but you and do not affect your score."
+        },
+        {
+          "title": "Name",
+          "node_id": "0049",
+          "text": "## Name\n\nMORTGAGE CONNECTION LLC\n\nLocation\n22065 W OUTER DRIVE\nDEARBORN, MI 48124",
+          "line_num": 1123,
+          "summary": "## Name\n\nMORTGAGE CONNECTION LLC\n\nLocation\n22065 W OUTER DRIVE\nDEARBORN, MI 48124"
+        },
+        {
+          "title": "MORTGAGE ONE FUNDING",
+          "node_id": "0050",
+          "text": "## MORTGAGE ONE FUNDING\n\nLocation\n6924 NORTON DRIVE\nTROY, MI 48085",
+          "line_num": 1131,
+          "summary": "## MORTGAGE ONE FUNDING\n\nLocation\n6924 NORTON DRIVE\nTROY, MI 48085"
+        },
+        {
+          "title": "CAP ONE AUTO",
+          "node_id": "0051",
+          "text": "## CAP ONE AUTO\n\nLocation\nPO BOX 260848\nPLANO, TX 75026",
+          "line_num": 1137,
+          "summary": "## CAP ONE AUTO\n\nLocation\nPO BOX 260848\nPLANO, TX 75026"
+        },
+        {
+          "title": "TRANSACTION SERVICES",
+          "node_id": "0052",
+          "text": "## TRANSACTION SERVICES\n\nPO BOX 84930\nSIOUX FALLS, SD 57118\n\nSYNOVUS/VERV-FIRSTDIGITAL\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  PO BOX 85650 | $01 / 02 / 2025$ | $(877) 259-3755$  |\n|  SIOUX FALLS, SD 57118 |  |   |\n|  MRV-VERVENT-REVVI |  |   |\n|  Location | Requested On | Phone  |\n|  PO BOX 85800 | $12 / 24 / 2024$ | $(858) 451-2444$  |\n|  SIOUX FALLS, SD 57118 |  |   |\n|  NETCREDITTAB |  |   |\n|  Location | Requested On | Phone  |\n|  175 W JACKSON BLVD | $11 / 22 / 2024,09 / 20 / 2024,07 / 19 / 2024$ | $(312) 568-4200$  |\n|  SUITE 1000 |  |   |\n|  CHICAGO, IL 60604 |  |   |\n|  MONTGOMERY WARD |  |   |\n|  Location | Requested On | Phone  |\n|  1112 7TH AVENUE | $11 / 22 / 2024$ | $(608) 324-4088$  |\n|  MONROE, WI 53566 |  |   |\n|  CB INDIGO |  |   |\n|  Location | Requested On | Phone  |\n|  PO BOX 4499 | $11 / 20 / 2024,10 / 31 / 2024,10 / 11 / 2024$, | $(866) 946-9545$  |\n|  BEAVERTON, OR 97076 | $09 / 20 / 2024$ |   |\n|  ALLSTATE INSURANCE |  |   |\n|  Location | Requested On | Phone  |\n|  2775 SANDERS RD | $09 / 17 / 2024$ | $(800) 255-7828$  |\n|  NORTHBROOK, IL 60062-6110 |  |   |\n|  FEB PERSONIFY FINANCIAL |  |   |\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  15373 INNOVATION DRIVE | 08/09/2024, 07/21/2024, 06/21/2024, | (888) 578-9546  |\n|  SUITE 380 | 05/27/2024, 04/04/2024 |   |\n|  SAN DIEGO, CA 92128 |  |   |\n|  AVANT LLC |  |   |\n|  Location | Requested On | Phone  |\n|  222 W MERCHANDISE MART | 07/16/2024 | (800) 712-5407  |\n|  PLAZA |  |   |\n|  CHICAGO, IL 60654 |  |   |\n|  NETCREDIT/REPUBLICBANK |  |   |\n|  Location | Requested On | Phone  |\n|  175 W JACKSON BLVD | 05/17/2024 | (877) 392-2014  |\n|  CHICAGO, IL 60606 |  |   |\n|  MUTUAL OF OMAHA |  |   |\n|  Location | Requested On | Phone  |\n|  MUTUAL OF OMAHA PL | 03/04/2024 | (877) 591-4243  |\n|  OMAHA, NE 68175-0001 |  |   |\n|  TAB/MISSION LANE |  |   |\n|  Location | Requested On | Phone  |\n|  4185 HARRISON BLVD | 02/28/2024 | (415) 462-0280  |\n|  OGDEN, UT 84403 |  |   |",
+          "line_num": 1143,
+          "summary": "The partial document outlines a list of transaction services, including various locations, requested dates, and contact phone numbers. It provides details for multiple entities such as Synovus/VERV-FirstDigital, MRV-Vervent-Revvi, NetCreditTab, Montgomery Ward, CB Indigo, Allstate Insurance, FEB Personify Financial, Avant LLC, NetCredit/RepublicBank, Mutual of Omaha, TAB/Mission Lane, and others. Each entry includes a location address, associated request dates, and corresponding phone numbers, organized in a tabular format."
+        }
+      ],
+      "prefix_summary": "# REPUBLIC FINANCE \n\nLocation\n7031 COMMERCE CIRCLE\nBATON ROUGE, LA 70809\nInquiry Type\nIndividual"
+    },
+    {
+      "title": "Account Review Inquiries",
+      "node_id": "0053",
+      "text": "# Account Review Inquiries\n\nThe listing of a company's inquiry in this section means that they obtained information from your credit file in connection with an account review or other business transaction with you. These inquiries are not seen by anyone but you and will not be used in scoring your credit file (except insurance companies may have access to other insurance company inquiries, certain collection companies may have access to other collection company inquiries, and users of a report for employment purposes may have access to other employment inquiries, where permitted by law).",
+      "line_num": 1200,
+      "nodes": [
+        {
+          "title": "Name",
+          "node_id": "0054",
+          "text": "## Name",
+          "line_num": 1204,
+          "summary": "## Name"
+        }
+      ],
+      "prefix_summary": "# Account Review Inquiries\n\nThe listing of a company's inquiry in this section means that they obtained information from your credit file in connection with an account review or other business transaction with you. These inquiries are not seen by anyone but you and will not be used in scoring your credit file (except insurance companies may have access to other insurance company inquiries, certain collection companies may have access to other collection company inquiries, and users of a report for employment purposes may have access to other employment inquiries, where permitted by law)."
+    },
+    {
+      "title": "CAPITAL ONE",
+      "node_id": "0055",
+      "text": "# CAPITAL ONE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  P O Box 31293 | 02/24/2025 | (800) 955-7070  |\n|  Salt Lake City, UT 84131 |  |   |",
+      "line_num": 1206,
+      "nodes": [
+        {
+          "title": "TRANSUNION CONSUMER INTE",
+          "node_id": "0056",
+          "text": "## TRANSUNION CONSUMER INTE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  760 MARKET STREET 10TH FLOOR | 02/14/2025 | (844) 580-6816  |\n|  SAN FRANCISCO, CA 94102 |  |   |",
+          "line_num": 1213,
+          "summary": "## TRANSUNION CONSUMER INTE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  760 MARKET STREET 10TH FLOOR | 02/14/2025 | (844) 580-6816  |\n|  SAN FRANCISCO, CA 94102 |  |   |"
+        },
+        {
+          "title": "PORTFOLIO RECOVERY ASSOCIATES",
+          "node_id": "0057",
+          "text": "## PORTFOLIO RECOVERY ASSOCIATES\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  120 CORPORATE BLVD | 02/13/2025 | (757) 519-9300  |\n|  SUITE 100 |  |   |\n|  NORFOLK, VA 23502 |  |   |",
+          "line_num": 1220,
+          "summary": "## PORTFOLIO RECOVERY ASSOCIATES\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  120 CORPORATE BLVD | 02/13/2025 | (757) 519-9300  |\n|  SUITE 100 |  |   |\n|  NORFOLK, VA 23502 |  |   |"
+        },
+        {
+          "title": "TRANSUNION CONSUMER INTE",
+          "node_id": "0058",
+          "text": "## TRANSUNION CONSUMER INTE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  100 CROSS STREET | 02/13/2025 | (805) 782-8282  |\n|  SAN LUIS OBISP, CA 93401 |  |   |",
+          "line_num": 1228,
+          "summary": "## TRANSUNION CONSUMER INTE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  100 CROSS STREET | 02/13/2025 | (805) 782-8282  |\n|  SAN LUIS OBISP, CA 93401 |  |   |"
+        },
+        {
+          "title": "TRANSUNION INTERACTIVE",
+          "node_id": "0059",
+          "text": "## TRANSUNION INTERACTIVE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  100 CROSS STREET SUITE 101 | 02/13/2025 | (844) 580-6816  |\n|  SAN LUIS OBISPO, CA 93401 |  |   |",
+          "line_num": 1235,
+          "summary": "## TRANSUNION INTERACTIVE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  100 CROSS STREET SUITE 101 | 02/13/2025 | (844) 580-6816  |\n|  SAN LUIS OBISPO, CA 93401 |  |   |"
+        },
+        {
+          "title": "TBOM - MILESTONE",
+          "node_id": "0060",
+          "text": "## TBOM - MILESTONE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  PO BOX 4499 | 02/12/2025 | (800) 305-0330  |\n|  BEAVERTON, OR 97076 |  |   |",
+          "line_num": 1242,
+          "summary": "## TBOM - MILESTONE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  PO BOX 4499 | 02/12/2025 | (800) 305-0330  |\n|  BEAVERTON, OR 97076 |  |   |"
+        },
+        {
+          "title": "TAB/MISSION LANE",
+          "node_id": "0061",
+          "text": "## TAB/MISSION LANE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  4185 HARRISON BLVD | 02/02/2025 | (415) 462-0280  |\n|  OGDEN, UT 84403 |  |   |",
+          "line_num": 1249,
+          "summary": "## TAB/MISSION LANE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  4185 HARRISON BLVD | 02/02/2025 | (415) 462-0280  |\n|  OGDEN, UT 84403 |  |   |"
+        }
+      ],
+      "prefix_summary": "# CAPITAL ONE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  P O Box 31293 | 02/24/2025 | (800) 955-7070  |\n|  Salt Lake City, UT 84131 |  |   |"
+    },
+    {
+      "title": "SHELLPOINT MORTGAGE SVC",
+      "node_id": "0062",
+      "text": "# SHELLPOINT MORTGAGE SVC\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  4000 CHEMICAL RD | 01/15/2025 | (800) 365-7107  |\n|  SUITE 200 |  |   |\n|  PLYMOUTH MEETING, PA 19462 |  |   |",
+      "line_num": 1256,
+      "nodes": [
+        {
+          "title": "MERRICK BANK",
+          "node_id": "0063",
+          "text": "## MERRICK BANK\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  po box 9201 | 12/05/2024 | (800) 204-5936  |\n|  old bethpage, NY 11804 |  |   |",
+          "line_num": 1264,
+          "summary": "## MERRICK BANK\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  po box 9201 | 12/05/2024 | (800) 204-5936  |\n|  old bethpage, NY 11804 |  |   |"
+        },
+        {
+          "title": "BETH GONZALES via TRANSUNION INTERACTIVE IN",
+          "node_id": "0064",
+          "text": "## BETH GONZALES via TRANSUNION INTERACTIVE IN\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  100 CROSS ST | 02/27/2025, 02/27/2025, 02/27/2025, | (855) 681-3196  |\n|  STE 202 | 12/19/2023 |   |\n|  SAN LUIS OBISPO, CA 93401 |  |   |",
+          "line_num": 1271,
+          "summary": "## BETH GONZALES via TRANSUNION INTERACTIVE IN\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  100 CROSS ST | 02/27/2025, 02/27/2025, 02/27/2025, | (855) 681-3196  |\n|  STE 202 | 12/19/2023 |   |\n|  SAN LUIS OBISPO, CA 93401 |  |   |"
+        },
+        {
+          "title": "BETH GONZALES via TUCI-IDENTITYIQ",
+          "node_id": "0065",
+          "text": "## BETH GONZALES via TUCI-IDENTITYIQ\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  100 CROSS STREET 202 | 02/14/2025, 01/15/2025, 12/16/2024, | (844) 580-6816  |\n|  SAN LUIS OBISPO, CA 93401 | 11/11/2024 |   |",
+          "line_num": 1279,
+          "summary": "## BETH GONZALES via TUCI-IDENTITYIQ\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  100 CROSS STREET 202 | 02/14/2025, 01/15/2025, 12/16/2024, | (844) 580-6816  |\n|  SAN LUIS OBISPO, CA 93401 | 11/11/2024 |   |"
+        },
+        {
+          "title": "PLCHSXCNZKV8NNVX via CONSUMERDIRECT",
+          "node_id": "0066",
+          "text": "## PLCHSXCNZKV8NNVX via CONSUMERDIRECT\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  265 BRIGGS AVENUE | 02/14/2025 | (877) 372-3895  |\n|  COSTA MESA, CA 92626 |  |   |\n\n308418476 via TRANSUNION INTERACTIVE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  100 CROSS STREET 202 | 02/14/2025 | (844) 580-6816  |\n|  SAN LUIS OBISPO, CA 93401 |  |   |\n|  MR COOPER via FDMR. COOPER |  |   |\n|  Location | Requested On | Phone  |\n|  8950 CYPRESS WATERS BLVD | 02/11/2025, 10/01/2024 | (888) 480-2432  |\n|  COPPELL, TX 75019 |  |   |\n|  NATIONSTAR MORTGAGE LLC |  |   |\n|  Location | Requested On | Phone  |\n|  8950 CYPRESS WATERS BLVD | 02/11/2025, 10/01/2024, 07/17/2023 | (888) 480-2432  |\n|  COPPELL, TX 75019 |  |   |\n|  MISSION LANE |  |   |\n|  Location | Requested On | Phone  |\n|  101 2ND STREET | 02/01/2025, 01/02/2025, 12/01/2024, | (855) 570-3732  |\n|  SAN FRANCISCO, CA 94105 | 11/01/2024, 10/01/2024, 08/31/2024, |   |\n|   | 08/01/2024, 07/01/2024, 06/01/2024 |   |\n|  QUINSTREET |  |   |\n|  Location | Requested On | Phone  |\n|  950 TOWER LANE | 01/27/2025 | (650) 578-7700  |\n|  FOSTER CITY, CA 94404 |  |   |\n|  CAPITAL ONE |  |   |\n|  Location | Requested On | Phone  |\n|  PO BOX 30281 | 12/29/2024 | (800) 955-7070  |\n|  SALT LAKE CITY, UT 84130 |  |   |\n|  CAPITAL ONE |  |   |\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  15000 CAPITAL ONE DRIVE | 12/29/2024 | (800) 955-7070  |\n|  RICHMOND, VA 23238 |  |   |",
+          "line_num": 1286,
+          "summary": "The partial document appears to be a record of consumer-related inquiries or requests made to various organizations, including details such as locations, request dates, and contact phone numbers. It includes entries for entities like PLCHSXCNZKV8NNVX, TRANSUNION INTERACTIVE, MR COOPER, NATIONSTAR MORTGAGE LLC, MISSION LANE, QUINSTREET, and CAPITAL ONE. Each entry lists specific addresses, multiple request dates (where applicable), and associated phone numbers. The document seems to track interactions or communications with these organizations over time."
+        },
+        {
+          "title": "CBINDIGO",
+          "node_id": "0067",
+          "text": "## CBINDIGO\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  PO BOX 4499 | 12/17/2024 | (800) 353-5920  |\n|  BEAVERTON, OR 97076 |  |   |",
+          "line_num": 1327,
+          "summary": "## CBINDIGO\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  PO BOX 4499 | 12/17/2024 | (800) 353-5920  |\n|  BEAVERTON, OR 97076 |  |   |"
+        },
+        {
+          "title": "BETH GONZALES via TUCI - LENDING TREE",
+          "node_id": "0068",
+          "text": "## BETH GONZALES via TUCI - LENDING TREE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  100 CROSS STREET | 12/10/2024, 12/03/2024, 11/26/2024, | (844) 580-6816  |\n|  SUITE 101 | 11/19/2024, 11/12/2024, 11/05/2024, |   |\n|  SAN LUIS OBISPO, CA 93401 | 10/29/2024, 10/22/2024, 10/15/2024, |   |\n|   | 10/08/2024, 10/01/2024, 09/24/2024, |   |\n|   | 09/17/2024, 09/10/2024, |   |\n|   | 09/03/2024, 08/27/2024, |   |\n|   | 08/20/2024, 08/16/2024 |   |",
+          "line_num": 1334,
+          "summary": "The partial document provides a table listing information related to Beth Gonzales via TUCI - Lending Tree. It includes details about a location (100 Cross Street, Suite 101, San Luis Obispo, CA 93401), a series of requested dates spanning from August to December 2024, and a phone number ((844) 580-6816). The table organizes the data by location, requested dates, and contact information, though some fields are left blank."
+        },
+        {
+          "title": "TBOMMILESTONE",
+          "node_id": "0069",
+          "text": "## TBOMMILESTONE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  PO BOX 4499 | 12/06/2024 | (800) 229-0386  |\n|  BEAVERTON, OR 97076 |  |   |",
+          "line_num": 1346,
+          "summary": "## TBOMMILESTONE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  PO BOX 4499 | 12/06/2024 | (800) 229-0386  |\n|  BEAVERTON, OR 97076 |  |   |"
+        },
+        {
+          "title": "TRANSUNION INTERACTIVE",
+          "node_id": "0070",
+          "text": "## TRANSUNION INTERACTIVE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  100 CROSS STREET | 11/11/2024 | (805) 782-8282  |\n|  SUITE 202 |  |   |\n|  SAN LUIS OBISPO, CA 93401 |  |   |",
+          "line_num": 1353,
+          "summary": "## TRANSUNION INTERACTIVE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  100 CROSS STREET | 11/11/2024 | (805) 782-8282  |\n|  SUITE 202 |  |   |\n|  SAN LUIS OBISPO, CA 93401 |  |   |"
+        },
+        {
+          "title": "GEICO INSURANCE",
+          "node_id": "0071",
+          "text": "## GEICO INSURANCE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  ONE GEICO PLAZA | 09/16/2024 | (800) 841-3000  |\n|  WASHINGTON, DC 20076 |  |   |",
+          "line_num": 1361,
+          "summary": "## GEICO INSURANCE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  ONE GEICO PLAZA | 09/16/2024 | (800) 841-3000  |\n|  WASHINGTON, DC 20076 |  |   |"
+        }
+      ],
+      "prefix_summary": "# SHELLPOINT MORTGAGE SVC\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  4000 CHEMICAL RD | 01/15/2025 | (800) 365-7107  |\n|  SUITE 200 |  |   |\n|  PLYMOUTH MEETING, PA 19462 |  |   |"
+    },
+    {
+      "title": "LOANDEPOT COM LLC via CREDCOLOANDEPOT",
+      "node_id": "0072",
+      "text": "# LOANDEPOT COM LLC via CREDCOLOANDEPOT\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  P.O. BOX 509124 | 08/07/2024 | (800) 637-2422  |\n|  SAN DIEGO, CA 92150 |  |   |",
+      "line_num": 1368,
+      "nodes": [
+        {
+          "title": "WEBBANKKLARNA",
+          "node_id": "0073",
+          "text": "## WEBBANKKLARNA\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  629 NORTH HIGH STREET | 07/22/2024 | (844) 552-7621  |\n|  SUITE 300 |  |   |\n|  COLUMBUS, OH 43215 |  |   |",
+          "line_num": 1375,
+          "summary": "## WEBBANKKLARNA\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  629 NORTH HIGH STREET | 07/22/2024 | (844) 552-7621  |\n|  SUITE 300 |  |   |\n|  COLUMBUS, OH 43215 |  |   |"
+        },
+        {
+          "title": "MGA INSURANCE",
+          "node_id": "0074",
+          "text": "## MGA INSURANCE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  3333 LEE PKWY STE 1200 | 07/15/2024 | (972) 629-4301  |\n|  DALLAS, TX 75219 |  |   |",
+          "line_num": 1383,
+          "summary": "## MGA INSURANCE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  3333 LEE PKWY STE 1200 | 07/15/2024 | (972) 629-4301  |\n|  DALLAS, TX 75219 |  |   |"
+        },
+        {
+          "title": "NATIONAL GENERAL INS",
+          "node_id": "0075",
+          "text": "## NATIONAL GENERAL INS\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  500 W 5TH ST | 07/14/2024, 03/14/2024 | (877) 468-3466  |\n|  WINSTON SALEM, NC 27101 |  |   |",
+          "line_num": 1390,
+          "summary": "## NATIONAL GENERAL INS\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  500 W 5TH ST | 07/14/2024, 03/14/2024 | (877) 468-3466  |\n|  WINSTON SALEM, NC 27101 |  |   |"
+        },
+        {
+          "title": "BETH GONZALES via KARMATRANSUNION INTERACT",
+          "node_id": "0076",
+          "text": "## BETH GONZALES via KARMATRANSUNION INTERACT\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  100 CROSS STREET | 07/12/2024 | (844) 580-6816  |\n|  SAN LUIS OBISPO, CA 93401 |  |   |",
+          "line_num": 1397,
+          "summary": "## BETH GONZALES via KARMATRANSUNION INTERACT\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  100 CROSS STREET | 07/12/2024 | (844) 580-6816  |\n|  SAN LUIS OBISPO, CA 93401 |  |   |"
+        },
+        {
+          "title": "MILE AUTO INC",
+          "node_id": "0077",
+          "text": "## MILE AUTO INC\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  75 5TH STREET | 04/24/2024 | (678) 349-0252  |\n|  SUITE 322 |  |   |\n|  ATLANTA, GA 30308 |  |   |",
+          "line_num": 1404,
+          "summary": "## MILE AUTO INC\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  75 5TH STREET | 04/24/2024 | (678) 349-0252  |\n|  SUITE 322 |  |   |\n|  ATLANTA, GA 30308 |  |   |"
+        },
+        {
+          "title": "ALLSTATE INSURANCE",
+          "node_id": "0078",
+          "text": "## ALLSTATE INSURANCE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  3075 SANDERS ROAD IIB | 04/24/2024 | Phone number not available  |\n|  ENCOMPASS-COMPANY 360 |  |   |\n|  NORTHBROOK, IL 60062 |  |   |\n|  MERCURY INSURANCE SERVICES |  |   |\n|  Location | Requested On | Phone  |\n|  1700 GREENBRIAR LANE | 03/16/2024 | (714) 255-5004  |\n|  BREA, CA 92821 |  |   |\n|  MERCURY INSURANCE SERVICES |  |   |\n|  Location | Requested On | Phone  |\n|  1700 GREENBRIAR LANE | 03/13/2024 | (714) 255-5004  |\n|  BREA, CA 92821 |  |   |\n|  LIBERTY MUTUAL |  |   |\n|  Location | Requested On | Phone  |\n|  PO BOX 52102 | 03/05/2024, 03/05/2024 | (617) 654-3741  |\n|  PHOENIX, AZ 85072 |  |   |\n|  ROOT INSURANCE |  |   |\n|  Location | Requested On | Phone  |\n|  80 E. RICH ST. STE 500 | 03/05/2024 | (866) 980-9431  |\n|  COLUMBUS, OH 43215 |  |   |\n|  FACTACT FREE DISCLOSURE |  |   |\n|  Location | Requested On | Phone  |\n|  P O BOX 1000 | 12/19/2023 | (800) 888-4213  |\n|  CHESTER, PA 19016 |  |   |\n|  JAVITCH BLOCK via JAVITCHBLOCK RATHBONE |  |   |\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  1100 SUPERIOR AVE | 10/02/2023 | (216) 623-0000  |\n|  CLEVELAND, OH 44114 |  |   |",
+          "line_num": 1412,
+          "summary": "The partial document provides a tabular summary of various insurance-related entities, including their locations, request dates, and phone numbers (where available). It lists organizations such as Allstate Insurance, Mercury Insurance Services, Liberty Mutual, Root Insurance, and others, along with their respective addresses and contact details. Some entries include multiple request dates, while others lack phone numbers or additional details. The document appears to track communication or service requests associated with these entities."
+        }
+      ],
+      "prefix_summary": "# LOANDEPOT COM LLC via CREDCOLOANDEPOT\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  P.O. BOX 509124 | 08/07/2024 | (800) 637-2422  |\n|  SAN DIEGO, CA 92150 |  |   |"
+    },
+    {
+      "title": "ENVISION via ECENVISION HEALTHCARE CO",
+      "node_id": "0079",
+      "text": "# ENVISION via ECENVISION HEALTHCARE CO\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  1A BURTON HILLS BLVD | 08/15/2023 | (615) 665-1283  |\n|  NASHVILLE, TN 37215 |  |   |",
+      "line_num": 1446,
+      "nodes": [
+        {
+          "title": "CAPITAL ONE AUTO FINANCE",
+          "node_id": "0080",
+          "text": "## CAPITAL ONE AUTO FINANCE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  P O BOX 259407 | 06/17/2023 | (800) 946-0332  |\n|  PLANO, TX 75025 |  |   |",
+          "line_num": 1453,
+          "summary": "## CAPITAL ONE AUTO FINANCE\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  P O BOX 259407 | 06/17/2023 | (800) 946-0332  |\n|  PLANO, TX 75025 |  |   |"
+        },
+        {
+          "title": "ALLY FINANCIAL",
+          "node_id": "0081",
+          "text": "## ALLY FINANCIAL\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  PO BOX 380901 | 06/17/2023 | (888) 925-2559  |\n|  BLOOMINGTON, MN 55438 |  |   |",
+          "line_num": 1460,
+          "summary": "## ALLY FINANCIAL\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  PO BOX 380901 | 06/17/2023 | (888) 925-2559  |\n|  BLOOMINGTON, MN 55438 |  |   |"
+        },
+        {
+          "title": "PORTFOLIO RECOVERY ASSO",
+          "node_id": "0082",
+          "text": "## PORTFOLIO RECOVERY ASSO\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  140 CORPORATE BLVD | 05/15/2023 | (888) 772-7326  |\n|  NORFOLK, VA 23502 |  |   |",
+          "line_num": 1467,
+          "summary": "## PORTFOLIO RECOVERY ASSO\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  140 CORPORATE BLVD | 05/15/2023 | (888) 772-7326  |\n|  NORFOLK, VA 23502 |  |   |"
+        },
+        {
+          "title": "Additional Information",
+          "node_id": "0083",
+          "text": "## Additional Information\n\nThe following disclosure of information might pertain to you. The additional information may include Special Messages, Office of Foreign Assets Control (\"OFAC\") Potential Matches, Inquiry Analysis, Military Lending Act (\"MLA\") Covered Borrower Information, Third Party Supplemental Information and/or Consumer Contributed Financial Information. Authorized parties may also receive the additional information below from TransUnion.",
+          "line_num": 1474,
+          "summary": "## Additional Information\n\nThe following disclosure of information might pertain to you. The additional information may include Special Messages, Office of Foreign Assets Control (\"OFAC\") Potential Matches, Inquiry Analysis, Military Lending Act (\"MLA\") Covered Borrower Information, Third Party Supplemental Information and/or Consumer Contributed Financial Information. Authorized parties may also receive the additional information below from TransUnion."
+        },
+        {
+          "title": "Inquiry Analysis",
+          "node_id": "0084",
+          "text": "## Inquiry Analysis\n\nThe companies that request your credit report must first provide certain information about you. Within the past 90 days, companies that requested your report provided the following information.\n\n|  Name | Requested\nOn  |\n| --- | --- |\n|  BETH A. GONZALES | 02/11/2025, 10/01/2024, 12/18/2023  |\n|  Address\n2308 EVERGREEN ST CARROLLTON, TX 75006-1629 |   |\n|  BETH GONZALES | 12/29/2024  |\n|  Address\n2308 EVERGREEN ST CARROLLTON, TX 75006-1629 | Phone\n(972) 467-2798  |\n|  BETH GONZALES | 12/17/2024  |\n|  Address\n2308 EVERGREEN ST CARROLLTON, TX 75006-1629 | Phone\n(972) 467-2798  |\n|  BETH A. GONZALES | 12/06/2024  |\n|  Address\n2308 EVERGREEN ST CARROLLTON, TX 75006-1629 | Phone\n(972) 467-2798  |",
+          "line_num": 1478,
+          "summary": "The partial document provides an analysis of credit report inquiries, listing companies or individuals who requested the credit report within the past 90 days. It includes details such as the name of the requester, the dates of the requests, and associated contact information, including addresses and phone numbers. The document specifically highlights multiple inquiries made by or related to \"Beth A. Gonzales\" and \"Beth Gonzales,\" along with their address and phone number."
+        }
+      ],
+      "prefix_summary": "# ENVISION via ECENVISION HEALTHCARE CO\n\n|  Location | Requested On | Phone  |\n| --- | --- | --- |\n|  1A BURTON HILLS BLVD | 08/15/2023 | (615) 665-1283  |\n|  NASHVILLE, TN 37215 |  |   |"
+    },
+    {
+      "title": "Third Party Supplemental Information",
+      "node_id": "0085",
+      "text": "# Third Party Supplemental Information\n\nIn addition to the information maintained in the above credit report, TransUnion will occasionally contact a third party for supplemental information in connection with a particular transaction in response to a request from a particular customer. Listed below is the supplemental data that TransUnion obtained from such third parties, as well as the name(s) of the TransUnion customer for whom it was obtained.",
+      "line_num": 1501,
+      "nodes": [
+        {
+          "title": "Checking Account and Demand Deposit Account (DDA) Activity",
+          "node_id": "0086",
+          "text": "## Checking Account and Demand Deposit Account (DDA) Activity",
+          "line_num": 1505,
+          "summary": "## Checking Account and Demand Deposit Account (DDA) Activity"
+        },
+        {
+          "title": "Data Source:",
+          "node_id": "0087",
+          "text": "## Data Source:\n\nChex Systems Inc. (7805 Hudson Road, Suite 100, Woodbury, MN 55125, (800) 513-7125)\n\n|  Requested by: | Requested on:  |\n| --- | --- |\n|  TRANSUNION CONSUMER INTE | 02/04/2025  |\n|  Number of Accounts Consumer is Identified On: | Bank Account Closures Identified as Fraudulent:  |\n|  0 | 0  |\n|  Paid Checks in the Last 3 Years: | Open (Unpaid) Checks in the Last 3 Years:  |\n|  0 | 0  |\n|  Checks Ordered in the Last Month: | Checks Ordered in the Last 2 Months:  |\n|  0 | 0  |\n|  Checks Ordered in the Last 3 Months: | Checks Ordered in the Last 6 Months:  |\n|  0 | 0  |\n|  Check Orders in the Last Year: | Check Orders in the Last 2 Years:  |\n|  0 | 0  |\n|  Check Orders in the Last 3 Years: | Quantity of Checks Ordered in the Last 3 Years:  |\n|  0 | 0  |\n|  Average Checks Ordered in the Last 3 Years: | Smallest Number of Checks Ordered:  |\n|  .00000 | 0  |\n|  Largest Number of Checks Ordered: | Checking Account Closures in the Last Month:  |\n|  0 | 0  |\n|  Checking Account Closures in the Last 2 Months: | Checking Account Closures in the Last 3 Months:  |\n|  0 | 0  |\n|  Checking Account Closures in the Last Year: | Checking Account Closures in the Last 2 Years:  |\n|  0 | 0  |\n|  Checking Account Closures in the Last 3 Years: | DDA Closures in Last 180 Days:  |\n|  0 | 0  |\n|  DDA Closure in Last 5 Years: | Paid DDA Closures in Last 5 Years:  |\n|  0 | 0  |\n|  Unpaid DDA Closures in Last 2 Years: | Unpaid DDA Closures in Last 5 Years:  |\n|  0 | 0  |\n|  Unpaid DDA Closures in Last 4 Years: | Checking Account Inquiries in the Last Month:  |\n|  $000000000.00 | 0  |\n\nChecking Account Inquiries in the Last 2 Months: 0\n\nChecking Account Inquiries in the Last 6 Months: 0\n\nChecking Account Inquiries in the Last 2 Years: 0\n\nCredit Inquiries in the Last Year: 2\n\nAuto Inquiries in the Last 3 Years: 0\n\nCredit Issuance Inquiries in the Last 3 Years: 2\n\nUtility Inquiries in the Last 3 Years: 0\n\nOther Credit Inquiries in the Last 3 Years: 0\n\nDDA & Credit/Non-DDA Inquiries in Last 3 Years: 2\n\nOpen (Unpaid) NSFs in the Last 2 Months: 0\n\nOpen (Unpaid) NSFs in the Last 6 Months: 0\n\nOpen (Unpaid) NSFs in the Last 2 Years: 0\n\nOpen (Unpaid) NSFs in the Last 2 Months: $000000000.00\n\nOpen (Unpaid) NSFs in the Last 6 Months: $000000000.00\n\nOpen (Unpaid) NSFs in the Last 2 Years: $000000000.00\n\nChecking Account Inquiries in the Last 3 Months: 0\n\nChecking Account Inquiries in the Last Year: 0\n\nDDA Inquiries in the Last 3 Years: 0\n\nCredit Inquiries in the Last 3 Years: 2\n\nCredit Issuance Inquiries in the Last Year: 2\n\nPayday Inquiries in the Last 3 Years: 0\n\nOther Credit Inquiries in the Last 2 years: 0\n\nDays Since First Credit Issuance Inquiry: 58\n\nOpen (Unpaid) NSFs in the Last Month: 0\n\nOpen (Unpaid) NSFs in the Last 3 Months: 0\n\nOpen (Unpaid) NSFs in the Last Year: 0\n\nOpen (Unpaid) NSFs in the Last Month: $000000000.00\n\nOpen (Unpaid) NSFs in the Last 3 Months: $000000000.00\n\nOpen (Unpaid) NSFs in the Last Year: $000000000.00\n\nOpen (Unpaid) NSFs in the Last 3 Years: $000000000.00\n\n|  Paid NSFs in the Last Month: | Paid NSFs in the Last 2 Months:  |\n| --- | --- |\n|  0 | 0  |\n|  Paid NSFs in the Last 3 Months: | Paid NSFs in the Last 6 Months:  |\n|  0 | 0  |\n|  Paid NSFs in the Last Year: | Paid NSFs in the Last 2 Years:  |\n|  0 | 0  |\n|  Paid NSFs in the Last Month: | Paid NSFs in the Last 2 Months:  |\n|  $000000000.00 | $000000000.00  |\n|  Total Paid NSFs in the Last 3 Months: | Total Paid NSFs in the Last 6 Months:  |\n|  $000000000.00 | $000000000.00  |\n|  Total Paid NSFs in the Last Year: | Total Paid NSFs in the Last 2 Years:  |\n|  $000000000.00 | $000000000.00  |\n|  Total Paid NSFs in the Last 3 Years: | Largest Opened (Unpaid) NSF Check:  |\n|  $000000000.00 | $000000000.00  |\n|  Largest Paid NSF Check: |   |\n|  $000000000.00 |   |",
+          "line_num": 1507,
+          "summary": "The partial document provides a detailed summary of financial account activity and inquiries related to a consumer, as reported by Chex Systems Inc. It includes the following main points:\n\n1. **Account Closures and Fraudulent Activity**: No bank account closures or fraudulent activities are identified in the last three years.\n2. **Check Orders**: No checks have been ordered in the last three years, with all related metrics (e.g., quantity, average, smallest, and largest orders) showing zero activity.\n3. **Checking Account Closures**: No checking account closures are reported in various timeframes, including the last month, year, and three years.\n4. **DDA Closures**: No DDA (Demand Deposit Account) closures, paid or unpaid, are reported in the last five years.\n5. **Account Inquiries**: Minimal activity is noted, with two credit issuance inquiries in the last year and three years, and no other significant inquiries (e.g., auto, utility, payday) reported.\n6. **NSF (Non-Sufficient Funds) Activity**: No open or paid NSF checks are reported in any timeframe, and all related dollar amounts are zero.\n7. **Credit and Other Inquiries**: Two credit inquiries are noted in the last year and three years, with no other credit-related inquiries reported.\n8. **Days Since First Credit Issuance Inquiry**: 58 days since the first credit issuance inquiry.\n9. **Largest NSF Checks**: No largest unpaid or paid NSF checks are reported, with all amounts at zero.\n\nOverall, the document reflects no significant financial activity, account issues, or inquiries for the consumer during the reported periods."
+        }
+      ],
+      "prefix_summary": "# Third Party Supplemental Information\n\nIn addition to the information maintained in the above credit report, TransUnion will occasionally contact a third party for supplemental information in connection with a particular transaction in response to a request from a particular customer. Listed below is the supplemental data that TransUnion obtained from such third parties, as well as the name(s) of the TransUnion customer for whom it was obtained."
+    },
+    {
+      "title": "**Supplemental Consumer Credit Information**",
+      "node_id": "0088",
+      "text": "# **Supplemental Consumer Credit Information**",
+      "line_num": 1621,
+      "nodes": [
+        {
+          "title": "**Data Source:**",
+          "node_id": "0089",
+          "text": "### **Data Source:**\n\n**Teletrack (PO Box 740008, Atlanta, GA 30374, (877) 309-5226)**\n\n|  Requested by: | Requested on:  |\n| --- | --- |\n|  PLAIN GREEN LLC | 02/06/2020  |\n|  Invalid SSN Indicator: | Presence of a Collections Skip:  |\n|  0 | 0  |\n|  Auto Finance Inquiries in the Last 3 Months: | Auto Finance Inquiries in the Last 6 Months:  |\n|  000 | 000  |\n|  Auto Finance Inquiries in the Last 9 Months: | Auto Finance Inquiries in the Last 12 Months:  |\n|  000 | 000  |\n|  Auto Finance Inquiries in the Last 24 Months: | Auto Finance Inquiries in the Last 7 Years:  |\n|  000 | 000  |\n\n|  Cash Advance Inquiries in the Last 3 Months: 000 | Cash Advance Inquiries in the Last 6 Months: 000  |\n| --- | --- |\n|  Cash Advance Inquiries in the Last 9 Months: 000 | Cash Advance Inquiries in the Last 12 Months: 000  |\n|  Cash Advance Inquiries in the Last 24 Months: 000 | Cash Advance Inquiries in the Last 7 Years: 013  |\n|  Misc Financial Services in the Last 7 Years: 000 | Rent-to-Own Inquiries in the Last 3 Months: 000  |\n|  Rent-to-Own Inquiries in the Last 6 Months: 000 | Rent-to-Own Inquiries in the Last 9 Months: 000  |\n|  Rent-to-Own Inquiries in the Last 12 Months: 000 | Rent-to-Own Inquiries in the Last 24 Months: 000  |\n|  Rent-to-Own Inquiries in the Last 7 Years: 000 | All Alternative Credit Inquiries in the Last 3 months: 000  |\n|  All Alternative Credit Inquiries in the Last 6 Months: 000 | All Alternative Credit Inquiries in the Last 24 Months: 000  |\n|  All Alternative Credit Inquiries in the Last 7 Years: 013 | Paid Auto Finance Charge-offs in the Last 24 Months: 000  |\n|  Paid Payday Loan Charge-offs in the Last 24 Months: 000 | Paid Rent-to-Own Charge-offs in the Last 24 Months: 000  |\n|  All Paid Charge-offs in the Last 3 Months: 000 | All Paid Charge-offs in the Last 24 Months: 000  |\n|  All Paid Charge-offs in the Last 7 Years: 000 | Open Auto Finance Charge-offs in the Last 24 Months: 000  |\n|  Open Payday Loan Charge-offs in the Last 24 months: 000 | Open Rent-to-Own Charge-offs in the Last 24 Months: 000  |\n|  All Open Charge-offs in the Last 3 Months: 000 | All Open Charge-offs in the Last 6 Months: 000  |\n\nAll Open Charge-offs in the Last 9 Months: 000\n\nAll Open Charge-offs in the Last 24 Months: 000\n\nAll Open Charge-offs in the Last 12 Months: 000\n\nAll Open Charge-offs in the Last 7 Years: 000",
+          "line_num": 1623,
+          "summary": "The partial document provides a detailed report of financial inquiries and charge-offs associated with an individual or entity, as sourced from Teletrack. It includes data on auto finance, cash advance, rent-to-own, and alternative credit inquiries over various time periods (3 months to 7 years). Additionally, it outlines the presence of paid and open charge-offs across different financial categories and timeframes, with all metrics showing zero activity except for 13 alternative credit and cash advance inquiries in the last 7 years. The document also confirms no invalid SSN indicators or collection skips."
+        }
+      ],
+      "prefix_summary": "# **Supplemental Consumer Credit Information**"
+    },
+    {
+      "title": "Supplemental Public Records and Residential Information",
+      "node_id": "0090",
+      "text": "# Supplemental Public Records and Residential Information",
+      "line_num": 1663,
+      "nodes": [
+        {
+          "title": "Requested On:",
+          "node_id": "0091",
+          "text": "## Requested On:",
+          "line_num": 1665,
+          "summary": "## Requested On:"
+        },
+        {
+          "title": "TRANSUNION CONSUMER INTE",
+          "node_id": "0092",
+          "text": "## TRANSUNION CONSUMER INTE\n\nRequested on:\n02/04/2025\nLand Mass in Acres:\n0.27\n\nTotal Land Mass in Square Feet:\n11874\nAssessed Improvement Value:\n$\\$ 328,090$\nMarket Improvement Value:\n$\\$ 328,090$\nImprovement Value:\n$\\$ 328,090$\nHome Equity Loans:\n0\nHome Equity Loan Amount:\n$\\$ 0$\nRefinance or Equity Fixed Mortgages in Last 24 Months:\n0\nFHA Mortgage Loans Recorded:\n0\n\nTotal Tax Amount:\n$\\$ 8,182$\nBuilding Size in Square Feet:\n2711\nAssessed Land Value:\n$\\$ 70,000$\nTotal Assessed Value of the Land and Improvements:\n$\\$ 398,090$\nTotal Market Value of the Land and Improvements:\n$\\$ 398,090$\nReal Estate Sale Price:\n$\\$ 177,156$\nAvailable Home Equity:\n$\\$ 0$\nRefinance Indicator:\nNo\nConventional Mortgages recorded in the Last 24 Months:\n0\nFirst Mortgage Amount:\n$\\$ 0$\n\n|  Interest Rate on Most Recent Mortgage: | Second Mortgage Amount:  |\n| --- | --- |\n|  -1.00 | $0  |\n|  Loan Term of Most Recent Mortgage (in Months): | Foreclosure:  |\n|   | No  |",
+          "line_num": 1667,
+          "summary": "The partial document provides detailed financial and property information, including land and building size, assessed and market values, tax amounts, and mortgage-related data. It specifies no home equity loans, FHA mortgage loans, or conventional mortgages recorded in the last 24 months. The document also indicates no foreclosure, no refinance activity, and no available home equity. It includes the real estate sale price, improvement values, and details on the most recent mortgage, which shows no active loans or interest rates."
+        }
+      ],
+      "prefix_summary": "# Supplemental Public Records and Residential Information"
+    },
+    {
+      "title": "Should you wish to contact TransUnion, you may do so,",
+      "node_id": "0093",
+      "text": "# Should you wish to contact TransUnion, you may do so,",
+      "line_num": 1718,
+      "nodes": [
+        {
+          "title": "• **Online:**",
+          "node_id": "0094",
+          "text": "## • **Online:**\n\nTo report an inaccuracy, please visit: service.transunion.com\n\nFor answers to general questions, please visit: www.transunion.com",
+          "line_num": 1720,
+          "summary": "## • **Online:**\n\nTo report an inaccuracy, please visit: service.transunion.com\n\nFor answers to general questions, please visit: www.transunion.com"
+        },
+        {
+          "title": "• **By Mail:**",
+          "node_id": "0095",
+          "text": "## • **By Mail:**\n\nTransUnion Consumer Relations P.O. Box 2000 Chester, PA 19016-2000",
+          "line_num": 1726,
+          "summary": "## • **By Mail:**\n\nTransUnion Consumer Relations P.O. Box 2000 Chester, PA 19016-2000"
+        },
+        {
+          "title": "• **By Phone:**",
+          "node_id": "0096",
+          "text": "## • **By Phone:**\n\n(800) 916-8800\n\nYou may contact us Monday - Friday 8 AM - 11 PM Eastern Time and Saturday - Sunday 8 AM - 5 PM Eastern Time, except on major holidays.\n\nFor all correspondence, please have your TransUnion file number available (located at the top of this report).",
+          "line_num": 1730,
+          "summary": "## • **By Phone:**\n\n(800) 916-8800\n\nYou may contact us Monday - Friday 8 AM - 11 PM Eastern Time and Saturday - Sunday 8 AM - 5 PM Eastern Time, except on major holidays.\n\nFor all correspondence, please have your TransUnion file number available (located at the top of this report)."
+        }
+      ],
+      "prefix_summary": "# Should you wish to contact TransUnion, you may do so,"
+    },
+    {
+      "title": "SUMMARY OF RIGHTS",
+      "node_id": "0097",
+      "text": "# SUMMARY OF RIGHTS",
+      "line_num": 1738,
+      "nodes": [
+        {
+          "title": "**GENERAL SUMMARY OF RIGHTS UNDER THE FCRA**",
+          "node_id": "0098",
+          "text": "## **GENERAL SUMMARY OF RIGHTS UNDER THE FCRA**\n\nPara información en español, visite www.consumerfinance.gov/learnmore o escribe a la Consumer Financial Protection Bureau, 1700 G Street NW. Washington, DC 20552.",
+          "line_num": 1740,
+          "summary": "## **GENERAL SUMMARY OF RIGHTS UNDER THE FCRA**\n\nPara información en español, visite www.consumerfinance.gov/learnmore o escribe a la Consumer Financial Protection Bureau, 1700 G Street NW. Washington, DC 20552."
+        },
+        {
+          "title": "**A Summary of Your Rights Under the Fair Credit Reporting Act**",
+          "node_id": "0099",
+          "text": "## **A Summary of Your Rights Under the Fair Credit Reporting Act**\n\nThe federal Fair Credit Reporting Act (FCRA) promotes the accuracy, fairness, and privacy of information in the files of consumer reporting agencies. There are many types of consumer reporting agencies, including credit bureaus and specialty agencies (such as agencies that sell information about check writing\n\nhistories, medical records, and rental history records). Here is a summary of your major rights under FCRA. For more information, including information about additional rights, go to www.consumerfinance.gov/learnmore or write to: Consumer Financial Protection Bureau, 1700 G Street NW, Washington, DC 20552.\n\n- You must be told if information in your file has been used against you. Anyone who uses a credit report or another type of consumer report to deny your application for credit, insurance, or employment - or to take another adverse action against you - must tell you, and must give you the name, address, and phone number of the agency that provided the information.\n- You have the right to know what is in your file. You may request and obtain all the information about you in the files of a consumer reporting agency (your 'file disclosure'). You will be required to provide proper identification, which may include your Social Security Number. In many cases, the disclosure will be free. You are entitled to a free file disclosure if:\n- a person has taken adverse action against you because of information in your credit report;\n- you are the victim of identity theft and place a fraud alert in your file;\n- your file contains inaccurate information as a result of fraud;\n- you are on public assistance;\n- you are unemployed but expect to apply for employment within 60 days.\n\nIn addition, all consumers are entitled to one free disclosure every 12 months upon request from each nationwide credit bureau and from nationwide specialty consumer reporting agencies. See www.consumerfinance.gov/learnmore for additional information.\n\n- You have the right to ask for a credit score. Credit scores are numerical summaries of your credit-worthiness based on information from credit bureaus. You may request a credit score from consumer reporting agencies that create scores or distribute scores used in residential real property loans, but you will have to pay for it. In some mortgage transactions, you will receive credit score information for free from the mortgage lender.\n- You have the right to dispute incomplete or inaccurate information. If you identify information in your file that is incomplete or inaccurate, and report it to the consumer reporting agency, the agency must investigate unless your dispute is frivolous. See www.consumerfinance.gov/learnmore for an explanation of dispute procedures.\n- Consumer reporting agencies must correct or delete inaccurate, incomplete, or unverifiable information. Inaccurate, incomplete, or unverifiable information must be removed or corrected, usually within 30 days. However, a consumer reporting agency may continue to report information it has verified as accurate.\n- Consumer reporting agencies may not report outdated negative information. In most cases, a consumer reporting agency may not report negative information that is more than seven years old, or bankruptcies that are more than 10 years old.\n- Access to your file is limited. A consumer reporting agency may provide information about you only to people with a valid need usually to consider an application with a creditor, insurer, employer, landlord, or other business. The FCRA specifies those with a valid need for access.\n- You must give your consent for reports to be provided to employers. A consumer reporting agency may not give out information about you to your employer, or a potential employer, without your written consent given to the employer. Written consent generally is not required in the trucking industry. For\n\nmore information, go to www.consumerfinance.gov/learnmore\n\n- You may limit prescreened offers of credit and insurance you get based on information in your credit report. Unsolicited prescreened offers for credit and insurance must include a toll-free phone number you can call if you choose to remove your name and address form the lists these offers are based on. You may opt out with the nationwide credit bureaus at 1-888-5-OPTOUT (1-888-567-8688).\n- The following FCRA right applies with respect to nationwide consumer reporting agencies:\n- CONSUMERS HAVE THE RIGHT TO OBTAIN A SECURITY FREEZE. You have a right to place a \"security freeze\" on your credit report, which will prohibit a consumer reporting agency from releasing information in your credit report without your express authorization. The security freeze is designed to prevent credit, loans, and services from being approved in your name without your consent. However, you should be aware that using a security freeze to take control over who gets access to the personal and financial information in your credit report may delay, interfere with, or prohibit the timely approval of any subsequent request or application you make regarding a new loan, credit, mortgage, or any other account involving the extension of credit.\nA security freeze does not apply to a person or entity, or its affiliates, or collection agencies acting on behalf of the person or entity, with which you have an existing account that requests information in your credit report for the purposes of reviewing or collecting the account. Reviewing the account includes activities related to account maintenance, monitoring, credit line increases, and account upgrades and enhancements.\nTo place a security freeze, a consumer reporting agency will require you to provide appropriate proof of your identity, which may include your Social Security Number. You may place a security freeze on your credit report by contacting each of the three nationwide credit reporting agencies.\n- Equifax: 1-800-525-6285; www.equifax.com\n- Experian: 1-888-397-3742; www.experian.com\n- TransUnion: 1-800-680-7289; www.transunion.com\n- As an alternative to a security freeze, you have the right to place an initial or extended fraud alert on your credit file at no cost. An initial fraud alert is a 1year alert that is placed on a consumer's credit file. Upon seeing a fraud alert display on a consumer's credit file, a business is required to take steps to verify the consumer's identity before extending new credit. If you are a victim of identity theft, you are entitled to an extended fraud alert, which is a fraud alert lasting 7 years.\n- You may seek damages from violators. If a consumer reporting agency, or, in some cases, a user of consumer reports or a furnisher of information to a consumer reporting agency violates the FCRA, you may be able to sue in state or federal court. You may also have the right to file suit under state law.\n- Identity theft victims and active duty military personnel have additional rights. For more information, visit www.consumerfinance.gov/learnmore\nStates may enforce the FCRA, and many states have their own consumer reporting laws. In some cases, you may have more rights under state law. For more information, contact your state or local consumer protection agency or your state Attorney General. For information about your federal rights, contact:\n\nTYPE OF BUSINESS:\nCONTACT:\n1.a. Banks, savings associations, and credit unions with total assets of over $\\$ 10$ billion and their affiliates\na. Consumer Financial\n\nProtection Bureau\n1700 G Street, N.W.\n\nb. Such affiliates that are not banks, savings associations, or credit unions also should list, in addition to the CFPB:\n2. To the extent not included in item 1 above:\na. National banks, federal savings associations, and federal branches and federal agencies of foreign banks\nb. State member banks, branches and agencies of foreign banks (other than federal branches, federal agencies, and Insured State Branches of Foreign Banks), commercial lending companies owned or controlled by foreign banks, and organizations operating under section 25 or 25A of the Federal Reserve Act.\nc. Nonmember Insured Banks, Insured State Branches of Foreign Banks, and insured state savings associations\nd. Federal Credit Unions\n3. Air carriers\n4. Creditors Subject to the Surface Transportation Board\n\nWashington, DC 20552\nb. Federal Trade Commission Consumer Response Center 600 Pennsylvania Avenue, N.W.\n\nWashington, DC 20580\n(877) 382-4357\na. Office of the Comptroller of the Currency\nCustomer Assistance Group\nP.O. Box 53570\n\nHouston, TX 77052\nb. Federal Reserve Consumer Help Center\nP.O. Box 1200\n\nMinneapolis, MN 55480\nc. Division of Depositor and Consumer Protection\n\nNational Center for\nConsumer\nand Depositor Assistance\nFederal Deposit Insurance Corporation\n1100 Walnut Street, Box \\#11\nKansas City, MO 64106\nd. National Credit Union\n\nAdministration\nOffice of Consumer Financial\nProtection\n1775 Duke Street\nAlexandria, VA 22314\nAsst. General Counsel for\nOffice of Aviation Protection\nDepartment of\nTransportation\n1200 New Jersey Avenue, S.E.\nWashington, DC 20590\nOffice of Public Assistance,\nGovernmental Affairs, and\n\n5. Creditors Subject to the Packers and Stockyards Act, 1921\n6. Small Business Investment Companies\n7. Brokers and Dealers\n8. Institutions that are members of the Farm Credit System\n9. Retailers, Finance Companies, and All Other Creditors Not Listed Above\n\nCompliance Surface\nTransportation Board\n395 E Street, S.W.\nWashington, DC 20423\nNearest Packers and\nStockyards Division Regional Office\nAssociate Administrator,\nOffice of Capital Access\nUnited States Small Business\nAdministration\n409 Third Street, S.W., Suite 8200\nWashington, DC 20416\nSecurities and Exchange\nCommission\n100 F Street, N.E.\nWashington, DC 20549\nFarm Credit Administration\n1501 Farm Credit Drive\nMcLean, VA 22102-5090\nFederal Trade Commission\nConsumer Response Center\n600 Pennsylvania Avenue,\nN.W.\n\nWashington, DC 20580\n(877) 382-4357",
+          "line_num": 1744,
+          "summary": "The partial document provides a detailed summary of consumer rights under the Fair Credit Reporting Act (FCRA). Key points include:\n\n1. **Notification of Adverse Actions**: Consumers must be informed if information in their credit file is used against them, including details of the reporting agency.\n2. **Access to Credit File**: Consumers have the right to request and obtain their credit file information, with free disclosures available under specific conditions.\n3. **Credit Scores**: Consumers can request their credit score, often for a fee, except in certain mortgage transactions where it may be provided for free.\n4. **Disputing Inaccuracies**: Consumers can dispute incomplete or inaccurate information in their credit file, and agencies must investigate and correct or delete unverifiable data.\n5. **Limitations on Reporting**: Agencies cannot report outdated negative information (e.g., over seven years old) or bankruptcies older than ten years.\n6. **File Access Restrictions**: Access to credit files is limited to entities with a valid need, such as creditors, insurers, or employers, with employer access requiring written consent.\n7. **Opting Out of Prescreened Offers**: Consumers can limit unsolicited credit and insurance offers by opting out.\n8. **Security Freeze and Fraud Alerts**: Consumers can place a security freeze or fraud alert on their credit file to prevent unauthorized access or identity theft.\n9. **Legal Recourse**: Consumers can seek damages in court for FCRA violations.\n10. **Additional Rights for Identity Theft Victims and Military Personnel**: Special provisions exist for these groups.\n11. **State-Specific Rights**: States may provide additional consumer protections beyond federal rights.\n12. **Contact Information**: The document lists various agencies and their contact details for addressing specific issues related to consumer reporting."
+        }
+      ],
+      "prefix_summary": "# SUMMARY OF RIGHTS"
+    },
+    {
+      "title": "TEXAS BILL OF RIGHTS",
+      "node_id": "0100",
+      "text": "# TEXAS BILL OF RIGHTS \n\nAs of September 1, 2003 you have the right to place a security alert in your consumer file, which will warn anyone who receives information in your consumer file that your identity may have been used without your consent and that recipients of your consumer file information are advised to verify your identity prior to issuing credit. The security alert may prevent credit, loans, and services from being approved in your name without your consent. The security alert may delay or interfere with the timely approval of any subsequent request or application you make that involves access to your credit information such as a new loan, credit, mortgage, insurance, rental housing, employment, investment, license, cellular phone, utilities, digital signature, Internet credit card transaction, and an extension of credit at point of sale. The security alert will remain on your consumer file for not less than 1 year after the date the security alert is placed on your file. You have the right to obtain a free copy of your consumer file every 45 days while the security alert is in effect. A security alert may be requested by calling 800-680-7289 or it may be requested in writing by sending a request to TransUnion Security Alert, Post Office Box 2000, Chester, PA 19016.\n\nYou have the following rights to file action in court or arbitrate disputes:\n(1) An action to enforce an obligation of a consumer reporting agency to a consumer under the Texas Regulation of Consumer Credit Reporting Agencies (Texas Business and Commerce Code Chapter 20) may be brought in court as provided by the FCRA, as amended, or, if agreed to by both parties, may be submitted to binding arbitration after you have followed all dispute procedures in Section 20.06 and have received the notice specified in Section 20.06(f) in the manner provided by the rules of the American Arbitration Association.\n(2) A decision rendered by an arbitrator does not affect the validity of an obligation or debt owed by the consumer to any party.\n(3) A prevailing party in an action or arbitration proceeding shall be compensated for the party's attorney fees and costs of the proceeding as determined by the court or arbitration.\n(4) A consumer may not submit to arbitration more than one action against a particular consumer reporting agency during any 120-day period.\n(5) The results of an arbitration action brought against a consumer reporting agency doing business in Texas shall be communicated in a timely manner to other consumer reporting agencies doing business in Texas.",
+      "line_num": 1870,
+      "summary": "The partial document outlines consumer rights under the Texas Bill of Rights related to credit reporting and identity protection. It explains the right to place a security alert on a consumer file to prevent unauthorized use of identity, the potential impacts of such an alert, and the ability to obtain free copies of the consumer file while the alert is active. It also details the rights to take legal action or arbitrate disputes with consumer reporting agencies, including conditions for arbitration, compensation for prevailing parties, and limitations on arbitration frequency. Additionally, it specifies the obligation to communicate arbitration results to other consumer reporting agencies in Texas."
+    },
+    {
+      "title": "FRAUD VICTIM RIGHTS",
+      "node_id": "0101",
+      "text": "# FRAUD VICTIM RIGHTS",
+      "line_num": 1881,
+      "nodes": [
+        {
+          "title": "SUMMARY OF RIGHTS UNDER THE FCRA OF VICTIMS OF IDENTITY THEFT",
+          "node_id": "0102",
+          "text": "## SUMMARY OF RIGHTS UNDER THE FCRA OF VICTIMS OF IDENTITY THEFT\n\nPara informacion en espanol, visite www.consumerfinance.gov/learnmore o escribe a la Consumer Financial Protection Bureau, 1700 G Street N.W. Washington, DC 20552",
+          "line_num": 1883,
+          "summary": "## SUMMARY OF RIGHTS UNDER THE FCRA OF VICTIMS OF IDENTITY THEFT\n\nPara informacion en espanol, visite www.consumerfinance.gov/learnmore o escribe a la Consumer Financial Protection Bureau, 1700 G Street N.W. Washington, DC 20552"
+        },
+        {
+          "title": "Remedying the Effects of Identity Theft",
+          "node_id": "0103",
+          "text": "## Remedying the Effects of Identity Theft\n\nYou are receiving this information because you have notified a consumer reporting agency that you believe you are a victim of identity theft. Identity theft occurs when someone uses your name, Social Security Number, date of birth, or other identifying information, without authority, to commit fraud. For example, someone may have committed identity theft by using your personal information to open a credit card account or get a loan in your name. For more information, visit www.consumerfinance.gov/learnmore or write to: Consumer Financial Protection Bureau, 1700 G Street N.W., Washington, DC 20552.\n\nThe Fair Credit Reporting Act (FCRA) gives you specific rights when you are, or believe you that you are, a victim of identity theft. Here is a brief summary of the rights designed to help you recover from identity theft.\n\n1. You have the right to place a 'security freeze' on your credit report, which will prohibit a consumer reporting agency from releasing information in your credit report without your express authorization.\n\nThe security freeze is designed to prevent credit, loans, and services from being approved in your name without your consent. However, you should be aware that using a security freeze to take control over who gets access to the personal and financial information in your credit report may delay, interfere with, or prohibit the timely approval of any subsequent request or application you make regarding a new loan, credit, mortgage, or any other account involving the extension of credit.\n\nA security freeze does not apply to a person or entity, or its affiliates, or collection agencies acting on behalf of the person or entity, with which you have an existing account that requests information in your credit report for the purposes of reviewing or collecting the account. Reviewing the account\n\nincludes activities related to account maintenance, monitoring, credit line increases, and account upgrades and enhancements.\n2. As an alternative to a security freeze, you have the right to place an initial or extended fraud alert on your credit file at no cost. An initial fraud alert is a 1-year alert that is placed on a consumer's credit file. Upon seeing a fraud alert display on a consumer's credit file, a business is required to take steps to verify the consumer's identity before extending new credit. If you are a victim of identity theft, you are entitled to an extended fraud alert, which is a fraud alert lasting 7 years.\n\nTo place either of these alerts, a consumer reporting agency will require you to provide appropriate proof of your identity, which may include your Social Security Number. If you ask for an extended alert, you will have to provide an identity theft report. An identity theft report includes a copy of a report you have filed with a federal, state, or local law enforcement agency, and additional information a consumer reporting agency may require you to submit. For more detailed information about the identity theft report, visit www.consumerfinance.gov/learnmore $\\bigcirc$.\n\nYou may place a fraud alert in your file by calling just one of the three nationwide credit reporting agencies. As soon as that agency processes your alert, it will notify the other two, which then must also place fraud alerts in your file.\n\n- Equifax: 1-800-525-6285; www.equifax.com $\\bigcirc$\n- Experian: 1-888-397-3742; www.experian.com $\\bigcirc$\n- TransUnion: 1-800-680-7289;www.transunion.com $\\bigcirc$ 2\n\n3. You have the right to free copies of the information in your file (your \"file disclosure\"). An initial fraud alert entitles you to a copy of all information in your file at each of the three nationwide agencies, and an extended alert entitles you to two free file disclosures in a 12-month period following the placing of the alert. These additional disclosures may help you detect signs of fraud, for example, whether fraudulent accounts have been opened in your name or whether someone has reported a change in your address. Once a year, you also have the right to a free copy of the information in your file at any consumer reporting agency, if you believe it has inaccurate information due to fraud, such as identity theft. You also have the ability to obtain additional free file disclosures under other provisions of the FCRA. See www.consumerfinance.gov/learnmore $\\bigcirc$.\n4. You have the right to obtain documents relating to fraudulent transactions made or accounts opened using your personal information. A creditor or other business must give you copies of applications and other business records relating to transactions and accounts that resulted from the theft of your identity, if you ask for them in writing. A business may ask you for proof of your identity, a police report, and an affidavit before giving you the documents. It also may specify an address for you to send your request. Under certain circumstances, a business can refuse to provide you with these documents. See www.consumerfinance.gov/learnmore $\\bigcirc$.\n5. You have the right to obtain information from a debt collector. If you ask, a debt collector must provide you with certain information about the debt you believe was incurred in your name by an identity thief - like the name of the creditor and the amount of the debt.\n\n6. If you believe information in your file results from identity theft, you have the right to ask that a consumer reporting agency block that information from your file. An identity thief may run up bills in your name and not pay them. Information about the unpaid bills may appear on your consumer report. Should you decide to ask a consumer reporting agency to block the reporting of this information, you must identify the information to block, and provide the consumer reporting agency with proof of your identity and a copy of your identity theft report. The consumer reporting agency can refuse or cancel your request for a block if, for example, you don't provide the necessary documentation or where the block results from an error or a material misrepresentation of fact made by you. If the agency declines or rescinds the block, it must notify you. Once a debt resulting from identity theft has been blocked, a person or business with notice of the block may not sell, transfer or place the debt for collection.\n7. You may also prevent businesses from reporting information about you to consumer reporting agencies if you believe the information is a result of identity theft. To do so, you must send your request to the address specified by the business that reports the information to the consumer reporting agency. The business will expect you to identify what information you do not want reported and to provide an identity theft report.\n\nTo learn more about identity theft and how to deal with its consequences, visit www.consumerfinance.gov/learnmore $\\square$, or write to the Consumer Financial Protection Bureau. You may have additional rights under state law. For more information, contact your local consumer protection agency or your state Attorney General.\n\nIn addition to the new rights and procedures to help consumers deal with the effects of identity theft, the FCRA has many other important consumer protections. They are described in more detail at www.consumerfinance.gov/learnmore $\\square$.",
+          "line_num": 1887,
+          "summary": "The partial document provides information on remedies and rights for victims of identity theft under the Fair Credit Reporting Act (FCRA). It outlines steps victims can take to recover, including placing a security freeze or fraud alert on their credit reports, obtaining free copies of their credit file, and accessing documents related to fraudulent transactions. It also explains the process for blocking fraudulent information from credit reports and preventing businesses from reporting identity theft-related information. Additionally, it provides contact details for major credit reporting agencies and resources for further assistance, emphasizing consumer protections and state-specific rights."
+        }
+      ],
+      "prefix_summary": "# FRAUD VICTIM RIGHTS"
+    }
+  ]
+}

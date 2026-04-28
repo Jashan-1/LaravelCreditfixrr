@@ -1,0 +1,11 @@
+{
+    "name": "SLetterApi",
+    "alias": "sletterapi",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\SLetterApi\\Providers\\SLetterApiServiceProvider"
+    ],
+    "files": []
+}

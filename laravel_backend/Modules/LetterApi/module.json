@@ -1,0 +1,11 @@
+{
+    "name": "LetterApi",
+    "alias": "letterapi",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\LetterApi\\Providers\\LetterApiServiceProvider"
+    ],
+    "files": []
+}

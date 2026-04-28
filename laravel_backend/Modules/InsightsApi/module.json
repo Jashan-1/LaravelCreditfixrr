@@ -1,0 +1,11 @@
+{
+    "name": "InsightsApi",
+    "alias": "insightsapi",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\InsightsApi\\Providers\\InsightsApiServiceProvider"
+    ],
+    "files": []
+}

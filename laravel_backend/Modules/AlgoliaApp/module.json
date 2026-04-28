@@ -1,0 +1,11 @@
+{
+    "name": "AlgoliaApp",
+    "alias": "algoliaapp",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\AlgoliaApp\\Providers\\AlgoliaAppServiceProvider"
+    ],
+    "files": []
+}

@@ -1,0 +1,11 @@
+{
+    "name": "ImporterApi",
+    "alias": "importerapi",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\ImporterApi\\Providers\\ImporterApiServiceProvider"
+    ],
+    "files": []
+}

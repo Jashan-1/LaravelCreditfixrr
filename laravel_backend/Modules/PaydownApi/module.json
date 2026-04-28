@@ -1,0 +1,11 @@
+{
+    "name": "PaydownApi",
+    "alias": "paydownapi",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\PaydownApi\\Providers\\PaydownApiServiceProvider"
+    ],
+    "files": []
+}

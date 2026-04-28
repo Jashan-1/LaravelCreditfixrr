@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/askaiapi",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\AskAiApi\\": "app/",
+            "Modules\\AskAiApi\\Database\\Factories\\": "database/factories/",
+            "Modules\\AskAiApi\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\AskAiApi\\Tests\\": "tests/"
+        }
+    }
+}

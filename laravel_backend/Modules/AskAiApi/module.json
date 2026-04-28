@@ -1,0 +1,11 @@
+{
+    "name": "AskAiApi",
+    "alias": "askaiapi",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\AskAiApi\\Providers\\AskAiApiServiceProvider"
+    ],
+    "files": []
+}

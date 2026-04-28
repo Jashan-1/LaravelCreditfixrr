@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/letterapi",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\LetterApi\\": "app/",
+            "Modules\\LetterApi\\Database\\Factories\\": "database/factories/",
+            "Modules\\LetterApi\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\LetterApi\\Tests\\": "tests/"
+        }
+    }
+}
